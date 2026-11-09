@@ -2207,6 +2207,13 @@
       "id": "filesOf"
     }
   ],
+  "fill": [
+    {
+      "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`file-access.js`/fill().",
+      "doc": "chrome-geml-viewer--file-access.js.geml",
+      "id": "fill"
+    }
+  ],
   "filterPredicate": [
     {
       "anchor": "scip-typescript npm @geml/geml 1.13.1 src/`table.ts`/filterPredicate().",
@@ -6236,6 +6243,11 @@
     {
       "anchor": "scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/show.",
       "doc": "geml-parser--statechart-svg.ts.geml",
+      "id": "show"
+    },
+    {
+      "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`file-access.js`/show().",
+      "doc": "chrome-geml-viewer--file-access.js.geml",
       "id": "show"
     }
   ],

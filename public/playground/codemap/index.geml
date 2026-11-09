@@ -1,7 +1,7 @@
 === meta
 profile = "geml-codemap/v1"
 repo = geml
-commit = 15bf0f2
+commit = bfe5823
 container = file
 entry = chrome-geml-viewer--content.js.geml#main
 resolution-default = cpg
@@ -59,6 +59,7 @@ geml-parser/yaml.ts,                     geml-parser--yaml.ts.geml,             
 chrome-geml-viewer/components.js,        chrome-geml-viewer--components.js.geml,        5,       1,       0
 chrome-geml-viewer/translate-browser.js, chrome-geml-viewer--translate-browser.js.geml, 5,       1,       0
 geml-parser/statechart-check.ts,         geml-parser--statechart-check.ts.geml,         5,       1,       0
+chrome-geml-viewer/file-access.js,       chrome-geml-viewer--file-access.js.geml,       2,       0,       0
 chrome-geml-viewer/page.js,              chrome-geml-viewer--page.js.geml,              2,       2,       0
 chrome-geml-viewer/snapshot.js,          chrome-geml-viewer--snapshot.js.geml,          2,       1,       0
 chrome-geml-viewer/translate-map.js,     chrome-geml-viewer--translate-map.js.geml,     2,       0,       0
