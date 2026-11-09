@@ -8,94 +8,97 @@ resolution-default = cpg
 
 # chrome-geml-viewer/render.js
 
-=== code {#renderDocument src=integrations/chrome-geml-viewer/src/render.js#L18-43 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderDocument()."}
+=== code {#renderDocument src=integrations/chrome-geml-viewer/src/render.js#L18-43 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderDocument()."}
 ===
 
-=== code {#selectSection src=integrations/chrome-geml-viewer/src/render.js#L49-62 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/selectSection()."}
+=== code {#selectSection src=integrations/chrome-geml-viewer/src/render.js#L49-62 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/selectSection()."}
 ===
 
-=== code {#containsId .leaf src=integrations/chrome-geml-viewer/src/render.js#L64-67 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/containsId()."}
+=== code {#containsId .leaf src=integrations/chrome-geml-viewer/src/render.js#L64-67 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/containsId()."}
 ===
 
-=== code {#focusBanner src=integrations/chrome-geml-viewer/src/render.js#L72-77 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/focusBanner()."}
+=== code {#focusBanner src=integrations/chrome-geml-viewer/src/render.js#L72-77 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/focusBanner()."}
 ===
 
-=== code {#viewerDiagnostics src=integrations/chrome-geml-viewer/src/render.js#L85-89 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/viewerDiagnostics()."}
+=== code {#viewerDiagnostics src=integrations/chrome-geml-viewer/src/render.js#L85-89 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/viewerDiagnostics()."}
 ===
 
-=== code {#collectById .leaf src=integrations/chrome-geml-viewer/src/render.js#L94-100 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/collectById()."}
+=== code {#collectById .leaf src=integrations/chrome-geml-viewer/src/render.js#L94-100 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/collectById()."}
 ===
 
-=== code {#collectLabels src=integrations/chrome-geml-viewer/src/render.js#L102-112 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/collectLabels()."}
+=== code {#collectLabels src=integrations/chrome-geml-viewer/src/render.js#L102-112 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/collectLabels()."}
 ===
 
-=== code {#el src=integrations/chrome-geml-viewer/src/render.js#L114-124 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/el()."}
+=== code {#el src=integrations/chrome-geml-viewer/src/render.js#L114-124 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/el()."}
 ===
 
-=== code {#renderInlines src=integrations/chrome-geml-viewer/src/render.js#L133-137 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderInlines()."}
+=== code {#renderInlines src=integrations/chrome-geml-viewer/src/render.js#L133-137 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderInlines()."}
 ===
 
-=== code {#renderInline src=integrations/chrome-geml-viewer/src/render.js#L139-190 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderInline()."}
+=== code {#renderInline src=integrations/chrome-geml-viewer/src/render.js#L139-190 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderInline()."}
 ===
 
-=== code {#asBrowserReads src=integrations/chrome-geml-viewer/src/render.js#L206-208 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/asBrowserReads()."}
+=== code {#asBrowserReads src=integrations/chrome-geml-viewer/src/render.js#L206-208 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/asBrowserReads()."}
 ===
 
-=== code {#schemeOf src=integrations/chrome-geml-viewer/src/render.js#L209-214 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/schemeOf()."}
+=== code {#schemeOf src=integrations/chrome-geml-viewer/src/render.js#L209-214 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/schemeOf()."}
 ===
 
-=== code {#isSafeHref src=integrations/chrome-geml-viewer/src/render.js#L215-225 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/isSafeHref()."}
+=== code {#isSafeHref src=integrations/chrome-geml-viewer/src/render.js#L215-225 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/isSafeHref()."}
 ===
 
-=== code {#isSafeMediaSrc src=integrations/chrome-geml-viewer/src/render.js#L230-237 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/isSafeMediaSrc()."}
+=== code {#isSafeMediaSrc src=integrations/chrome-geml-viewer/src/render.js#L230-237 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/isSafeMediaSrc()."}
 ===
 
-=== code {#isRemoteSrc src=integrations/chrome-geml-viewer/src/render.js#L240-248 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/isRemoteSrc()."}
+=== code {#isRemoteSrc src=integrations/chrome-geml-viewer/src/render.js#L240-248 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/isRemoteSrc()."}
 ===
 
-=== code {#targetRel src=integrations/chrome-geml-viewer/src/render.js#L251-256 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/targetRel()."}
+=== code {#targetRel src=integrations/chrome-geml-viewer/src/render.js#L251-256 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/targetRel()."}
 ===
 
-=== code {#linkAttrs src=integrations/chrome-geml-viewer/src/render.js#L258-278 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/linkAttrs()."}
+=== code {#linkAttrs src=integrations/chrome-geml-viewer/src/render.js#L258-278 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/linkAttrs()."}
 ===
 
-=== code {#dimensions src=integrations/chrome-geml-viewer/src/render.js#L285-292 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/dimensions()."}
+=== code {#dimensions src=integrations/chrome-geml-viewer/src/render.js#L285-292 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/dimensions()."}
 ===
 
-=== code {#renderMedia src=integrations/chrome-geml-viewer/src/render.js#L294-320 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderMedia()."}
+=== code {#renderMedia src=integrations/chrome-geml-viewer/src/render.js#L294-320 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderMedia()."}
 ===
 
-=== code {#inferKind src=integrations/chrome-geml-viewer/src/render.js#L321-325 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/inferKind()."}
+=== code {#inferKind src=integrations/chrome-geml-viewer/src/render.js#L321-325 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/inferKind()."}
 ===
 
-=== code {#formField src=integrations/chrome-geml-viewer/src/render.js#L340-384 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/formField()."}
+=== code {#nextFieldId src=integrations/chrome-geml-viewer/src/render.js#L343-347 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/nextFieldId()."}
 ===
 
-=== code {#renderBlock src=integrations/chrome-geml-viewer/src/render.js#L386-425 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderBlock()."}
+=== code {#formField src=integrations/chrome-geml-viewer/src/render.js#L349-396 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/formField()."}
 ===
 
-=== code {#renderTyped src=integrations/chrome-geml-viewer/src/render.js#L429-653 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderTyped()."}
+=== code {#renderBlock src=integrations/chrome-geml-viewer/src/render.js#L398-437 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderBlock()."}
 ===
 
-=== code {#rawBlock src=integrations/chrome-geml-viewer/src/render.js#L655-660 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/rawBlock()."}
+=== code {#renderTyped src=integrations/chrome-geml-viewer/src/render.js#L441-668 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderTyped()."}
 ===
 
-=== code {#srcPlaceholder src=integrations/chrome-geml-viewer/src/render.js#L666-671 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/srcPlaceholder()."}
+=== code {#rawBlock src=integrations/chrome-geml-viewer/src/render.js#L670-675 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/rawBlock()."}
 ===
 
-=== code {#renderTable src=integrations/chrome-geml-viewer/src/render.js#L673-702 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderTable()."}
+=== code {#srcPlaceholder src=integrations/chrome-geml-viewer/src/render.js#L681-686 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/srcPlaceholder()."}
 ===
 
-=== code {#renderRow src=integrations/chrome-geml-viewer/src/render.js#L704-722 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderRow()."}
+=== code {#renderTable src=integrations/chrome-geml-viewer/src/render.js#L688-717 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderTable()."}
 ===
 
-=== code {#applySpan .leaf src=integrations/chrome-geml-viewer/src/render.js#L724-730 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/applySpan()."}
+=== code {#renderRow src=integrations/chrome-geml-viewer/src/render.js#L719-737 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderRow()."}
 ===
 
-=== code {#renderDiagnostics src=integrations/chrome-geml-viewer/src/render.js#L736-744 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/renderDiagnostics()."}
+=== code {#applySpan .leaf src=integrations/chrome-geml-viewer/src/render.js#L739-745 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/applySpan()."}
 ===
 
-=== code {#diagBox src=integrations/chrome-geml-viewer/src/render.js#L746-753 anchor="scip-typescript npm geml-viewer 1.4.0 src/`render.js`/diagBox()."}
+=== code {#renderDiagnostics src=integrations/chrome-geml-viewer/src/render.js#L751-759 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/renderDiagnostics()."}
+===
+
+=== code {#diagBox src=integrations/chrome-geml-viewer/src/render.js#L761-768 anchor="scip-typescript npm geml-viewer 1.4.1 src/`render.js`/diagBox()."}
 ===
 
 === table {#calls format=csv}
@@ -154,6 +157,7 @@ from,               to,                                            kind, confide
 #formField,         #el,                                           call,
 #formField,         #el,                                           call,
 #formField,         #el,                                           call,
+#formField,         #nextFieldId,                                  call,
 #renderBlock,       #el,                                           call,
 #renderBlock,       #el,                                           call,
 #renderBlock,       #el,                                           call,
@@ -280,91 +284,91 @@ chrome-geml-viewer--transclude.js.geml#expandOneInline, #collectLabels,     call
 #renderMedia,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:315
 #renderMedia,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:316
 #renderMedia,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:319
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:343
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:345
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:346
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:360
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:362
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:371
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:378
-#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:382
-#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:396
-#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:400
-#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:407
-#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:415
-#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:418
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:456
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:457
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:353
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:355
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:357
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:372
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:374
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:383
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:390
+#formField,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:394
+#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:408
+#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:412
+#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:419
+#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:427
+#renderBlock,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:430
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:468
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:473
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:478
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:479
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:469
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:480
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:485
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:492
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:494
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:490
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:491
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:497
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:504
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:506
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:511
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:512
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:509
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:518
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:521
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:521
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:525
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:525
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:525
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:527
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:528
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:532
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:523
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:524
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:530
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:533
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:534
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:536
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:541
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:543
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:533
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:537
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:537
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:537
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:539
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:540
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:544
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:545
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:546
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:554
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:548
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:553
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:555
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:556
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:557
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:597
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:598
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:600
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:614
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:615
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:618
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:618
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:624
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:624
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:629
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:558
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:566
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:569
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:609
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:610
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:612
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:626
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:627
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:630
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:630
 #renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:636
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:637
-#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:643
-#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:656
-#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:657
-#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:658
-#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:658
-#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:667
-#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:668
-#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:669
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:684
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:685
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:688
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:689
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:690
-#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:695
-#renderRow,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:705
-#renderRow,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:709
-#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:747
-#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:748
-#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:749
-#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:750
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:636
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:645
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:651
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:652
+#renderTyped,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:658
+#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:671
+#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:672
+#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:673
+#rawBlock,                                              #el,                call, integrations/chrome-geml-viewer/src/render.js:673
+#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:682
+#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:683
+#srcPlaceholder,                                        #el,                call, integrations/chrome-geml-viewer/src/render.js:684
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:699
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:700
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:703
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:704
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:705
+#renderTable,                                           #el,                call, integrations/chrome-geml-viewer/src/render.js:710
+#renderRow,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:720
+#renderRow,                                             #el,                call, integrations/chrome-geml-viewer/src/render.js:724
+#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:762
+#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:763
+#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:764
+#diagBox,                                               #el,                call, integrations/chrome-geml-viewer/src/render.js:765
 #renderInline,                                          #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:142
 #renderInline,                                          #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:143
 #renderInline,                                          #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:144
 #renderInline,                                          #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:153
-#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:396
-#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:400
-#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:409
-#renderRow,                                             #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:711
+#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:408
+#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:412
+#renderBlock,                                           #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:421
+#renderRow,                                             #renderInlines,     call, integrations/chrome-geml-viewer/src/render.js:726
 chrome-geml-viewer--transclude.js.geml#expandOneInline, #renderInlines,     call, integrations/chrome-geml-viewer/src/transclude.js:413
 #renderInlines,                                         #renderInline,      call, integrations/chrome-geml-viewer/src/render.js:135
 #schemeOf,                                              #asBrowserReads,    call, integrations/chrome-geml-viewer/src/render.js:212
@@ -378,7 +382,7 @@ chrome-geml-viewer--transclude.js.geml#isRelativeUrl,   #asBrowserReads,    call
 #renderInline,                                          #isSafeHref,        call, integrations/chrome-geml-viewer/src/render.js:165
 #renderInline,                                          #isSafeHref,        call, integrations/chrome-geml-viewer/src/render.js:182
 #linkAttrs,                                             #isSafeHref,        call, integrations/chrome-geml-viewer/src/render.js:264
-#renderTyped,                                           #isSafeHref,        call, integrations/chrome-geml-viewer/src/render.js:441
+#renderTyped,                                           #isSafeHref,        call, integrations/chrome-geml-viewer/src/render.js:453
 #renderMedia,                                           #isSafeMediaSrc,    call, integrations/chrome-geml-viewer/src/render.js:298
 #renderMedia,                                           #isRemoteSrc,       call, integrations/chrome-geml-viewer/src/render.js:303
 #linkAttrs,                                             #targetRel,         call, integrations/chrome-geml-viewer/src/render.js:271
@@ -386,28 +390,29 @@ chrome-geml-viewer--transclude.js.geml#isRelativeUrl,   #asBrowserReads,    call
 #renderMedia,                                           #dimensions,        call, integrations/chrome-geml-viewer/src/render.js:313
 #renderInline,                                          #renderMedia,       call, integrations/chrome-geml-viewer/src/render.js:151
 #renderMedia,                                           #inferKind,         call, integrations/chrome-geml-viewer/src/render.js:296
-#renderTyped,                                           #formField,         call, integrations/chrome-geml-viewer/src/render.js:641
+#formField,                                             #nextFieldId,       call, integrations/chrome-geml-viewer/src/render.js:352
+#renderTyped,                                           #formField,         call, integrations/chrome-geml-viewer/src/render.js:656
 chrome-geml-viewer--page.js.geml#paintPage,             #renderBlock,       call, integrations/chrome-geml-viewer/src/page.js:47
 #renderDocument,                                        #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:38
-#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:469
-#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:474
-#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:632
-#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:638
+#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:481
+#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:486
+#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:647
+#renderTyped,                                           #renderBlock,       call, integrations/chrome-geml-viewer/src/render.js:653
 chrome-geml-viewer--transclude.js.geml#expandOne,       #renderBlock,       call, integrations/chrome-geml-viewer/src/transclude.js:204
-#renderBlock,                                           #renderTyped,       call, integrations/chrome-geml-viewer/src/render.js:421
-#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:486
-#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:581
-#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:649
-#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:652
-#renderTyped,                                           #srcPlaceholder,    call, integrations/chrome-geml-viewer/src/render.js:466
-#renderTable,                                           #srcPlaceholder,    call, integrations/chrome-geml-viewer/src/render.js:682
-#renderTyped,                                           #renderTable,       call, integrations/chrome-geml-viewer/src/render.js:463
-#renderTable,                                           #renderRow,         call, integrations/chrome-geml-viewer/src/render.js:698
-#renderTable,                                           #renderRow,         call, integrations/chrome-geml-viewer/src/render.js:699
-#renderRow,                                             #applySpan,         call, integrations/chrome-geml-viewer/src/render.js:717
+#renderBlock,                                           #renderTyped,       call, integrations/chrome-geml-viewer/src/render.js:433
+#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:498
+#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:593
+#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:664
+#renderTyped,                                           #rawBlock,          call, integrations/chrome-geml-viewer/src/render.js:667
+#renderTyped,                                           #srcPlaceholder,    call, integrations/chrome-geml-viewer/src/render.js:478
+#renderTable,                                           #srcPlaceholder,    call, integrations/chrome-geml-viewer/src/render.js:697
+#renderTyped,                                           #renderTable,       call, integrations/chrome-geml-viewer/src/render.js:475
+#renderTable,                                           #renderRow,         call, integrations/chrome-geml-viewer/src/render.js:713
+#renderTable,                                           #renderRow,         call, integrations/chrome-geml-viewer/src/render.js:714
+#renderRow,                                             #applySpan,         call, integrations/chrome-geml-viewer/src/render.js:732
 #renderDocument,                                        #renderDiagnostics, call, integrations/chrome-geml-viewer/src/render.js:22
-#renderDiagnostics,                                     #diagBox,           call, integrations/chrome-geml-viewer/src/render.js:741
-#renderDiagnostics,                                     #diagBox,           call, integrations/chrome-geml-viewer/src/render.js:742
+#renderDiagnostics,                                     #diagBox,           call, integrations/chrome-geml-viewer/src/render.js:756
+#renderDiagnostics,                                     #diagBox,           call, integrations/chrome-geml-viewer/src/render.js:757
 ===
 
 === table {#unresolved format=csv hidden}
@@ -430,6 +435,8 @@ from,               to
 #targetRel,         String.toLowerCase
 #dimensions,        NumberConstructor.isInteger
 #inferKind,         RegExp.test
+#nextFieldId,       WeakMap.get
+#nextFieldId,       WeakMap.set
 #formField,         Set.has
 #renderBlock,       Array.push
 #renderBlock,       Math.min

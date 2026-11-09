@@ -1,7 +1,7 @@
 === meta
 profile = "geml-codemap/v1"
 repo = geml
-commit = acac556
+commit = 15bf0f2
 container = file
 entry = chrome-geml-viewer--content.js.geml#main
 resolution-default = cpg
@@ -19,7 +19,7 @@ geml-parser/history.ts,                  geml-parser--history.ts.geml,          
 geml-parser/table.ts,                    geml-parser--table.ts.geml,                    35,      5,       0
 geml-parser/coord.ts,                    geml-parser--coord.ts.geml,                    34,      10,      0
 geml-parser/mcp-core.ts,                 geml-parser--mcp-core.ts.geml,                 33,      1,       0
-chrome-geml-viewer/render.js,            chrome-geml-viewer--render.js.geml,            30,      6,       0
+chrome-geml-viewer/render.js,            chrome-geml-viewer--render.js.geml,            31,      6,       0
 geml-parser/inline.ts,                   geml-parser--inline.ts.geml,                   28,      6,       0
 geml-parser/media-verbs.ts,              geml-parser--media-verbs.ts.geml,              28,      15,      0
 geml-parser/style-resolve.ts,            geml-parser--style-resolve.ts.geml,            28,      3,       0
