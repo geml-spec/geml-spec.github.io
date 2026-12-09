@@ -1,7 +1,7 @@
 === meta
 profile = "geml-codemap/v1"
 repo = geml
-commit = 71e18fe
+commit = d4f8f58
 container = file
 entry = chrome-geml-viewer--content.js.geml#main
 resolution-default = cpg
