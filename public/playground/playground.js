@@ -315673,7 +315673,7 @@ ${isHandDrawn ? "" : `
   function stepsText(at3) {
     return at3.map((s2) => typeof s2 === "number" ? `[${s2}]` : `[${JSON.stringify(s2)}]`).join("");
   }
-  var NO_ENGINE = /* @__PURE__ */ new WeakSet();
+  var NO_VALUE_TREE = /* @__PURE__ */ new WeakSet();
   var PARSE_FAILED = /* @__PURE__ */ new WeakSet();
   function parseDataBody(fmt4, body, openLineNo, readers, path4 = "") {
     const diags = [];
@@ -316530,7 +316530,7 @@ ${isHandDrawn ? "" : `
           (ctx.dataFailed ??= /* @__PURE__ */ new Set()).add(nameKey(block2.id));
       }
       if (parsed.noEngine) {
-        NO_ENGINE.add(block2);
+        NO_VALUE_TREE.add(block2);
         if (block2.id !== void 0)
           (ctx.dataSrcPending ??= /* @__PURE__ */ new Set()).add(block2.id);
       }
@@ -317578,7 +317578,7 @@ ${isHandDrawn ? "" : `
       return block2.table === void 0;
     if (block2.type !== "data")
       return false;
-    if (NO_ENGINE.has(block2))
+    if (NO_VALUE_TREE.has(block2))
       return true;
     const src = block2.attrs["src"];
     const scheme = typeof src === "string" ? schemeOf(src.trim()) : null;
@@ -318197,6 +318197,7 @@ ${isHandDrawn ? "" : `
   function resolveDataSources(ctx, opts) {
     for (const { block: block2, line: line2, target } of ctx.dataSources ?? []) {
       const defer = () => {
+        NO_VALUE_TREE.add(block2);
         if (block2.id !== void 0)
           (ctx.dataSrcPending ??= /* @__PURE__ */ new Set()).add(block2.id);
       };
@@ -318217,7 +318218,6 @@ ${isHandDrawn ? "" : `
       if (format3 === null) {
         const ext = /\.[^./\\]+$/.exec(path4)?.[0];
         ctx.diags.push({ severity: "warning", code: "data-format-no-engine", message: `data source \`${path4}\`: no reader in this run claims ${ext === void 0 ? "a file with no extension" : `\`${ext}\``}, so the block has no value tree; coordinates into it defer`, line: line2 });
-        NO_ENGINE.add(block2);
         defer();
         continue;
       }
@@ -318244,10 +318244,8 @@ ${isHandDrawn ? "" : `
           (ctx.dataValues ??= /* @__PURE__ */ new Map()).set(nameKey(block2.id), parsed.value);
         }
       }
-      if (parsed.noEngine) {
-        NO_ENGINE.add(block2);
+      if (parsed.noEngine)
         defer();
-      }
     }
   }
   function recordsToTable(value2, attrs, line2, ctx) {
@@ -320038,6 +320036,27 @@ ${isHandDrawn ? "" : `
     return own ? `${own[1]}-src` : `view-src-${++factsSeq}`;
   }
   var namesABlock = (src) => src.includes("#");
+  var LINE_RANGE = /^L(\d+)(?:-(\d+))?$/;
+  function dataRoute(src) {
+    const hash = src.indexOf("#");
+    if (hash < 0) return { path: src, from: 1, to: 0 };
+    const m3 = LINE_RANGE.exec(src.slice(hash + 1));
+    if (!m3) return null;
+    const from2 = Number(m3[1]);
+    return { path: src.slice(0, hash), from: from2, to: m3[2] === void 0 ? from2 : Number(m3[2]) };
+  }
+  function fileRoute(type3, src) {
+    if (type3 === "data") return dataRoute(src);
+    return namesABlock(src) ? null : { path: src, from: 1, to: 0 };
+  }
+  function sliceRoute(text4, { from: from2, to }) {
+    if (to === 0) return text4;
+    if (from2 < 1 || to < from2) return null;
+    const all = text4.replace(/\r\n?/g, "\n").split("\n");
+    if (all.length > 0 && all[all.length - 1] === "") all.pop();
+    if (to > all.length) return null;
+    return all.slice(from2 - 1, to).join("\n");
+  }
   function findSrc(attrs) {
     const re3 = /(^|[\s{])(src\s*=\s*(?:"([^"]*)"|([^\s}"]+)))/g;
     for (let m3; m3 = re3.exec(attrs); ) {
@@ -320060,7 +320079,7 @@ ${isHandDrawn ? "" : `
     return raw.replace(/\r\n?/g, "\n").split("\n").some((l4) => {
       const m3 = BLOCK_OPEN.exec(l4);
       const src = m3 ? findSrc(m3[3]) : null;
-      return src != null && !namesABlock(src.value);
+      return src != null && fileRoute(m3[2], src.value) !== null;
     });
   }
   function looksTabular(text4) {
@@ -320076,8 +320095,9 @@ ${isHandDrawn ? "" : `
     }
     return true;
   }
-  function dataFormatOf(src) {
-    const ext = /\.([a-z0-9]+)$/i.exec(src)?.[1]?.toLowerCase();
+  function dataFormatOf(path4) {
+    const ext = /\.([a-z0-9]+)$/i.exec(path4)?.[1]?.toLowerCase();
+    if (ext === "yaml" || ext === "yml") return "yaml";
     return ext === "jsonl" || ext === "csv" || ext === "tsv" ? ext : "json";
   }
   function parsesAsData(text4, fmt4) {
@@ -320101,6 +320121,7 @@ ${isHandDrawn ? "" : `
       }
     }
     if (fmt4 === "csv" || fmt4 === "tsv") return looksTabular(body);
+    if (fmt4 === "yaml") return body.trim() !== "" && !/^\s*</.test(body);
     return false;
   }
   function fenceFor(base, body) {
@@ -320121,7 +320142,8 @@ ${isHandDrawn ? "" : `
     for (let i4 = 0; i4 < lines.length; i4++) {
       const m3 = BLOCK_OPEN.exec(lines[i4]);
       const src = m3 ? findSrc(m3[3]) : null;
-      if (!m3 || !src || namesABlock(src.value)) {
+      const route = src ? fileRoute(m3[2], src.value) : null;
+      if (!route) {
         out.push(lines[i4]);
         continue;
       }
@@ -320134,13 +320156,14 @@ ${isHandDrawn ? "" : `
       }
       let text4 = null;
       try {
-        text4 = await fetchText(resolveUrl(src.value));
+        text4 = await fetchText(resolveUrl(route.path));
       } catch {
         text4 = null;
       }
+      if (typeof text4 === "string") text4 = sliceRoute(text4.replace(/^\uFEFF/, ""), route);
       const declared = findFormat(m3[3]);
-      const fmt4 = declared ?? (type3 === "data" ? dataFormatOf(src.value) : null);
-      const usable = text4 != null && text4.trim() !== "" && !holdsLabeledClose(text4) && (type3 === "table" || type3 === "view" ? true : parsesAsData(text4, fmt4));
+      const fmt4 = declared ?? (type3 === "data" ? dataFormatOf(route.path) : null);
+      const usable = text4 != null && text4.trim() !== "" && !holdsLabeledClose(text4) && (type3 === "table" || type3 === "view" ? looksTabular(text4) : parsesAsData(text4, fmt4));
       if (usable) {
         let s2 = src.start;
         while (s2 > 0 && /\s/.test(m3[3][s2 - 1])) s2--;
@@ -322159,9 +322182,10 @@ ${isHandDrawn ? "" : `
                 return src;
               }
             },
+            // inlineSrcTables judges each body against its block's type.
             async (url) => {
               const t4 = await state5.fetchText(url);
-              return typeof t4 === "string" && looksTabular(t4) ? t4 : null;
+              return typeof t4 === "string" ? t4 : null;
             }
           );
         }

@@ -65,23 +65,23 @@ from,            to,           kind, confidence
 === table {#called-by format=csv}
 from,                                            to,              kind, site
 geml-parser--coord.ts.geml#readContent,          #tooDeep,        call, geml-parser/src/coord.ts:226
-geml-parser--geml.ts.geml#parseDataBody,         #tooDeep,        call, geml-parser/src/geml.ts:222
-geml-parser--geml.ts.geml#parseDataBody,         #tooDeep,        call, geml-parser/src/geml.ts:247
+geml-parser--geml.ts.geml#parseDataBody,         #tooDeep,        call, geml-parser/src/geml.ts:223
+geml-parser--geml.ts.geml#parseDataBody,         #tooDeep,        call, geml-parser/src/geml.ts:248
 geml-parser--statechart.ts.geml#buildStatechart, #tooDeep,        call, geml-parser/src/statechart.ts:138
 geml-parser--coord.ts.geml#readContent,          #iJsonFault,     call, geml-parser/src/coord.ts:229
-geml-parser--geml.ts.geml#parseDataBody,         #iJsonFault,     call, geml-parser/src/geml.ts:227
-geml-parser--geml.ts.geml#parseDataBody,         #iJsonFault,     call, geml-parser/src/geml.ts:248
+geml-parser--geml.ts.geml#parseDataBody,         #iJsonFault,     call, geml-parser/src/geml.ts:228
+geml-parser--geml.ts.geml#parseDataBody,         #iJsonFault,     call, geml-parser/src/geml.ts:249
 geml-parser--statechart.ts.geml#buildStatechart, #iJsonFault,     call, geml-parser/src/statechart.ts:142
 #inexactNumber,                                  #decimalOf,      call, geml-parser/src/ijson.ts:122
 #inexactNumber,                                  #decimalOf,      call, geml-parser/src/ijson.ts:123
-geml-parser--geml.ts.geml#parseDataBody,         #inexactNumber,  call, geml-parser/src/geml.ts:208
-geml-parser--geml.ts.geml#readFencedBlock,       #inexactNumber,  call, geml-parser/src/geml.ts:1795
-geml-parser--geml.ts.geml#parseDataBody,         #numberLiterals, call, geml-parser/src/geml.ts:230
-geml-parser--geml.ts.geml#parseDataBody,         #numberLiterals, call, geml-parser/src/geml.ts:250
-geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:268
-geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:281
-geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:297
-geml-parser--geml.ts.geml#parseDataBody,         #lineCounter,    call, geml-parser/src/geml.ts:229
+geml-parser--geml.ts.geml#parseDataBody,         #inexactNumber,  call, geml-parser/src/geml.ts:209
+geml-parser--geml.ts.geml#readFencedBlock,       #inexactNumber,  call, geml-parser/src/geml.ts:1796
+geml-parser--geml.ts.geml#parseDataBody,         #numberLiterals, call, geml-parser/src/geml.ts:231
+geml-parser--geml.ts.geml#parseDataBody,         #numberLiterals, call, geml-parser/src/geml.ts:251
+geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:269
+geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:282
+geml-parser--geml.ts.geml#parseDataBody,         #valueFault,     call, geml-parser/src/geml.ts:298
+geml-parser--geml.ts.geml#parseDataBody,         #lineCounter,    call, geml-parser/src/geml.ts:230
 #noteKeys,                                       #isIndexKey,     call, geml-parser/src/ijson.ts:213
 #noteRecordKeys,                                 #isIndexKey,     call, geml-parser/src/ijson.ts:266
 #noteRecordKeys,                                 #noteKeys,       call, geml-parser/src/ijson.ts:270
@@ -92,8 +92,8 @@ geml-parser--table.ts.geml#recordRelation,       #writtenKeys,    call, geml-par
 #noteRecordKeys,                                 #memberNames,    call, geml-parser/src/ijson.ts:269
 #noteRecordKeys,                                 #isMap,          call, geml-parser/src/ijson.ts:265
 #sortedJson,                                     #isMap,          call, geml-parser/src/ijson.ts:276
-geml-parser--geml.ts.geml#parseDataBody,         #noteRecordKeys, call, geml-parser/src/geml.ts:231
-geml-parser--geml.ts.geml#parseDataBody,         #noteRecordKeys, call, geml-parser/src/geml.ts:251
+geml-parser--geml.ts.geml#parseDataBody,         #noteRecordKeys, call, geml-parser/src/geml.ts:232
+geml-parser--geml.ts.geml#parseDataBody,         #noteRecordKeys, call, geml-parser/src/geml.ts:252
 geml-parser--table.ts.geml#recordCell,           #sortedJson,     call, geml-parser/src/table.ts:499
 ===
 

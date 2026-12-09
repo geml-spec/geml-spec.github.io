@@ -309,9 +309,9 @@ geml-parser--verbs.ts.geml#setCoordSource,   #readContent,      call, geml-parse
 #editJson,                                   #spot,             call, geml-parser/src/coord.ts:480
 #editValue,                                  #editJson,         call, geml-parser/src/coord.ts:393
 #editValue,                                  #editJson,         call, geml-parser/src/coord.ts:410
-geml-parser--geml.ts.geml#blockFromDocument, #metaView,         call, geml-parser/src/geml.ts:3217
-geml-parser--geml.ts.geml#validateCoordRef,  #metaView,         call, geml-parser/src/geml.ts:3300
-geml-parser--geml.ts.geml#proseRunTargets,   #metaView,         call, geml-parser/src/geml.ts:4339
+geml-parser--geml.ts.geml#blockFromDocument, #metaView,         call, geml-parser/src/geml.ts:3219
+geml-parser--geml.ts.geml#validateCoordRef,  #metaView,         call, geml-parser/src/geml.ts:3302
+geml-parser--geml.ts.geml#proseRunTargets,   #metaView,         call, geml-parser/src/geml.ts:4343
 geml-parser--verbs.ts.geml#reservedMeta,     #metaView,         call, geml-parser/src/verbs.ts:624
 geml-parser--verbs.ts.geml#get,              #metaText,         call, geml-parser/src/verbs.ts:702
 #metaText,                                   #metaLiteral,      call, geml-parser/src/coord.ts:561
@@ -324,8 +324,8 @@ geml-parser--verbs.ts.geml#setCoordSource,   #planCoordWrite,   call, geml-parse
 geml-parser--verbs.ts.geml#editCoord,        #planCoordEdit,    call, geml-parser/src/verbs.ts:1806
 #planCoordEdit,                              #planMetaRemove,   call, geml-parser/src/coord.ts:645
 geml-parser--verbs.ts.geml#editCoord,        #planMetaRemove,   call, geml-parser/src/verbs.ts:1794
-geml-parser--geml.ts.geml#validateCoordRef,  #projectCoord,     call, geml-parser/src/geml.ts:3319
-geml-parser--geml.ts.geml#embedCoordinate,   #projectCoord,     call, geml-parser/src/geml.ts:4284
+geml-parser--geml.ts.geml#validateCoordRef,  #projectCoord,     call, geml-parser/src/geml.ts:3321
+geml-parser--geml.ts.geml#embedCoordinate,   #projectCoord,     call, geml-parser/src/geml.ts:4288
 geml-parser--verbs.ts.geml#get,              #projectCoord,     call, geml-parser/src/verbs.ts:705
 geml-parser--verbs.ts.geml#get,              #projectCoord,     call, geml-parser/src/verbs.ts:737
 geml-parser--verbs.ts.geml#setCoordSource,   #projectCoord,     call, geml-parser/src/verbs.ts:1700
@@ -333,8 +333,8 @@ geml-parser--verbs.ts.geml#setCoordSource,   #projectCoord,     call, geml-parse
 #inlineProjection,                           #notProjectable,   call, geml-parser/src/coord.ts:759
 #projectForm,                                #formFields,       call, geml-parser/src/coord.ts:739
 #projectCoord,                               #projectForm,      call, geml-parser/src/coord.ts:684
-geml-parser--geml.ts.geml#validateCoordRef,  #inlineProjection, call, geml-parser/src/geml.ts:3328
-geml-parser--geml.ts.geml#embedCoordinate,   #rowTable,         call, geml-parser/src/geml.ts:4287
+geml-parser--geml.ts.geml#validateCoordRef,  #inlineProjection, call, geml-parser/src/geml.ts:3330
+geml-parser--geml.ts.geml#embedCoordinate,   #rowTable,         call, geml-parser/src/geml.ts:4291
 ===
 
 === table {#unresolved format=csv hidden}

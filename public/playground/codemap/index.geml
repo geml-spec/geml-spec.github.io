@@ -1,7 +1,7 @@
 === meta
 profile = "geml-codemap/v1"
 repo = geml
-commit = bd97ca4
+commit = 71e18fe
 container = file
 entry = chrome-geml-viewer--content.js.geml#main
 resolution-default = cpg
@@ -32,6 +32,7 @@ geml-parser/media-check.ts,              geml-parser--media-check.ts.geml,      
 geml-parser/serialize.ts,                geml-parser--serialize.ts.geml,                16,      1,       0
 geml-parser/host-fs.ts,                  geml-parser--host-fs.ts.geml,                  15,      7,       0
 geml-parser/statechart-svg.ts,           geml-parser--statechart-svg.ts.geml,           15,      2,       0
+chrome-geml-viewer/inline-src.js,        chrome-geml-viewer--inline-src.js.geml,        14,      2,       0
 chrome-geml-viewer/layout.js,            chrome-geml-viewer--layout.js.geml,            14,      3,       0
 geml-parser/ijson.ts,                    geml-parser--ijson.ts.geml,                    14,      10,      0
 geml-parser/selector.ts,                 geml-parser--selector.ts.geml,                 14,      9,       0
@@ -42,7 +43,6 @@ geml-parser/translate.ts,                geml-parser--translate.ts.geml,        
 chrome-geml-viewer/content.js,           chrome-geml-viewer--content.js.geml,           12,      1,       0
 geml-parser/graph-style.ts,              geml-parser--graph-style.ts.geml,              12,      2,       0
 geml-parser/media-compose.ts,            geml-parser--media-compose.ts.geml,            12,      5,       0
-chrome-geml-viewer/inline-src.js,        chrome-geml-viewer--inline-src.js.geml,        11,      3,       0
 geml-parser/profiles.ts,                 geml-parser--profiles.ts.geml,                 11,      7,       0
 chrome-geml-viewer/media-player.js,      chrome-geml-viewer--media-player.js.geml,      9,       2,       0
 chrome-geml-viewer/style-entry.js,       chrome-geml-viewer--style-entry.js.geml,       9,       2,       0
@@ -120,9 +120,7 @@ geml-parser/media-verbs.ts,           geml-parser/media-timeline.ts,           4
 geml-parser/table.ts,                 geml-parser/ijson.ts,                    4
 geml-parser/verbs.ts,                 geml-parser/to-md.ts,                    4
 chrome-geml-viewer/components.js,     chrome-geml-viewer/layout.js,            3
-chrome-geml-viewer/content.js,        chrome-geml-viewer/inline-src.js,        3
 chrome-geml-viewer/content.js,        chrome-geml-viewer/upgrade.js,           3
-chrome-geml-viewer/transclude.js,     chrome-geml-viewer/inline-src.js,        3
 geml-parser/cli.ts,                   geml-parser/style-resolve.ts,            3
 geml-parser/geml.ts,                  geml-parser/selector.ts,                 3
 geml-parser/host-fs.ts,               geml-parser/profiles.ts,                 3
@@ -131,10 +129,12 @@ geml-parser/mcp-core.ts,              geml-parser/geml.ts,                     3
 geml-parser/render.ts,                geml-parser/geml.ts,                     3
 geml-parser/selector.ts,              geml-parser/attrs.ts,                    3
 geml-parser/statechart-svg.ts,        geml-parser/statechart.ts,               3
+chrome-geml-viewer/content.js,        chrome-geml-viewer/inline-src.js,        2
 chrome-geml-viewer/content.js,        chrome-geml-viewer/page.js,              2
 chrome-geml-viewer/content.js,        chrome-geml-viewer/render.js,            2
 chrome-geml-viewer/media-playlist.js, chrome-geml-viewer/media-player.js,      2
 chrome-geml-viewer/page.js,           chrome-geml-viewer/style-entry.js,       2
+chrome-geml-viewer/transclude.js,     chrome-geml-viewer/inline-src.js,        2
 geml-parser/block-edit.ts,            geml-parser/attrs.ts,                    2
 geml-parser/cli.ts,                   geml-parser/media-check.ts,              2
 geml-parser/code-graph.ts,            geml-parser/geml.ts,                     2

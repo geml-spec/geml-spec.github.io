@@ -2,7 +2,7 @@
 profile = "geml-codemap/v1"
 module = chrome-geml-viewer/inline-src.js
 src = integrations/chrome-geml-viewer/src/inline-src.js
-entry = #hasSrcTable #looksTabular #inlineSrcTables
+entry = #hasSrcTable #inlineSrcTables
 resolution-default = cpg
 ===
 
@@ -14,65 +14,80 @@ resolution-default = cpg
 === code {#namesABlock .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L34-34 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/namesABlock."}
 ===
 
-=== code {#findSrc src=integrations/chrome-geml-viewer/src/inline-src.js#L43-52 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findSrc()."}
+=== code {#dataRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L43-50 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataRoute()."}
 ===
 
-=== code {#findFormat src=integrations/chrome-geml-viewer/src/inline-src.js#L55-62 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findFormat()."}
+=== code {#fileRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L54-57 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fileRoute()."}
 ===
 
-=== code {#hasSrcTable src=integrations/chrome-geml-viewer/src/inline-src.js#L64-73 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/hasSrcTable()."}
+=== code {#sliceRoute .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L62-69 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/sliceRoute()."}
 ===
 
-=== code {#looksTabular src=integrations/chrome-geml-viewer/src/inline-src.js#L79-87 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/looksTabular()."}
+=== code {#findSrc src=integrations/chrome-geml-viewer/src/inline-src.js#L78-87 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findSrc()."}
 ===
 
-=== code {#dataFormatOf src=integrations/chrome-geml-viewer/src/inline-src.js#L91-94 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataFormatOf()."}
+=== code {#findFormat src=integrations/chrome-geml-viewer/src/inline-src.js#L90-97 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findFormat()."}
 ===
 
-=== code {#parsesAsData src=integrations/chrome-geml-viewer/src/inline-src.js#L98-110 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/parsesAsData()."}
+=== code {#hasSrcTable src=integrations/chrome-geml-viewer/src/inline-src.js#L99-108 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/hasSrcTable()."}
 ===
 
-=== code {#fenceFor src=integrations/chrome-geml-viewer/src/inline-src.js#L119-126 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fenceFor()."}
+=== code {#looksTabular src=integrations/chrome-geml-viewer/src/inline-src.js#L114-122 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/looksTabular()."}
 ===
 
-=== code {#holdsLabeledClose src=integrations/chrome-geml-viewer/src/inline-src.js#L136-138 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/holdsLabeledClose()."}
+=== code {#dataFormatOf src=integrations/chrome-geml-viewer/src/inline-src.js#L126-130 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataFormatOf()."}
 ===
 
-=== code {#inlineSrcTables src=integrations/chrome-geml-viewer/src/inline-src.js#L143-220 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/inlineSrcTables()."}
+=== code {#parsesAsData src=integrations/chrome-geml-viewer/src/inline-src.js#L134-149 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/parsesAsData()."}
+===
+
+=== code {#fenceFor src=integrations/chrome-geml-viewer/src/inline-src.js#L158-165 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fenceFor()."}
+===
+
+=== code {#holdsLabeledClose src=integrations/chrome-geml-viewer/src/inline-src.js#L175-177 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/holdsLabeledClose()."}
+===
+
+=== code {#inlineSrcTables src=integrations/chrome-geml-viewer/src/inline-src.js#L182-263 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/inlineSrcTables()."}
 ===
 
 === table {#calls format=csv}
 from,             to,                 kind, confidence
+#fileRoute,       #dataRoute,         call,
+#fileRoute,       #namesABlock,       call,
+#hasSrcTable,     #fileRoute,         call,
 #hasSrcTable,     #findSrc,           call,
-#hasSrcTable,     #namesABlock,       call,
 #parsesAsData,    #looksTabular,      call,
 #inlineSrcTables, #dataFormatOf,      call,
 #inlineSrcTables, #factsId,           call,
 #inlineSrcTables, #fenceFor,          call,
+#inlineSrcTables, #fileRoute,         call,
 #inlineSrcTables, #findFormat,        call,
 #inlineSrcTables, #findSrc,           call,
 #inlineSrcTables, #holdsLabeledClose, call,
-#inlineSrcTables, #namesABlock,       call,
+#inlineSrcTables, #looksTabular,      call,
 #inlineSrcTables, #parsesAsData,      call,
+#inlineSrcTables, #sliceRoute,        call,
 ===
 
 === table {#called-by format=csv}
 from,                                                 to,                 kind, site
-#inlineSrcTables,                                     #factsId,           call, integrations/chrome-geml-viewer/src/inline-src.js:191
-#hasSrcTable,                                         #namesABlock,       call, integrations/chrome-geml-viewer/src/inline-src.js:71
-#inlineSrcTables,                                     #namesABlock,       call, integrations/chrome-geml-viewer/src/inline-src.js:149
-#hasSrcTable,                                         #findSrc,           call, integrations/chrome-geml-viewer/src/inline-src.js:70
-#inlineSrcTables,                                     #findSrc,           call, integrations/chrome-geml-viewer/src/inline-src.js:148
-#inlineSrcTables,                                     #findFormat,        call, integrations/chrome-geml-viewer/src/inline-src.js:164
+#inlineSrcTables,                                     #factsId,           call, integrations/chrome-geml-viewer/src/inline-src.js:234
+#fileRoute,                                           #namesABlock,       call, integrations/chrome-geml-viewer/src/inline-src.js:56
+#fileRoute,                                           #dataRoute,         call, integrations/chrome-geml-viewer/src/inline-src.js:55
+#hasSrcTable,                                         #fileRoute,         call, integrations/chrome-geml-viewer/src/inline-src.js:106
+#inlineSrcTables,                                     #fileRoute,         call, integrations/chrome-geml-viewer/src/inline-src.js:188
+#inlineSrcTables,                                     #sliceRoute,        call, integrations/chrome-geml-viewer/src/inline-src.js:201
+#hasSrcTable,                                         #findSrc,           call, integrations/chrome-geml-viewer/src/inline-src.js:105
+#inlineSrcTables,                                     #findSrc,           call, integrations/chrome-geml-viewer/src/inline-src.js:187
+#inlineSrcTables,                                     #findFormat,        call, integrations/chrome-geml-viewer/src/inline-src.js:205
 chrome-geml-viewer--content.js.geml#main,             #hasSrcTable,       call, integrations/chrome-geml-viewer/src/content.js:51
 chrome-geml-viewer--transclude.js.geml#fetchChildren, #hasSrcTable,       call, integrations/chrome-geml-viewer/src/transclude.js:689
-chrome-geml-viewer--content.js.geml#main,             #looksTabular,      call, integrations/chrome-geml-viewer/src/content.js:70
-#parsesAsData,                                        #looksTabular,      call, integrations/chrome-geml-viewer/src/inline-src.js:108
-chrome-geml-viewer--transclude.js.geml#fetchChildren, #looksTabular,      call, integrations/chrome-geml-viewer/src/transclude.js:696
-#inlineSrcTables,                                     #dataFormatOf,      call, integrations/chrome-geml-viewer/src/inline-src.js:165
-#inlineSrcTables,                                     #parsesAsData,      call, integrations/chrome-geml-viewer/src/inline-src.js:169
-#inlineSrcTables,                                     #fenceFor,          call, integrations/chrome-geml-viewer/src/inline-src.js:185
-#inlineSrcTables,                                     #holdsLabeledClose, call, integrations/chrome-geml-viewer/src/inline-src.js:166
+#parsesAsData,                                        #looksTabular,      call, integrations/chrome-geml-viewer/src/inline-src.js:144
+#inlineSrcTables,                                     #looksTabular,      call, integrations/chrome-geml-viewer/src/inline-src.js:212
+#inlineSrcTables,                                     #dataFormatOf,      call, integrations/chrome-geml-viewer/src/inline-src.js:206
+#inlineSrcTables,                                     #parsesAsData,      call, integrations/chrome-geml-viewer/src/inline-src.js:212
+#inlineSrcTables,                                     #fenceFor,          call, integrations/chrome-geml-viewer/src/inline-src.js:228
+#inlineSrcTables,                                     #holdsLabeledClose, call, integrations/chrome-geml-viewer/src/inline-src.js:211
 chrome-geml-viewer--content.js.geml#main,             #inlineSrcTables,   call, integrations/chrome-geml-viewer/src/content.js:53
 chrome-geml-viewer--transclude.js.geml#fetchChildren, #inlineSrcTables,   call, integrations/chrome-geml-viewer/src/transclude.js:690
 ===
@@ -80,6 +95,7 @@ chrome-geml-viewer--transclude.js.geml#fetchChildren, #inlineSrcTables,   call, 
 === table {#unresolved format=csv hidden}
 from,               to
 #factsId,           RegExp.exec
+#dataRoute,         RegExp.exec
 #findSrc,           RegExp.exec
 #findFormat,        RegExp.exec
 #hasSrcTable,       RegExp.exec
@@ -87,6 +103,7 @@ from,               to
 #dataFormatOf,      RegExp.exec
 #dataFormatOf,      String.toLowerCase
 #parsesAsData,      JSON.parse
+#parsesAsData,      RegExp.test
 #fenceFor,          RegExp.test
 #fenceFor,          String.repeat
 #holdsLabeledClose, RegExp.test

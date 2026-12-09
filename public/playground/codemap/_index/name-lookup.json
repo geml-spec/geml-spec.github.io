@@ -1551,6 +1551,13 @@
       "id": "dataRelation"
     }
   ],
+  "dataRoute": [
+    {
+      "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataRoute().",
+      "doc": "chrome-geml-viewer--inline-src.js.geml",
+      "id": "dataRoute"
+    }
+  ],
   "dbToGain": [
     {
       "anchor": "scip-typescript npm @geml/geml 1.14.0 src/`media-verbs.ts`/dbToGain.",
@@ -2289,6 +2296,13 @@
       "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`bg.js`/fileReadAllowed().",
       "doc": "chrome-geml-viewer--bg.js.geml",
       "id": "fileReadAllowed"
+    }
+  ],
+  "fileRoute": [
+    {
+      "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fileRoute().",
+      "doc": "chrome-geml-viewer--inline-src.js.geml",
+      "id": "fileRoute"
     }
   ],
   "filesOf": [
@@ -6548,6 +6562,13 @@
       "anchor": "scip-typescript npm @geml/geml 1.14.0 src/`edn.ts`/Reader#skip().",
       "doc": "geml-parser--edn.ts.geml",
       "id": "Reader-skip"
+    }
+  ],
+  "sliceRoute": [
+    {
+      "anchor": "scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/sliceRoute().",
+      "doc": "chrome-geml-viewer--inline-src.js.geml",
+      "id": "sliceRoute"
     }
   ],
   "sliceSourceRange": [
