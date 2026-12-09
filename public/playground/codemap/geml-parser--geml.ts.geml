@@ -2,457 +2,482 @@
 profile = "geml-codemap/v1"
 module = geml-parser/geml.ts
 src = geml-parser/src/geml.ts
-entry = #reLit #labeledClose #FormatReader-read #readerProblems #sourceFormat #readDataSource #stepsText #isCloseFence #isMarkdownPath #nameKey #projectableInlines #relJoinPath #relDirPath #vocabularyOf #metaOf #parse #stripEol #trimSpaceTabEnd #blockSpans #selectEmbed #proseRunTargets #addressedUnits #splitLines #newlineOf #toLf #toNewline #narrowToHead #closeFenceLine #narrowToIntro #sliceUnit #findBlockSite #sectionEndIndex #historyPathFor
+entry = #reLit #labeledClose #FormatReader-read #readerProblems #builtinFormat #sourceFormat #readDataSource #stepsText #isCloseFence #isMarkdownPath #nameKey #projectableInlines #relJoinPath #relDirPath #vocabularyOf #metaOf #parse #stripEol #trimSpaceTabEnd #blockSpans #selectEmbed #proseRunTargets #addressedUnits #splitLines #newlineOf #toLf #toNewline #narrowToHead #foldedHead #closeFenceLine #narrowToIntro #sliceUnit #findBlockSite #sectionEndIndex #historyPathFor
 resolution-default = cpg
 ===
 
 # geml-parser/geml.ts
 
-=== code {#reLit src=geml-parser/src/geml.ts#L63-65 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/reLit()."}
+=== code {#reLit src=geml-parser/src/geml.ts#L63-65 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reLit()."}
 ===
 
-=== code {#labeledClose src=geml-parser/src/geml.ts#L72-74 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/labeledClose()."}
+=== code {#labeledClose src=geml-parser/src/geml.ts#L72-74 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/labeledClose()."}
 ===
 
-=== code {#FormatReader-read .leaf name="FormatReader.read" src=geml-parser/src/geml.ts#L107-107 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/FormatReader#read()."}
+=== code {#FormatReader-read .leaf name="FormatReader.read" src=geml-parser/src/geml.ts#L107-107 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/FormatReader#read()."}
 ===
 
-=== code {#readerProblems src=geml-parser/src/geml.ts#L115-137 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readerProblems()."}
+=== code {#readerProblems src=geml-parser/src/geml.ts#L115-137 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readerProblems()."}
 ===
 
-=== code {#readerForPath src=geml-parser/src/geml.ts#L140-143 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readerForPath()."}
+=== code {#readerForPath src=geml-parser/src/geml.ts#L140-143 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readerForPath()."}
 ===
 
-=== code {#sourceFormat src=geml-parser/src/geml.ts#L151-160 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/sourceFormat()."}
+=== code {#builtinFormat src=geml-parser/src/geml.ts#L146-149 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/builtinFormat()."}
 ===
 
-=== code {#readDataSource src=geml-parser/src/geml.ts#L163-165 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readDataSource()."}
+=== code {#sourceFormat src=geml-parser/src/geml.ts#L157-166 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sourceFormat()."}
 ===
 
-=== code {#stepsText src=geml-parser/src/geml.ts#L168-170 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/stepsText()."}
+=== code {#readDataSource src=geml-parser/src/geml.ts#L169-171 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDataSource()."}
 ===
 
-=== code {#parseDataBody src=geml-parser/src/geml.ts#L184-290 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/parseDataBody()."}
+=== code {#stepsText src=geml-parser/src/geml.ts#L174-176 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/stepsText()."}
 ===
 
-=== code {#jsonErrorLine src=geml-parser/src/geml.ts#L302-304 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/jsonErrorLine()."}
+=== code {#parseDataBody src=geml-parser/src/geml.ts#L194-311 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseDataBody()."}
 ===
 
-=== code {#jsonErrorOffset src=geml-parser/src/geml.ts#L306-388 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/jsonErrorOffset()."}
+=== code {#jsonErrorLine src=geml-parser/src/geml.ts#L323-325 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/jsonErrorLine()."}
 ===
 
-=== code {#reportDuplicateNames src=geml-parser/src/geml.ts#L641-652 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/reportDuplicateNames()."}
+=== code {#jsonErrorOffset src=geml-parser/src/geml.ts#L327-409 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/jsonErrorOffset()."}
 ===
 
-=== code {#reportOddNames src=geml-parser/src/geml.ts#L654-664 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/reportOddNames()."}
+=== code {#reportDuplicateNames src=geml-parser/src/geml.ts#L680-691 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportDuplicateNames()."}
 ===
 
-=== code {#matchHeading src=geml-parser/src/geml.ts#L668-675 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/matchHeading()."}
+=== code {#reportOddNames src=geml-parser/src/geml.ts#L693-703 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportOddNames()."}
 ===
 
-=== code {#headingObjectStart src=geml-parser/src/geml.ts#L685-703 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/headingObjectStart()."}
+=== code {#matchHeading src=geml-parser/src/geml.ts#L707-714 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/matchHeading()."}
 ===
 
-=== code {#verbatimMask src=geml-parser/src/geml.ts#L708-728 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/verbatimMask()."}
+=== code {#headingObjectStart src=geml-parser/src/geml.ts#L724-742 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headingObjectStart()."}
 ===
 
-=== code {#looksLikeAttrObject src=geml-parser/src/geml.ts#L736-739 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/looksLikeAttrObject()."}
+=== code {#verbatimMask src=geml-parser/src/geml.ts#L747-767 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/verbatimMask()."}
 ===
 
-=== code {#lastAttrObjectLike src=geml-parser/src/geml.ts#L753-787 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/lastAttrObjectLike()."}
+=== code {#looksLikeAttrObject src=geml-parser/src/geml.ts#L775-778 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/looksLikeAttrObject()."}
 ===
 
-=== code {#clip src=geml-parser/src/geml.ts#L790-792 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/clip()."}
+=== code {#lastAttrObjectLike src=geml-parser/src/geml.ts#L792-826 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/lastAttrObjectLike()."}
 ===
 
-=== code {#isCloseFence src=geml-parser/src/geml.ts#L836-844 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/isCloseFence()."}
+=== code {#clip src=geml-parser/src/geml.ts#L829-831 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/clip()."}
 ===
 
-=== code {#isMarkdownPath src=geml-parser/src/geml.ts#L877-879 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/isMarkdownPath()."}
+=== code {#isCloseFence src=geml-parser/src/geml.ts#L875-884 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isCloseFence()."}
 ===
 
-=== code {#headingId src=geml-parser/src/geml.ts#L896-912 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/headingId()."}
+=== code {#isMarkdownPath src=geml-parser/src/geml.ts#L917-919 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isMarkdownPath()."}
 ===
 
-=== code {#registerGithubAnchor src=geml-parser/src/geml.ts#L926-944 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/registerGithubAnchor()."}
+=== code {#headingId src=geml-parser/src/geml.ts#L936-952 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headingId()."}
 ===
 
-=== code {#withoutClosingHashes src=geml-parser/src/geml.ts#L950-955 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/withoutClosingHashes()."}
+=== code {#registerGithubAnchor src=geml-parser/src/geml.ts#L966-984 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/registerGithubAnchor()."}
 ===
 
-=== code {#withoutMarkup src=geml-parser/src/geml.ts#L968-982 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/withoutMarkup()."}
+=== code {#withoutClosingHashes src=geml-parser/src/geml.ts#L990-995 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutClosingHashes()."}
 ===
 
-=== code {#renderedText src=geml-parser/src/geml.ts#L984-996 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/renderedText()."}
+=== code {#withoutMarkup src=geml-parser/src/geml.ts#L1008-1022 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutMarkup()."}
 ===
 
-=== code {#withoutCodeSpans src=geml-parser/src/geml.ts#L1002-1024 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/withoutCodeSpans()."}
+=== code {#renderedText src=geml-parser/src/geml.ts#L1024-1036 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/renderedText()."}
 ===
 
-=== code {#slug src=geml-parser/src/geml.ts#L1029-1038 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/slug()."}
+=== code {#withoutCodeSpans src=geml-parser/src/geml.ts#L1042-1064 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutCodeSpans()."}
 ===
 
-=== code {#nameKey src=geml-parser/src/geml.ts#L1047-1049 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/nameKey()."}
+=== code {#slug src=geml-parser/src/geml.ts#L1069-1076 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/slug()."}
 ===
 
-=== code {#interpolate src=geml-parser/src/geml.ts#L1062-1113 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/interpolate()."}
+=== code {#nameKey src=geml-parser/src/geml.ts#L1085-1087 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/nameKey()."}
 ===
 
-=== code {#idOf .leaf src=geml-parser/src/geml.ts#L1117-1119 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/idOf()."}
+=== code {#interpolate src=geml-parser/src/geml.ts#L1100-1154 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/interpolate()."}
 ===
 
-=== code {#registerId src=geml-parser/src/geml.ts#L1121-1129 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/registerId()."}
+=== code {#idOf .leaf src=geml-parser/src/geml.ts#L1158-1160 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/idOf()."}
 ===
 
-=== code {#matchMarker src=geml-parser/src/geml.ts#L1138-1150 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/matchMarker()."}
+=== code {#registerId src=geml-parser/src/geml.ts#L1162-1170 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/registerId()."}
 ===
 
-=== code {#indentColumns .leaf src=geml-parser/src/geml.ts#L1154-1162 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/indentColumns()."}
+=== code {#matchMarker src=geml-parser/src/geml.ts#L1179-1191 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/matchMarker()."}
 ===
 
-=== code {#makeListItem src=geml-parser/src/geml.ts#L1164-1180 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/makeListItem()."}
+=== code {#indentColumns .leaf src=geml-parser/src/geml.ts#L1195-1203 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/indentColumns()."}
 ===
 
-=== code {#parseList src=geml-parser/src/geml.ts#L1186-1244 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/parseList()."}
+=== code {#makeListItem src=geml-parser/src/geml.ts#L1205-1222 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/makeListItem()."}
 ===
 
-=== code {#scanFenceBody src=geml-parser/src/geml.ts#L1256-1282 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/scanFenceBody()."}
+=== code {#parseList src=geml-parser/src/geml.ts#L1228-1286 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseList()."}
 ===
 
-=== code {#reportUnknownAttrs src=geml-parser/src/geml.ts#L1291-1299 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/reportUnknownAttrs()."}
+=== code {#documentLines src=geml-parser/src/geml.ts#L1305-1309 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/documentLines()."}
 ===
 
-=== code {#bodyModeFor src=geml-parser/src/geml.ts#L1309-1348 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/bodyModeFor()."}
+=== code {#scanFenceBody src=geml-parser/src/geml.ts#L1311-1338 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanFenceBody()."}
 ===
 
-=== code {#recordEmbedSrc src=geml-parser/src/geml.ts#L1355-1401 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/recordEmbedSrc()."}
+=== code {#reportUnknownAttrs src=geml-parser/src/geml.ts#L1347-1355 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportUnknownAttrs()."}
 ===
 
-=== code {#readDataBody src=geml-parser/src/geml.ts#L1417-1474 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readDataBody()."}
+=== code {#bodyModeFor src=geml-parser/src/geml.ts#L1365-1404 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/bodyModeFor()."}
 ===
 
-=== code {#readCodeBody src=geml-parser/src/geml.ts#L1483-1495 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readCodeBody()."}
+=== code {#recordEmbedSrc src=geml-parser/src/geml.ts#L1411-1457 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/recordEmbedSrc()."}
 ===
 
-=== code {#readFormOptionsBody src=geml-parser/src/geml.ts#L1502-1511 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readFormOptionsBody()."}
+=== code {#readDataBody src=geml-parser/src/geml.ts#L1473-1534 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDataBody()."}
 ===
 
-=== code {#readTableBody src=geml-parser/src/geml.ts#L1517-1537 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readTableBody()."}
+=== code {#readCodeBody src=geml-parser/src/geml.ts#L1543-1555 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readCodeBody()."}
 ===
 
-=== code {#readViewBody src=geml-parser/src/geml.ts#L1544-1563 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readViewBody()."}
+=== code {#readFormOptionsBody src=geml-parser/src/geml.ts#L1562-1571 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readFormOptionsBody()."}
 ===
 
-=== code {#readDiagramBody src=geml-parser/src/geml.ts#L1570-1604 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readDiagramBody()."}
+=== code {#readTableBody src=geml-parser/src/geml.ts#L1577-1597 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readTableBody()."}
 ===
 
-=== code {#readTypedRawBody src=geml-parser/src/geml.ts#L1613-1619 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readTypedRawBody()."}
+=== code {#readViewBody src=geml-parser/src/geml.ts#L1604-1623 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readViewBody()."}
 ===
 
-=== code {#checkFormChild src=geml-parser/src/geml.ts#L1647-1659 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/checkFormChild()."}
+=== code {#readDiagramBody src=geml-parser/src/geml.ts#L1630-1664 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDiagramBody()."}
 ===
 
-=== code {#checkFieldName src=geml-parser/src/geml.ts#L1665-1678 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/checkFieldName()."}
+=== code {#readTypedRawBody src=geml-parser/src/geml.ts#L1673-1679 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readTypedRawBody()."}
 ===
 
-=== code {#readFencedBlock src=geml-parser/src/geml.ts#L1680-1744 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/readFencedBlock()."}
+=== code {#checkFormChild src=geml-parser/src/geml.ts#L1707-1719 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkFormChild()."}
 ===
 
-=== code {#backtickShield src=geml-parser/src/geml.ts#L1759-1769 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/backtickShield()."}
+=== code {#checkFieldName src=geml-parser/src/geml.ts#L1725-1738 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkFieldName()."}
 ===
 
-=== code {#markdownCodeRuns src=geml-parser/src/geml.ts#L1796-1843 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/markdownCodeRuns()."}
+=== code {#readFencedBlock src=geml-parser/src/geml.ts#L1740-1804 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readFencedBlock()."}
 ===
 
-=== code {#opensBlock src=geml-parser/src/geml.ts#L1847-1851 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/opensBlock()."}
+=== code {#tickOpen src=geml-parser/src/geml.ts#L1819-1825 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tickOpen()."}
 ===
 
-=== code {#footnoteEnd src=geml-parser/src/geml.ts#L1856-1865 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/footnoteEnd()."}
+=== code {#tickClose src=geml-parser/src/geml.ts#L1827-1835 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tickClose()."}
 ===
 
-=== code {#shieldFor src=geml-parser/src/geml.ts#L1869-1874 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/shieldFor()."}
+=== code {#backtickShield src=geml-parser/src/geml.ts#L1837-1879 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/backtickShield()."}
 ===
 
-=== code {#markdownBlockRuns src=geml-parser/src/geml.ts#L1909-1938 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/markdownBlockRuns()."}
+=== code {#markdownCodeRuns src=geml-parser/src/geml.ts#L1906-1953 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/markdownCodeRuns()."}
 ===
 
-=== code {#structureFor src=geml-parser/src/geml.ts#L1940-1978 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/structureFor()."}
+=== code {#opensBlock src=geml-parser/src/geml.ts#L1957-1961 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/opensBlock()."}
 ===
 
-=== code {#knownTo src=geml-parser/src/geml.ts#L1981-1981 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/knownTo."}
+=== code {#footnoteEnd src=geml-parser/src/geml.ts#L1966-1975 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/footnoteEnd()."}
 ===
 
-=== code {#scanProse src=geml-parser/src/geml.ts#L1996-2014 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/scanProse()."}
+=== code {#shieldFor src=geml-parser/src/geml.ts#L1979-1984 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/shieldFor()."}
 ===
 
-=== code {#scanBlocks src=geml-parser/src/geml.ts#L2016-2198 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/scanBlocks()."}
+=== code {#markdownBlockRuns src=geml-parser/src/geml.ts#L2019-2048 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/markdownBlockRuns()."}
 ===
 
-=== code {#inexactMessage .leaf src=geml-parser/src/geml.ts#L2202-2204 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/inexactMessage()."}
+=== code {#structureFor src=geml-parser/src/geml.ts#L2050-2088 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/structureFor()."}
 ===
 
-=== code {#parseData src=geml-parser/src/geml.ts#L2206-2215 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/parseData()."}
+=== code {#knownTo src=geml-parser/src/geml.ts#L2091-2091 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/knownTo."}
 ===
 
-=== code {#chartSourceTable src=geml-parser/src/geml.ts#L2233-2269 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/chartSourceTable()."}
+=== code {#scanProse src=geml-parser/src/geml.ts#L2106-2124 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanProse()."}
 ===
 
-=== code {#inferDataFormat src=geml-parser/src/geml.ts#L2271-2271 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/inferDataFormat."}
+=== code {#scanBlocks src=geml-parser/src/geml.ts#L2126-2314 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanBlocks()."}
 ===
 
-=== code {#trimWhiteSpaceEnd src=geml-parser/src/geml.ts#L2283-2287 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/trimWhiteSpaceEnd()."}
+=== code {#inexactMessage .leaf src=geml-parser/src/geml.ts#L2318-2320 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/inexactMessage()."}
 ===
 
-=== code {#partOf src=geml-parser/src/geml.ts#L2292-2295 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/partOf()."}
+=== code {#parseData src=geml-parser/src/geml.ts#L2322-2331 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseData()."}
 ===
 
-=== code {#soleParagraph src=geml-parser/src/geml.ts#L2299-2304 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/soleParagraph()."}
+=== code {#chartSourceTable src=geml-parser/src/geml.ts#L2349-2385 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/chartSourceTable()."}
 ===
 
-=== code {#chainSitesIn src=geml-parser/src/geml.ts#L2324-2347 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/chainSitesIn()."}
+=== code {#trimWhiteSpaceEnd src=geml-parser/src/geml.ts#L2398-2402 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/trimWhiteSpaceEnd()."}
 ===
 
-=== code {#detectTransclusionCycles src=geml-parser/src/geml.ts#L2349-2414 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/detectTransclusionCycles()."}
+=== code {#partOf src=geml-parser/src/geml.ts#L2407-2410 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/partOf()."}
 ===
 
-=== code {#reportBorrowedVocabularies src=geml-parser/src/geml.ts#L2440-2458 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/reportBorrowedVocabularies()."}
+=== code {#soleParagraph src=geml-parser/src/geml.ts#L2414-2419 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/soleParagraph()."}
 ===
 
-=== code {#projectableInlines src=geml-parser/src/geml.ts#L2465-2481 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/projectableInlines()."}
+=== code {#chainSitesIn src=geml-parser/src/geml.ts#L2439-2462 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/chainSitesIn()."}
 ===
 
-=== code {#DocReads-parsed .leaf name="DocReads.parsed" src=geml-parser/src/geml.ts#L2489-2489 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/DocReads#parsed()."}
+=== code {#detectTransclusionCycles src=geml-parser/src/geml.ts#L2464-2529 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/detectTransclusionCycles()."}
 ===
 
-=== code {#DocReads-text .leaf name="DocReads.text" src=geml-parser/src/geml.ts#L2489-2489 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/DocReads#text()."}
+=== code {#reportBorrowedVocabularies src=geml-parser/src/geml.ts#L2555-2573 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportBorrowedVocabularies()."}
 ===
 
-=== code {#docReads src=geml-parser/src/geml.ts#L2490-2505 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/docReads()."}
+=== code {#proseRunKeys src=geml-parser/src/geml.ts#L2584-2591 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRunKeys()."}
 ===
 
-=== code {#validateProjections src=geml-parser/src/geml.ts#L2507-2529 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/validateProjections()."}
+=== code {#projectableInlines src=geml-parser/src/geml.ts#L2593-2604 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/projectableInlines()."}
 ===
 
-=== code {#relJoinPath src=geml-parser/src/geml.ts#L2532-2547 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/relJoinPath()."}
+=== code {#DocReads-parsed .leaf name="DocReads.parsed" src=geml-parser/src/geml.ts#L2612-2612 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/DocReads#parsed()."}
 ===
 
-=== code {#relDirPath src=geml-parser/src/geml.ts#L2549-2552 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/relDirPath()."}
+=== code {#DocReads-text .leaf name="DocReads.text" src=geml-parser/src/geml.ts#L2612-2612 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/DocReads#text()."}
 ===
 
-=== code {#gatherEmbeds src=geml-parser/src/geml.ts#L2555-2559 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/gatherEmbeds()."}
+=== code {#docReads src=geml-parser/src/geml.ts#L2613-2628 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/docReads()."}
 ===
 
-=== code {#tableFromDocument src=geml-parser/src/geml.ts#L2566-2583 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/tableFromDocument()."}
+=== code {#validateProjections src=geml-parser/src/geml.ts#L2630-2652 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateProjections()."}
 ===
 
-=== code {#checkReservedMetaId src=geml-parser/src/geml.ts#L2591-2620 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/checkReservedMetaId()."}
+=== code {#relJoinPath src=geml-parser/src/geml.ts#L2655-2670 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relJoinPath()."}
 ===
 
-=== code {#borrow src=geml-parser/src/geml.ts#L2626-2631 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/borrow()."}
+=== code {#relDirPath src=geml-parser/src/geml.ts#L2672-2675 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relDirPath()."}
 ===
 
-=== code {#overBudget src=geml-parser/src/geml.ts#L2633-2635 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/overBudget()."}
+=== code {#gatherEmbeds src=geml-parser/src/geml.ts#L2678-2682 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/gatherEmbeds()."}
 ===
 
-=== code {#resolveTableSources src=geml-parser/src/geml.ts#L2637-2681 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/resolveTableSources()."}
+=== code {#tableFromDocument src=geml-parser/src/geml.ts#L2689-2706 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tableFromDocument()."}
 ===
 
-=== code {#copyRelation src=geml-parser/src/geml.ts#L2686-2696 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/copyRelation()."}
+=== code {#checkReservedMetaId src=geml-parser/src/geml.ts#L2714-2743 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkReservedMetaId()."}
 ===
 
-=== code {#deferBlock src=geml-parser/src/geml.ts#L2701-2708 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/deferBlock()."}
+=== code {#borrow src=geml-parser/src/geml.ts#L2749-2755 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/borrow()."}
 ===
 
-=== code {#defers src=geml-parser/src/geml.ts#L2713-2721 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/defers()."}
+=== code {#overBudget src=geml-parser/src/geml.ts#L2757-2759 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/overBudget()."}
 ===
 
-=== code {#relationBlock src=geml-parser/src/geml.ts#L2723-2734 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/relationBlock()."}
+=== code {#resolveTableSources src=geml-parser/src/geml.ts#L2761-2805 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveTableSources()."}
 ===
 
-=== code {#remoteRelation src=geml-parser/src/geml.ts#L2737-2781 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/remoteRelation()."}
+=== code {#copyRelation src=geml-parser/src/geml.ts#L2810-2820 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/copyRelation()."}
 ===
 
-=== code {#resolveViewSources src=geml-parser/src/geml.ts#L2783-2924 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/resolveViewSources()."}
+=== code {#deferBlock src=geml-parser/src/geml.ts#L2825-2832 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/deferBlock()."}
 ===
 
-=== code {#blockCaption .leaf src=geml-parser/src/geml.ts#L2926-2929 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/blockCaption()."}
+=== code {#defers src=geml-parser/src/geml.ts#L2837-2845 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/defers()."}
 ===
 
-=== code {#gatherIds src=geml-parser/src/geml.ts#L2935-2944 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/gatherIds()."}
+=== code {#relationBlock src=geml-parser/src/geml.ts#L2847-2858 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relationBlock()."}
 ===
 
-=== code {#vocabularyOf src=geml-parser/src/geml.ts#L2962-2964 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/vocabularyOf()."}
+=== code {#remoteRelation src=geml-parser/src/geml.ts#L2861-2915 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/remoteRelation()."}
 ===
 
-=== code {#metaOf src=geml-parser/src/geml.ts#L2972-2974 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/metaOf()."}
+=== code {#relationOfRecords src=geml-parser/src/geml.ts#L2917-2924 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relationOfRecords()."}
 ===
 
-=== code {#collectMeta src=geml-parser/src/geml.ts#L2976-3019 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/collectMeta()."}
+=== code {#dataRelation src=geml-parser/src/geml.ts#L2931-2944 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/dataRelation()."}
 ===
 
-=== code {#blockFromDocument src=geml-parser/src/geml.ts#L3028-3058 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/blockFromDocument()."}
+=== code {#resolveViewSources src=geml-parser/src/geml.ts#L2946-3095 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveViewSources()."}
 ===
 
-=== code {#scanForCoordinates src=geml-parser/src/geml.ts#L3074-3081 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/scanForCoordinates()."}
+=== code {#blockCaption .leaf src=geml-parser/src/geml.ts#L3097-3100 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockCaption()."}
 ===
 
-=== code {#borrowedFiles src=geml-parser/src/geml.ts#L3087-3094 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/borrowedFiles()."}
+=== code {#gatherIds src=geml-parser/src/geml.ts#L3106-3115 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/gatherIds()."}
 ===
 
-=== code {#validateCoordRef src=geml-parser/src/geml.ts#L3102-3182 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/validateCoordRef()."}
+=== code {#vocabularyOf src=geml-parser/src/geml.ts#L3133-3135 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/vocabularyOf()."}
 ===
 
-=== code {#blockMarkersOf src=geml-parser/src/geml.ts#L3186-3194 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/blockMarkersOf()."}
+=== code {#metaOf src=geml-parser/src/geml.ts#L3143-3145 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/metaOf()."}
 ===
 
-=== code {#htmlAnchorsOf src=geml-parser/src/geml.ts#L3211-3234 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/htmlAnchorsOf()."}
+=== code {#collectMeta src=geml-parser/src/geml.ts#L3147-3190 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectMeta()."}
 ===
 
-=== code {#outsideCodeSpans src=geml-parser/src/geml.ts#L3239-3253 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/outsideCodeSpans()."}
+=== code {#blockFromDocument src=geml-parser/src/geml.ts#L3199-3229 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockFromDocument()."}
 ===
 
-=== code {#htmlAttributes src=geml-parser/src/geml.ts#L3260-3267 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/htmlAttributes()."}
+=== code {#scanForCoordinates src=geml-parser/src/geml.ts#L3245-3252 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanForCoordinates()."}
 ===
 
-=== code {#validateWikilink src=geml-parser/src/geml.ts#L3276-3292 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/validateWikilink()."}
+=== code {#borrowedFiles src=geml-parser/src/geml.ts#L3258-3265 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/borrowedFiles()."}
 ===
 
-=== code {#validateRefs src=geml-parser/src/geml.ts#L3294-3378 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/validateRefs()."}
+=== code {#validateCoordRef src=geml-parser/src/geml.ts#L3273-3355 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateCoordRef()."}
 ===
 
-=== code {#parseSourceRoute src=geml-parser/src/geml.ts#L3393-3410 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/parseSourceRoute()."}
+=== code {#blockMarkersOf src=geml-parser/src/geml.ts#L3359-3367 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockMarkersOf()."}
 ===
 
-=== code {#sliceSourceRange src=geml-parser/src/geml.ts#L3414-3423 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/sliceSourceRange()."}
+=== code {#htmlAnchorsOf src=geml-parser/src/geml.ts#L3384-3407 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/htmlAnchorsOf()."}
 ===
 
-=== code {#resolveCodeSources src=geml-parser/src/geml.ts#L3425-3465 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/resolveCodeSources()."}
+=== code {#outsideCodeSpans src=geml-parser/src/geml.ts#L3412-3426 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/outsideCodeSpans()."}
 ===
 
-=== code {#resolveDataSources src=geml-parser/src/geml.ts#L3474-3536 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/resolveDataSources()."}
+=== code {#htmlAttributes src=geml-parser/src/geml.ts#L3433-3440 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/htmlAttributes()."}
 ===
 
-=== code {#recordsToTable src=geml-parser/src/geml.ts#L3545-3587 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/recordsToTable()."}
+=== code {#validateWikilink src=geml-parser/src/geml.ts#L3449-3465 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateWikilink()."}
 ===
 
-=== code {#resolveCharts src=geml-parser/src/geml.ts#L3591-3694 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/resolveCharts()."}
+=== code {#validateRefs src=geml-parser/src/geml.ts#L3467-3551 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateRefs()."}
 ===
 
-=== code {#parse src=geml-parser/src/geml.ts#L3696-3765 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/parse()."}
+=== code {#parseSourceRoute src=geml-parser/src/geml.ts#L3566-3583 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseSourceRoute()."}
 ===
 
-=== code {#idOfHeading src=geml-parser/src/geml.ts#L3792-3794 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/idOfHeading()."}
+=== code {#sliceSourceRange src=geml-parser/src/geml.ts#L3587-3596 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sliceSourceRange()."}
 ===
 
-=== code {#foldFence src=geml-parser/src/geml.ts#L3813-3846 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/foldFence()."}
+=== code {#resolveCodeSources src=geml-parser/src/geml.ts#L3598-3638 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveCodeSources()."}
 ===
 
-=== code {#continuations src=geml-parser/src/geml.ts#L3853-3870 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/continuations()."}
+=== code {#resolveDataSources src=geml-parser/src/geml.ts#L3647-3709 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveDataSources()."}
 ===
 
-=== code {#fenceClose src=geml-parser/src/geml.ts#L3874-3882 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/fenceClose()."}
+=== code {#recordsToTable src=geml-parser/src/geml.ts#L3718-3751 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/recordsToTable()."}
 ===
 
-=== code {#sectionEnd src=geml-parser/src/geml.ts#L3890-3909 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/sectionEnd()."}
+=== code {#resolveCharts src=geml-parser/src/geml.ts#L3755-3867 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveCharts()."}
 ===
 
-=== code {#keysOf src=geml-parser/src/geml.ts#L3919-3925 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/keysOf()."}
+=== code {#parse src=geml-parser/src/geml.ts#L3869-3941 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parse()."}
 ===
 
-=== code {#collectSpans src=geml-parser/src/geml.ts#L3927-3999 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/collectSpans()."}
+=== code {#idOfHeading src=geml-parser/src/geml.ts#L3968-3970 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/idOfHeading()."}
 ===
 
-=== code {#stripEol src=geml-parser/src/geml.ts#L4003-4005 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/stripEol()."}
+=== code {#foldFence src=geml-parser/src/geml.ts#L3989-4022 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/foldFence()."}
 ===
 
-=== code {#trimSpaceTabEnd src=geml-parser/src/geml.ts#L4014-4022 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/trimSpaceTabEnd()."}
+=== code {#continuations src=geml-parser/src/geml.ts#L4029-4046 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/continuations()."}
 ===
 
-=== code {#blockSpans src=geml-parser/src/geml.ts#L4024-4033 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/blockSpans()."}
+=== code {#fenceClose src=geml-parser/src/geml.ts#L4050-4058 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/fenceClose()."}
 ===
 
-=== code {#unitSpans src=geml-parser/src/geml.ts#L4050-4057 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/unitSpans()."}
+=== code {#sectionEnd src=geml-parser/src/geml.ts#L4066-4085 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sectionEnd()."}
 ===
 
-=== code {#selectEmbed src=geml-parser/src/geml.ts#L4070-4075 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/selectEmbed()."}
+=== code {#keysOf src=geml-parser/src/geml.ts#L4095-4101 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/keysOf()."}
 ===
 
-=== code {#narrowEmbed src=geml-parser/src/geml.ts#L4087-4098 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/narrowEmbed()."}
+=== code {#collectSpans src=geml-parser/src/geml.ts#L4103-4175 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectSpans()."}
 ===
 
-=== code {#embedCoordinate src=geml-parser/src/geml.ts#L4104-4117 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/embedCoordinate()."}
+=== code {#stripEol src=geml-parser/src/geml.ts#L4179-4181 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/stripEol()."}
 ===
 
-=== code {#findEmbedTarget src=geml-parser/src/geml.ts#L4119-4132 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/findEmbedTarget()."}
+=== code {#trimSpaceTabEnd src=geml-parser/src/geml.ts#L4190-4198 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/trimSpaceTabEnd()."}
 ===
 
-=== code {#findDeclaredTarget src=geml-parser/src/geml.ts#L4134-4153 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/findDeclaredTarget()."}
+=== code {#blockSpans src=geml-parser/src/geml.ts#L4200-4209 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockSpans()."}
 ===
 
-=== code {#proseRunTargets src=geml-parser/src/geml.ts#L4164-4171 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/proseRunTargets()."}
+=== code {#unitSpans src=geml-parser/src/geml.ts#L4226-4233 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/unitSpans()."}
 ===
 
-=== code {#collectRunTargets src=geml-parser/src/geml.ts#L4173-4213 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/collectRunTargets()."}
+=== code {#selectEmbed src=geml-parser/src/geml.ts#L4246-4251 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/selectEmbed()."}
 ===
 
-=== code {#proseRuns src=geml-parser/src/geml.ts#L4232-4284 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/proseRuns()."}
+=== code {#narrowEmbed src=geml-parser/src/geml.ts#L4263-4274 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowEmbed()."}
 ===
 
-=== code {#runAddress .leaf src=geml-parser/src/geml.ts#L4288-4302 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/runAddress()."}
+=== code {#embedCoordinate src=geml-parser/src/geml.ts#L4280-4293 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/embedCoordinate()."}
 ===
 
-=== code {#addressedUnits src=geml-parser/src/geml.ts#L4304-4329 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/addressedUnits()."}
+=== code {#findEmbedTarget src=geml-parser/src/geml.ts#L4295-4308 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findEmbedTarget()."}
 ===
 
-=== code {#splitLines src=geml-parser/src/geml.ts#L4336-4338 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/splitLines()."}
+=== code {#findDeclaredTarget src=geml-parser/src/geml.ts#L4310-4324 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findDeclaredTarget()."}
 ===
 
-=== code {#newlineOf src=geml-parser/src/geml.ts#L4346-4348 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/newlineOf()."}
+=== code {#proseRunTargets src=geml-parser/src/geml.ts#L4335-4342 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRunTargets()."}
 ===
 
-=== code {#toLf src=geml-parser/src/geml.ts#L4349-4351 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/toLf()."}
+=== code {#collectRunTargets src=geml-parser/src/geml.ts#L4344-4384 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectRunTargets()."}
 ===
 
-=== code {#toNewline src=geml-parser/src/geml.ts#L4352-4355 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/toNewline()."}
+=== code {#proseRuns src=geml-parser/src/geml.ts#L4403-4455 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRuns()."}
 ===
 
-=== code {#narrowToHead src=geml-parser/src/geml.ts#L4363-4365 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/narrowToHead()."}
+=== code {#runAddress .leaf src=geml-parser/src/geml.ts#L4459-4473 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/runAddress()."}
 ===
 
-=== code {#headLines src=geml-parser/src/geml.ts#L4371-4378 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/headLines()."}
+=== code {#addressedUnits src=geml-parser/src/geml.ts#L4475-4500 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/addressedUnits()."}
 ===
 
-=== code {#closeFenceLine src=geml-parser/src/geml.ts#L4385-4392 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/closeFenceLine()."}
+=== code {#splitLines src=geml-parser/src/geml.ts#L4507-4509 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/splitLines()."}
 ===
 
-=== code {#narrowToBody src=geml-parser/src/geml.ts#L4397-4399 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/narrowToBody()."}
+=== code {#newlineOf src=geml-parser/src/geml.ts#L4517-4519 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/newlineOf()."}
 ===
 
-=== code {#narrowToIntro src=geml-parser/src/geml.ts#L4410-4419 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/narrowToIntro()."}
+=== code {#toLf src=geml-parser/src/geml.ts#L4520-4522 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/toLf()."}
 ===
 
-=== code {#sliceUnit src=geml-parser/src/geml.ts#L4425-4432 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/sliceUnit()."}
+=== code {#toNewline src=geml-parser/src/geml.ts#L4523-4526 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/toNewline()."}
 ===
 
-=== code {#findBlockSite src=geml-parser/src/geml.ts#L4439-4458 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/findBlockSite()."}
+=== code {#narrowToHead src=geml-parser/src/geml.ts#L4534-4536 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToHead()."}
 ===
 
-=== code {#sectionEndIndex .leaf src=geml-parser/src/geml.ts#L4466-4473 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/sectionEndIndex()."}
+=== code {#foldedHead src=geml-parser/src/geml.ts#L4550-4560 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/foldedHead()."}
 ===
 
-=== code {#historyPathFor src=geml-parser/src/geml.ts#L4480-4482 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/historyPathFor()."}
+=== code {#headLines src=geml-parser/src/geml.ts#L4567-4574 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headLines()."}
 ===
 
-=== code {#isCliInvocation src=geml-parser/src/geml.ts#L4513-4533 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/isCliInvocation()."}
+=== code {#closeFenceLine src=geml-parser/src/geml.ts#L4581-4588 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/closeFenceLine()."}
 ===
 
-=== code {#realOf src=geml-parser/src/geml.ts#L4537-4543 anchor="scip-typescript npm @geml/geml 1.13.1 src/`geml.ts`/realOf()."}
+=== code {#narrowToBody src=geml-parser/src/geml.ts#L4593-4595 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToBody()."}
+===
+
+=== code {#narrowToIntro src=geml-parser/src/geml.ts#L4606-4615 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToIntro()."}
+===
+
+=== code {#sliceUnit src=geml-parser/src/geml.ts#L4621-4628 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sliceUnit()."}
+===
+
+=== code {#siteIndex src=geml-parser/src/geml.ts#L4644-4664 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/siteIndex()."}
+===
+
+=== code {#findBlockSite src=geml-parser/src/geml.ts#L4666-4685 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findBlockSite()."}
+===
+
+=== code {#sectionEndIndex .leaf src=geml-parser/src/geml.ts#L4693-4700 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sectionEndIndex()."}
+===
+
+=== code {#historyPathFor src=geml-parser/src/geml.ts#L4707-4709 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/historyPathFor()."}
+===
+
+=== code {#isCliInvocation src=geml-parser/src/geml.ts#L4740-4760 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isCliInvocation()."}
+===
+
+=== code {#realOf src=geml-parser/src/geml.ts#L4764-4770 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/realOf()."}
 ===
 
 === table {#calls format=csv}
 from,                        to,                                                     kind, confidence
 #labeledClose,               #reLit,                                                 call,
 #readerProblems,             #FormatReader-read,                                     call,
+#sourceFormat,               #builtinFormat,                                         call,
 #sourceFormat,               #readerForPath,                                         call,
 #readDataSource,             #parseDataBody,                                         call,
 #readDataSource,             geml-parser--diagnostics.ts.geml#normalizeSource,       call,
@@ -464,6 +489,9 @@ from,                        to,                                                
 #parseDataBody,              geml-parser--ijson.ts.geml#iJsonFault,                  call,
 #parseDataBody,              geml-parser--ijson.ts.geml#iJsonFault,                  call,
 #parseDataBody,              geml-parser--ijson.ts.geml#inexactNumber,               call,
+#parseDataBody,              geml-parser--ijson.ts.geml#lineCounter,                 call,
+#parseDataBody,              geml-parser--ijson.ts.geml#noteRecordKeys,              call,
+#parseDataBody,              geml-parser--ijson.ts.geml#noteRecordKeys,              call,
 #parseDataBody,              geml-parser--ijson.ts.geml#numberLiterals,              call,
 #parseDataBody,              geml-parser--ijson.ts.geml#numberLiterals,              call,
 #parseDataBody,              geml-parser--ijson.ts.geml#tooDeep,                     call,
@@ -471,6 +499,7 @@ from,                        to,                                                
 #parseDataBody,              geml-parser--ijson.ts.geml#valueFault,                  call,
 #parseDataBody,              geml-parser--ijson.ts.geml#valueFault,                  call,
 #parseDataBody,              geml-parser--ijson.ts.geml#valueFault,                  call,
+#parseDataBody,              geml-parser--table.ts.geml#delimitedRecords,            call,
 #parseDataBody,              geml-parser--yaml.ts.geml#parseYaml,                    call,
 #jsonErrorLine,              #jsonErrorOffset,                                       call,
 #reportDuplicateNames,       geml-parser--attrs.ts.geml#duplicateNames,              call,
@@ -485,6 +514,7 @@ from,                        to,                                                
 #lastAttrObjectLike,         #looksLikeAttrObject,                                   call,
 #lastAttrObjectLike,         geml-parser--inline.ts.geml#backtickRun,                call,
 #lastAttrObjectLike,         geml-parser--inline.ts.geml#findCodeSpanClose,          call,
+#isCloseFence,               #trimSpaceTabEnd,                                       call,
 #headingId,                  #nameKey,                                               call,
 #headingId,                  #nameKey,                                               call,
 #headingId,                  #nameKey,                                               call,
@@ -501,12 +531,16 @@ from,                        to,                                                
 #withoutCodeSpans,           geml-parser--inline.ts.geml#backtickRun,                call,
 #withoutCodeSpans,           geml-parser--inline.ts.geml#findCodeSpanClose,          call,
 #slug,                       #withoutCodeSpans,                                      call,
+#slug,                       geml-parser--attrs.ts.geml#nfd,                         call,
 #slug,                       geml-parser--table.ts.geml#trimWhiteSpace,              call,
+#nameKey,                    geml-parser--attrs.ts.geml#nfd,                         call,
 #interpolate,                geml-parser--inline.ts.geml#backtickRun,                call,
 #interpolate,                geml-parser--inline.ts.geml#findCodeSpanClose,          call,
 #interpolate,                geml-parser--inline.ts.geml#lineOf,                     call,
+#interpolate,                geml-parser--inline.ts.geml#markOf,                     call,
 #registerId,                 #nameKey,                                               call,
 #makeListItem,               #interpolate,                                           call,
+#makeListItem,               geml-parser--inline.ts.geml#expandMarks,                call,
 #makeListItem,               geml-parser--inline.ts.geml#parseInline,                call,
 #parseList,                  #indentColumns,                                         call,
 #parseList,                  #makeListItem,                                          call,
@@ -514,6 +548,7 @@ from,                        to,                                                
 #parseList,                  #matchMarker,                                           call,
 #parseList,                  #matchMarker,                                           call,
 #parseList,                  #matchMarker,                                           call,
+#documentLines,              geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #scanFenceBody,              #isCloseFence,                                          call,
 #scanFenceBody,              #labeledClose,                                          call,
 #scanFenceBody,              #nameKey,                                               call,
@@ -524,6 +559,7 @@ from,                        to,                                                
 #recordEmbedSrc,             #partOf,                                                call,
 #recordEmbedSrc,             #partOf,                                                call,
 #recordEmbedSrc,             geml-parser--inline.ts.geml#isSafeUrl,                  call,
+#readDataBody,               #nameKey,                                               call,
 #readDataBody,               #nameKey,                                               call,
 #readDataBody,               #nameKey,                                               call,
 #readDataBody,               #parseDataBody,                                         call,
@@ -552,6 +588,10 @@ from,                        to,                                                
 #readFencedBlock,            geml-parser--attrs.ts.geml#coerce,                      call,
 #readFencedBlock,            geml-parser--attrs.ts.geml#parseAttrs,                  call,
 #readFencedBlock,            geml-parser--ijson.ts.geml#inexactNumber,               call,
+#backtickShield,             #fenceClose,                                            call,
+#backtickShield,             #foldFence,                                             call,
+#backtickShield,             #tickClose,                                             call,
+#backtickShield,             #tickOpen,                                              call,
 #markdownCodeRuns,           #matchHeading,                                          call,
 #opensBlock,                 #matchHeading,                                          call,
 #footnoteEnd,                #opensBlock,                                            call,
@@ -563,6 +603,7 @@ from,                        to,                                                
 #structureFor,               #matchHeading,                                          call,
 #structureFor,               #shieldFor,                                             call,
 #scanProse,                  #interpolate,                                           call,
+#scanProse,                  geml-parser--inline.ts.geml#expandMarks,                call,
 #scanProse,                  geml-parser--inline.ts.geml#parseInline,                call,
 #scanBlocks,                 #clip,                                                  call,
 #scanBlocks,                 #clip,                                                  call,
@@ -585,14 +626,16 @@ from,                        to,                                                
 #scanBlocks,                 #structureFor,                                          call,
 #scanBlocks,                 geml-parser--attrs.ts.geml#parseAttrs,                  call,
 #scanBlocks,                 geml-parser--attrs.ts.geml#parseAttrs,                  call,
+#scanBlocks,                 geml-parser--inline.ts.geml#expandMarks,                call,
+#scanBlocks,                 geml-parser--inline.ts.geml#expandMarks,                call,
 #scanBlocks,                 geml-parser--inline.ts.geml#parseInline,                call,
 #scanBlocks,                 geml-parser--inline.ts.geml#parseInline,                call,
 #parseData,                  geml-parser--attrs.ts.geml#coerce,                      call,
 #chartSourceTable,           #borrow,                                                call,
-#chartSourceTable,           #inferDataFormat,                                       call,
 #chartSourceTable,           #overBudget,                                            call,
 #chartSourceTable,           geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #chartSourceTable,           geml-parser--inline.ts.geml#schemeOf,                   call,
+#chartSourceTable,           geml-parser--table.ts.geml#delimitedFormatOf,           call,
 #chartSourceTable,           geml-parser--table.ts.geml#parseTable,                  call,
 #chainSitesIn,               #partOf,                                                call,
 #detectTransclusionCycles,   #chainSitesIn,                                          call,
@@ -608,10 +651,11 @@ from,                        to,                                                
 #reportBorrowedVocabularies, #relJoinPath,                                           call,
 #reportBorrowedVocabularies, geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #reportBorrowedVocabularies, geml-parser--profiles.ts.geml#unrecognizedVocabularies, call,
+#proseRunKeys,               #nameKey,                                               call,
+#proseRunKeys,               #proseRunTargets,                                       call,
 #projectableInlines,         #nameKey,                                               call,
-#projectableInlines,         #nameKey,                                               call,
-#projectableInlines,         #nameKey,                                               call,
-#projectableInlines,         #proseRunTargets,                                       call,
+#projectableInlines,         #proseRunKeys,                                          call,
+#projectableInlines,         #siteIndex,                                             call,
 #projectableInlines,         #soleParagraph,                                         call,
 #docReads,                   #DocReads-parsed,                                       call,
 #docReads,                   #DocReads-text,                                         call,
@@ -619,16 +663,16 @@ from,                        to,                                                
 #validateProjections,        #docReads,                                              call,
 #validateProjections,        #DocReads-parsed,                                       call,
 #validateProjections,        #projectableInlines,                                    call,
+#gatherEmbeds,               #documentLines,                                         call,
 #gatherEmbeds,               #scanBlocks,                                            call,
 #gatherEmbeds,               #vocabularyOf,                                          call,
-#gatherEmbeds,               geml-parser--diagnostics.ts.geml#normalizeSource,       call,
+#tableFromDocument,          #documentLines,                                         call,
 #tableFromDocument,          #nameKey,                                               call,
 #tableFromDocument,          #nameKey,                                               call,
 #tableFromDocument,          #nameKey,                                               call,
 #tableFromDocument,          #nameKey,                                               call,
 #tableFromDocument,          #scanBlocks,                                            call,
 #tableFromDocument,          #vocabularyOf,                                          call,
-#tableFromDocument,          geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #checkReservedMetaId,        #nameKey,                                               call,
 #checkReservedMetaId,        #nameKey,                                               call,
 #checkReservedMetaId,        #nameKey,                                               call,
@@ -640,20 +684,28 @@ from,                        to,                                                
 #resolveTableSources,        geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #resolveTableSources,        geml-parser--inline.ts.geml#schemeOf,                   call,
 #resolveTableSources,        geml-parser--table.ts.geml#parseTable,                  call,
+#copyRelation,               geml-parser--table.ts.geml#copyCell,                    call,
 #deferBlock,                 #nameKey,                                               call,
 #defers,                     geml-parser--inline.ts.geml#schemeOf,                   call,
 #relationBlock,              #nameKey,                                               call,
 #relationBlock,              #nameKey,                                               call,
-#remoteRelation,             #findBlockSite,                                         call,
+#remoteRelation,             #defers,                                                call,
+#remoteRelation,             #nameKey,                                               call,
 #remoteRelation,             #parse,                                                 call,
 #remoteRelation,             #relationBlock,                                         call,
+#remoteRelation,             #relationOfRecords,                                     call,
 #remoteRelation,             #relDirPath,                                            call,
 #remoteRelation,             #relJoinPath,                                           call,
+#remoteRelation,             #siteIndex,                                             call,
+#relationOfRecords,          geml-parser--table.ts.geml#recordRelation,              call,
+#dataRelation,               #nameKey,                                               call,
+#dataRelation,               #relationOfRecords,                                     call,
 #resolveViewSources,         #blockCaption,                                          call,
 #resolveViewSources,         #blockCaption,                                          call,
 #resolveViewSources,         #borrow,                                                call,
 #resolveViewSources,         #copyRelation,                                          call,
 #resolveViewSources,         #copyRelation,                                          call,
+#resolveViewSources,         #dataRelation,                                          call,
 #resolveViewSources,         #deferBlock,                                            call,
 #resolveViewSources,         #nameKey,                                               call,
 #resolveViewSources,         #nameKey,                                               call,
@@ -663,18 +715,20 @@ from,                        to,                                                
 #resolveViewSources,         #nameKey,                                               call,
 #resolveViewSources,         #nameKey,                                               call,
 #resolveViewSources,         #overBudget,                                            call,
+#resolveViewSources,         #overBudget,                                            call,
 #resolveViewSources,         #relDirPath,                                            call,
 #resolveViewSources,         #relJoinPath,                                           call,
 #resolveViewSources,         #remoteRelation,                                        call,
 #resolveViewSources,         geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #resolveViewSources,         geml-parser--inline.ts.geml#schemeOf,                   call,
+#resolveViewSources,         geml-parser--table.ts.geml#delimitedFormatOf,           call,
 #resolveViewSources,         geml-parser--table.ts.geml#deriveView,                  call,
 #resolveViewSources,         geml-parser--table.ts.geml#parseTable,                  call,
+#gatherIds,                  #documentLines,                                         call,
 #gatherIds,                  #nameKey,                                               call,
 #gatherIds,                  #proseRunTargets,                                       call,
 #gatherIds,                  #scanBlocks,                                            call,
 #gatherIds,                  #vocabularyOf,                                          call,
-#gatherIds,                  geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #vocabularyOf,               #collectMeta,                                           call,
 #vocabularyOf,               geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #vocabularyOf,               geml-parser--profiles.ts.geml#vocabularyFor,            call,
@@ -692,18 +746,18 @@ from,                        to,                                                
 #blockFromDocument,          #nameKey,                                               call,
 #blockFromDocument,          #scanForCoordinates,                                    call,
 #blockFromDocument,          geml-parser--coord.ts.geml#metaView,                    call,
+#scanForCoordinates,         #documentLines,                                         call,
 #scanForCoordinates,         #resolveDataSources,                                    call,
 #scanForCoordinates,         #resolveTableSources,                                   call,
 #scanForCoordinates,         #resolveViewSources,                                    call,
 #scanForCoordinates,         #scanBlocks,                                            call,
 #scanForCoordinates,         #vocabularyOf,                                          call,
-#scanForCoordinates,         geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #borrowedFiles,              #relDirPath,                                            call,
 #borrowedFiles,              #relJoinPath,                                           call,
 #validateCoordRef,           #blockFromDocument,                                     call,
 #validateCoordRef,           #defers,                                                call,
 #validateCoordRef,           #DocReads-text,                                         call,
-#validateCoordRef,           #findBlockSite,                                         call,
+#validateCoordRef,           #nameKey,                                               call,
 #validateCoordRef,           #nameKey,                                               call,
 #validateCoordRef,           #nameKey,                                               call,
 #validateCoordRef,           #nameKey,                                               call,
@@ -712,6 +766,7 @@ from,                        to,                                                
 #validateCoordRef,           #nameKey,                                               call,
 #validateCoordRef,           #relDirPath,                                            call,
 #validateCoordRef,           #relJoinPath,                                           call,
+#validateCoordRef,           #siteIndex,                                             call,
 #validateCoordRef,           geml-parser--coord.ts.geml#inlineProjection,            call,
 #validateCoordRef,           geml-parser--coord.ts.geml#metaView,                    call,
 #validateCoordRef,           geml-parser--coord.ts.geml#projectCoord,                call,
@@ -748,7 +803,10 @@ from,                        to,                                                
 #resolveDataSources,         #sliceSourceRange,                                      call,
 #resolveDataSources,         #sourceFormat,                                          call,
 #resolveDataSources,         geml-parser--inline.ts.geml#schemeOf,                   call,
+#recordsToTable,             #relationOfRecords,                                     call,
 #resolveCharts,              #chartSourceTable,                                      call,
+#resolveCharts,              #nameKey,                                               call,
+#resolveCharts,              #nameKey,                                               call,
 #resolveCharts,              #nameKey,                                               call,
 #resolveCharts,              #nameKey,                                               call,
 #resolveCharts,              #nameKey,                                               call,
@@ -758,6 +816,7 @@ from,                        to,                                                
 #resolveCharts,              #recordsToTable,                                        call,
 #resolveCharts,              #recordsToTable,                                        call,
 #resolveCharts,              #tableFromDocument,                                     call,
+#resolveCharts,              #tableFromDocument,                                     call,
 #resolveCharts,              geml-parser--chart.ts.geml#buildChart,                  call,
 #resolveCharts,              geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #resolveCharts,              geml-parser--inline.ts.geml#schemeOf,                   call,
@@ -765,6 +824,7 @@ from,                        to,                                                
 #parse,                      #checkReservedMetaId,                                   call,
 #parse,                      #collectMeta,                                           call,
 #parse,                      #detectTransclusionCycles,                              call,
+#parse,                      #documentLines,                                         call,
 #parse,                      #htmlAnchorsOf,                                         call,
 #parse,                      #nameKey,                                               call,
 #parse,                      #proseRunTargets,                                       call,
@@ -776,7 +836,6 @@ from,                        to,                                                
 #parse,                      #scanBlocks,                                            call,
 #parse,                      #validateProjections,                                   call,
 #parse,                      #validateRefs,                                          call,
-#parse,                      geml-parser--diagnostics.ts.geml#normalizeSource,       call,
 #parse,                      geml-parser--profiles.ts.geml#declaredVocabularies,     call,
 #parse,                      geml-parser--profiles.ts.geml#misnamespacedMetaKey,     call,
 #parse,                      geml-parser--profiles.ts.geml#unrecognizedVocabularies, call,
@@ -830,9 +889,7 @@ from,                        to,                                                
 #findEmbedTarget,            #nameKey,                                               call,
 #findEmbedTarget,            #proseRunTargets,                                       call,
 #findDeclaredTarget,         #nameKey,                                               call,
-#findDeclaredTarget,         #nameKey,                                               call,
-#findDeclaredTarget,         #nameKey,                                               call,
-#findDeclaredTarget,         #nameKey,                                               call,
+#findDeclaredTarget,         #siteIndex,                                             call,
 #proseRunTargets,            #collectRunTargets,                                     call,
 #proseRunTargets,            geml-parser--coord.ts.geml#metaView,                    call,
 #collectRunTargets,          #runAddress,                                            call,
@@ -847,12 +904,17 @@ from,                        to,                                                
 #addressedUnits,             geml-parser--selector.ts.geml#addressUnits,             call,
 #toNewline,                  #toLf,                                                  call,
 #narrowToHead,               #headLines,                                             call,
+#foldedHead,                 #foldFence,                                             call,
+#foldedHead,                 #stripEol,                                              call,
+#foldedHead,                 #stripEol,                                              call,
+#foldedHead,                 geml-parser--table.ts.geml#trimWhiteSpace,              call,
+#headLines,                  #foldedHead,                                            call,
 #headLines,                  #structureFor,                                          call,
 #headLines,                  geml-parser--diagnostics.ts.geml#normalizeSource,       call,
+#closeFenceLine,             #foldedHead,                                            call,
 #closeFenceLine,             #idOf,                                                  call,
 #closeFenceLine,             #isCloseFence,                                          call,
 #closeFenceLine,             #labeledClose,                                          call,
-#closeFenceLine,             #stripEol,                                              call,
 #closeFenceLine,             #stripEol,                                              call,
 #closeFenceLine,             #trimSpaceTabEnd,                                       call,
 #closeFenceLine,             geml-parser--attrs.ts.geml#parseAttrs,                  call,
@@ -865,6 +927,7 @@ from,                        to,                                                
 #sliceUnit,                  #narrowToHead,                                          call,
 #sliceUnit,                  #narrowToIntro,                                         call,
 #sliceUnit,                  #splitLines,                                            call,
+#siteIndex,                  #nameKey,                                               call,
 #findBlockSite,              #nameKey,                                               call,
 #findBlockSite,              #nameKey,                                               call,
 #isCliInvocation,            #realOf,                                                call,
@@ -874,149 +937,154 @@ from,                        to,                                                
 === table {#called-by format=csv}
 from,                                                  to,                          kind, site
 #labeledClose,                                         #reLit,                      call, geml-parser/src/geml.ts:73
-geml-parser--verbs.ts.geml#relinkMarkdown,             #reLit,                      call, geml-parser/src/verbs.ts:1340
-geml-parser--verbs.ts.geml#rewriteId,                  #reLit,                      call, geml-parser/src/verbs.ts:2070
-#scanFenceBody,                                        #labeledClose,               call, geml-parser/src/geml.ts:1260
-#fenceClose,                                           #labeledClose,               call, geml-parser/src/geml.ts:3877
-#closeFenceLine,                                       #labeledClose,               call, geml-parser/src/geml.ts:4390
-geml-parser--verbs.ts.geml#bodyRange,                  #labeledClose,               call, geml-parser/src/verbs.ts:2094
+geml-parser--verbs.ts.geml#relinkMarkdown,             #reLit,                      call, geml-parser/src/verbs.ts:1344
+geml-parser--verbs.ts.geml#rewriteId,                  #reLit,                      call, geml-parser/src/verbs.ts:2078
+#scanFenceBody,                                        #labeledClose,               call, geml-parser/src/geml.ts:1315
+#fenceClose,                                           #labeledClose,               call, geml-parser/src/geml.ts:4053
+#closeFenceLine,                                       #labeledClose,               call, geml-parser/src/geml.ts:4586
+geml-parser--verbs.ts.geml#bodyRange,                  #labeledClose,               call, geml-parser/src/verbs.ts:2104
 #readerProblems,                                       #FormatReader-read,          call, geml-parser/src/geml.ts:120
-#parseDataBody,                                        #FormatReader-read,          call, geml-parser/src/geml.ts:271
-geml-parser--verbs.ts.geml#setCoordSource,             #FormatReader-read,          call, geml-parser/src/verbs.ts:1706
-geml-parser--readers-node.ts.geml#loadReaders,         #readerProblems,             call, geml-parser/src/readers-node.ts:28
-#sourceFormat,                                         #readerForPath,              call, geml-parser/src/geml.ts:153
-#resolveDataSources,                                   #sourceFormat,               call, geml-parser/src/geml.ts:3497
-geml-parser--verbs.ts.geml#setCoordSource,             #sourceFormat,               call, geml-parser/src/verbs.ts:1686
-geml-parser--verbs.ts.geml#setCoordSource,             #readDataSource,             call, geml-parser/src/verbs.ts:1726
-#parseDataBody,                                        #stepsText,                  call, geml-parser/src/geml.ts:279
-geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1704
-geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1709
-geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1712
-#readDataSource,                                       #parseDataBody,              call, geml-parser/src/geml.ts:164
-#readDataBody,                                         #parseDataBody,              call, geml-parser/src/geml.ts:1443
-#resolveDataSources,                                   #parseDataBody,              call, geml-parser/src/geml.ts:3526
-#resolveCharts,                                        #parseDataBody,              call, geml-parser/src/geml.ts:3639
-#parseDataBody,                                        #jsonErrorLine,              call, geml-parser/src/geml.ts:207
-#jsonErrorLine,                                        #jsonErrorOffset,            call, geml-parser/src/geml.ts:303
-#readFencedBlock,                                      #reportDuplicateNames,       call, geml-parser/src/geml.ts:1689
-#scanBlocks,                                           #reportDuplicateNames,       call, geml-parser/src/geml.ts:2064
-#readFencedBlock,                                      #reportOddNames,             call, geml-parser/src/geml.ts:1688
-#scanBlocks,                                           #reportOddNames,             call, geml-parser/src/geml.ts:2063
-#markdownCodeRuns,                                     #matchHeading,               call, geml-parser/src/geml.ts:1832
-#opensBlock,                                           #matchHeading,               call, geml-parser/src/geml.ts:1848
-#structureFor,                                         #matchHeading,               call, geml-parser/src/geml.ts:1966
-#structureFor,                                         #matchHeading,               call, geml-parser/src/geml.ts:1971
-#scanBlocks,                                           #matchHeading,               call, geml-parser/src/geml.ts:2057
-#scanBlocks,                                           #matchHeading,               call, geml-parser/src/geml.ts:2130
-#sectionEnd,                                           #matchHeading,               call, geml-parser/src/geml.ts:3904
-#collectSpans,                                         #matchHeading,               call, geml-parser/src/geml.ts:3982
-#matchHeading,                                         #headingObjectStart,         call, geml-parser/src/geml.ts:672
-#headingObjectStart,                                   #verbatimMask,               call, geml-parser/src/geml.ts:687
-#lastAttrObjectLike,                                   #looksLikeAttrObject,        call, geml-parser/src/geml.ts:777
-#lastAttrObjectLike,                                   #looksLikeAttrObject,        call, geml-parser/src/geml.ts:786
-#scanBlocks,                                           #lastAttrObjectLike,         call, geml-parser/src/geml.ts:2076
-#scanBlocks,                                           #clip,                       call, geml-parser/src/geml.ts:2085
-#scanBlocks,                                           #clip,                       call, geml-parser/src/geml.ts:2091
-#scanFenceBody,                                        #isCloseFence,               call, geml-parser/src/geml.ts:1266
-#fenceClose,                                           #isCloseFence,               call, geml-parser/src/geml.ts:3879
-#closeFenceLine,                                       #isCloseFence,               call, geml-parser/src/geml.ts:4391
-geml-parser--verbs.ts.geml#bodyRange,                  #isCloseFence,               call, geml-parser/src/verbs.ts:2095
-geml-parser--cli.ts.geml#runHistory,                   #isMarkdownPath,             call, geml-parser/src/cli.ts:1117
+#parseDataBody,                                        #FormatReader-read,          call, geml-parser/src/geml.ts:292
+geml-parser--verbs.ts.geml#setCoordSource,             #FormatReader-read,          call, geml-parser/src/verbs.ts:1712
+geml-parser--readers-node.ts.geml#loadReaders,         #readerProblems,             call, geml-parser/src/readers-node.ts:29
+#sourceFormat,                                         #readerForPath,              call, geml-parser/src/geml.ts:159
+#sourceFormat,                                         #builtinFormat,              call, geml-parser/src/geml.ts:163
+geml-parser--render.ts.geml#RenderCtx-typed,           #builtinFormat,              call, geml-parser/src/render.ts:733
+#resolveDataSources,                                   #sourceFormat,               call, geml-parser/src/geml.ts:3670
+geml-parser--verbs.ts.geml#setCoordSource,             #sourceFormat,               call, geml-parser/src/verbs.ts:1692
+geml-parser--verbs.ts.geml#setCoordSource,             #readDataSource,             call, geml-parser/src/verbs.ts:1732
+#parseDataBody,                                        #stepsText,                  call, geml-parser/src/geml.ts:300
+geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1710
+geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1715
+geml-parser--verbs.ts.geml#setCoordSource,             #stepsText,                  call, geml-parser/src/verbs.ts:1718
+#readDataSource,                                       #parseDataBody,              call, geml-parser/src/geml.ts:170
+#readDataBody,                                         #parseDataBody,              call, geml-parser/src/geml.ts:1499
+#resolveDataSources,                                   #parseDataBody,              call, geml-parser/src/geml.ts:3699
+#resolveCharts,                                        #parseDataBody,              call, geml-parser/src/geml.ts:3805
+#parseDataBody,                                        #jsonErrorLine,              call, geml-parser/src/geml.ts:219
+#jsonErrorLine,                                        #jsonErrorOffset,            call, geml-parser/src/geml.ts:324
+#readFencedBlock,                                      #reportDuplicateNames,       call, geml-parser/src/geml.ts:1749
+#scanBlocks,                                           #reportDuplicateNames,       call, geml-parser/src/geml.ts:2179
+#readFencedBlock,                                      #reportOddNames,             call, geml-parser/src/geml.ts:1748
+#scanBlocks,                                           #reportOddNames,             call, geml-parser/src/geml.ts:2178
+#markdownCodeRuns,                                     #matchHeading,               call, geml-parser/src/geml.ts:1942
+#opensBlock,                                           #matchHeading,               call, geml-parser/src/geml.ts:1958
+#structureFor,                                         #matchHeading,               call, geml-parser/src/geml.ts:2076
+#structureFor,                                         #matchHeading,               call, geml-parser/src/geml.ts:2081
+#scanBlocks,                                           #matchHeading,               call, geml-parser/src/geml.ts:2172
+#scanBlocks,                                           #matchHeading,               call, geml-parser/src/geml.ts:2246
+#sectionEnd,                                           #matchHeading,               call, geml-parser/src/geml.ts:4080
+#collectSpans,                                         #matchHeading,               call, geml-parser/src/geml.ts:4158
+#matchHeading,                                         #headingObjectStart,         call, geml-parser/src/geml.ts:711
+#headingObjectStart,                                   #verbatimMask,               call, geml-parser/src/geml.ts:726
+#lastAttrObjectLike,                                   #looksLikeAttrObject,        call, geml-parser/src/geml.ts:816
+#lastAttrObjectLike,                                   #looksLikeAttrObject,        call, geml-parser/src/geml.ts:825
+#scanBlocks,                                           #lastAttrObjectLike,         call, geml-parser/src/geml.ts:2192
+#scanBlocks,                                           #clip,                       call, geml-parser/src/geml.ts:2201
+#scanBlocks,                                           #clip,                       call, geml-parser/src/geml.ts:2207
+#scanFenceBody,                                        #isCloseFence,               call, geml-parser/src/geml.ts:1321
+#fenceClose,                                           #isCloseFence,               call, geml-parser/src/geml.ts:4055
+#closeFenceLine,                                       #isCloseFence,               call, geml-parser/src/geml.ts:4587
+geml-parser--verbs.ts.geml#bodyRange,                  #isCloseFence,               call, geml-parser/src/verbs.ts:2105
+geml-parser--cli.ts.geml#runHistory,                   #isMarkdownPath,             call, geml-parser/src/cli.ts:1118
 geml-parser--host-fs.ts.geml#docOptsFor,               #isMarkdownPath,             call, geml-parser/src/host-fs.ts:125
 geml-parser--mcp.ts.geml#markdownOpts,                 #isMarkdownPath,             call, geml-parser/src/mcp.ts:211
 geml-parser--verbs.ts.geml#walkOf,                     #isMarkdownPath,             call, geml-parser/src/verbs.ts:162
-geml-parser--verbs.ts.geml#asMarkdown,                 #isMarkdownPath,             call, geml-parser/src/verbs.ts:1315
-geml-parser--verbs.ts.geml#set,                        #isMarkdownPath,             call, geml-parser/src/verbs.ts:1471
-geml-parser--verbs.ts.geml#set,                        #isMarkdownPath,             call, geml-parser/src/verbs.ts:1480
-geml-parser--verbs.ts.geml#rename,                     #isMarkdownPath,             call, geml-parser/src/verbs.ts:2021
-#scanBlocks,                                           #headingId,                  call, geml-parser/src/geml.ts:2066
-#idOfHeading,                                          #headingId,                  call, geml-parser/src/geml.ts:3793
-#scanBlocks,                                           #registerGithubAnchor,       call, geml-parser/src/geml.ts:2100
-#registerGithubAnchor,                                 #withoutClosingHashes,       call, geml-parser/src/geml.ts:927
-#renderedText,                                         #withoutMarkup,              call, geml-parser/src/geml.ts:987
-#registerGithubAnchor,                                 #renderedText,               call, geml-parser/src/geml.ts:930
-#slug,                                                 #withoutCodeSpans,           call, geml-parser/src/geml.ts:1030
-#headingId,                                            #slug,                       call, geml-parser/src/geml.ts:900
-#validateWikilink,                                     #slug,                       call, geml-parser/src/geml.ts:3282
+geml-parser--verbs.ts.geml#asMarkdown,                 #isMarkdownPath,             call, geml-parser/src/verbs.ts:1319
+geml-parser--verbs.ts.geml#set,                        #isMarkdownPath,             call, geml-parser/src/verbs.ts:1475
+geml-parser--verbs.ts.geml#set,                        #isMarkdownPath,             call, geml-parser/src/verbs.ts:1484
+geml-parser--verbs.ts.geml#rename,                     #isMarkdownPath,             call, geml-parser/src/verbs.ts:2029
+#scanBlocks,                                           #headingId,                  call, geml-parser/src/geml.ts:2182
+#idOfHeading,                                          #headingId,                  call, geml-parser/src/geml.ts:3969
+#scanBlocks,                                           #registerGithubAnchor,       call, geml-parser/src/geml.ts:2216
+#registerGithubAnchor,                                 #withoutClosingHashes,       call, geml-parser/src/geml.ts:967
+#renderedText,                                         #withoutMarkup,              call, geml-parser/src/geml.ts:1027
+#registerGithubAnchor,                                 #renderedText,               call, geml-parser/src/geml.ts:970
+#slug,                                                 #withoutCodeSpans,           call, geml-parser/src/geml.ts:1070
+#headingId,                                            #slug,                       call, geml-parser/src/geml.ts:940
+#validateWikilink,                                     #slug,                       call, geml-parser/src/geml.ts:3455
 geml-parser--code-graph.ts.geml#buildCodeGraph,        #nameKey,                    call, geml-parser/src/code-graph.ts:118
 geml-parser--code-graph.ts.geml#buildCodeGraph,        #nameKey,                    call, geml-parser/src/code-graph.ts:118
-#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:904
-#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:906
-#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:907
-#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:908
-#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:910
-#registerGithubAnchor,                                 #nameKey,                    call, geml-parser/src/geml.ts:943
-#registerId,                                           #nameKey,                    call, geml-parser/src/geml.ts:1122
-#scanFenceBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1274
-#scanFenceBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1275
-#readDataBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1471
-#readDataBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1472
-#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1533
-#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1534
-#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1535
-#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1559
-#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1560
-#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1561
-#scanBlocks,                                           #nameKey,                    call, geml-parser/src/geml.ts:2155
-#detectTransclusionCycles,                             #nameKey,                    call, geml-parser/src/geml.ts:2390
-#projectableInlines,                                   #nameKey,                    call, geml-parser/src/geml.ts:2466
-#projectableInlines,                                   #nameKey,                    call, geml-parser/src/geml.ts:2469
-#projectableInlines,                                   #nameKey,                    call, geml-parser/src/geml.ts:2477
-#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2569
-#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2573
-#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2577
-#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2577
-#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2603
-#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2603
-#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2616
-#resolveTableSources,                                  #nameKey,                    call, geml-parser/src/geml.ts:2678
-#deferBlock,                                           #nameKey,                    call, geml-parser/src/geml.ts:2703
-#relationBlock,                                        #nameKey,                    call, geml-parser/src/geml.ts:2725
-#relationBlock,                                        #nameKey,                    call, geml-parser/src/geml.ts:2725
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2798
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2800
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2800
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2897
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2902
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2911
-#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2919
-#gatherIds,                                            #nameKey,                    call, geml-parser/src/geml.ts:2942
-#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3045
-#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3045
-#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3045
-#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3052
-#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3052
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3127
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3127
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3127
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3133
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3179
-#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3179
-#htmlAnchorsOf,                                        #nameKey,                    call, geml-parser/src/geml.ts:3229
-#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3282
-#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3282
-#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3282
-#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3356
-#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3370
-#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3370
-#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3371
-#resolveDataSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3530
-#resolveDataSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3531
-#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3606
-#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3607
-#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3611
-#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3655
-#parse,                                                #nameKey,                    call, geml-parser/src/geml.ts:3737
-#findEmbedTarget,                                      #nameKey,                    call, geml-parser/src/geml.ts:4129
-#findEmbedTarget,                                      #nameKey,                    call, geml-parser/src/geml.ts:4129
-#findDeclaredTarget,                                   #nameKey,                    call, geml-parser/src/geml.ts:4137
-#findDeclaredTarget,                                   #nameKey,                    call, geml-parser/src/geml.ts:4137
-#findDeclaredTarget,                                   #nameKey,                    call, geml-parser/src/geml.ts:4146
-#findDeclaredTarget,                                   #nameKey,                    call, geml-parser/src/geml.ts:4146
-#addressedUnits,                                       #nameKey,                    call, geml-parser/src/geml.ts:4314
-#addressedUnits,                                       #nameKey,                    call, geml-parser/src/geml.ts:4322
-#findBlockSite,                                        #nameKey,                    call, geml-parser/src/geml.ts:4440
-#findBlockSite,                                        #nameKey,                    call, geml-parser/src/geml.ts:4443
+#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:944
+#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:946
+#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:947
+#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:948
+#headingId,                                            #nameKey,                    call, geml-parser/src/geml.ts:950
+#registerGithubAnchor,                                 #nameKey,                    call, geml-parser/src/geml.ts:983
+#registerId,                                           #nameKey,                    call, geml-parser/src/geml.ts:1163
+#scanFenceBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1329
+#scanFenceBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1330
+#readDataBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1504
+#readDataBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1531
+#readDataBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1532
+#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1593
+#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1594
+#readTableBody,                                        #nameKey,                    call, geml-parser/src/geml.ts:1595
+#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1619
+#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1620
+#readViewBody,                                         #nameKey,                    call, geml-parser/src/geml.ts:1621
+#scanBlocks,                                           #nameKey,                    call, geml-parser/src/geml.ts:2271
+#detectTransclusionCycles,                             #nameKey,                    call, geml-parser/src/geml.ts:2505
+#proseRunKeys,                                         #nameKey,                    call, geml-parser/src/geml.ts:2587
+#projectableInlines,                                   #nameKey,                    call, geml-parser/src/geml.ts:2594
+#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2692
+#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2696
+#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2700
+#tableFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:2700
+#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2726
+#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2726
+#checkReservedMetaId,                                  #nameKey,                    call, geml-parser/src/geml.ts:2739
+#resolveTableSources,                                  #nameKey,                    call, geml-parser/src/geml.ts:2802
+#deferBlock,                                           #nameKey,                    call, geml-parser/src/geml.ts:2827
+#relationBlock,                                        #nameKey,                    call, geml-parser/src/geml.ts:2849
+#relationBlock,                                        #nameKey,                    call, geml-parser/src/geml.ts:2849
+#remoteRelation,                                       #nameKey,                    call, geml-parser/src/geml.ts:2891
+#dataRelation,                                         #nameKey,                    call, geml-parser/src/geml.ts:2932
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2961
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2966
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:2966
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3068
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3073
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3082
+#resolveViewSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3090
+#gatherIds,                                            #nameKey,                    call, geml-parser/src/geml.ts:3113
+#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3216
+#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3216
+#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3216
+#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3223
+#blockFromDocument,                                    #nameKey,                    call, geml-parser/src/geml.ts:3223
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3298
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3298
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3298
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3304
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3305
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3352
+#validateCoordRef,                                     #nameKey,                    call, geml-parser/src/geml.ts:3352
+#htmlAnchorsOf,                                        #nameKey,                    call, geml-parser/src/geml.ts:3402
+#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3455
+#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3455
+#validateWikilink,                                     #nameKey,                    call, geml-parser/src/geml.ts:3455
+#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3529
+#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3543
+#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3543
+#validateRefs,                                         #nameKey,                    call, geml-parser/src/geml.ts:3544
+#resolveDataSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3703
+#resolveDataSources,                                   #nameKey,                    call, geml-parser/src/geml.ts:3704
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3770
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3771
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3775
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3780
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3821
+#resolveCharts,                                        #nameKey,                    call, geml-parser/src/geml.ts:3834
+#parse,                                                #nameKey,                    call, geml-parser/src/geml.ts:3911
+#findEmbedTarget,                                      #nameKey,                    call, geml-parser/src/geml.ts:4305
+#findEmbedTarget,                                      #nameKey,                    call, geml-parser/src/geml.ts:4305
+#findDeclaredTarget,                                   #nameKey,                    call, geml-parser/src/geml.ts:4313
+#addressedUnits,                                       #nameKey,                    call, geml-parser/src/geml.ts:4485
+#addressedUnits,                                       #nameKey,                    call, geml-parser/src/geml.ts:4493
+#siteIndex,                                            #nameKey,                    call, geml-parser/src/geml.ts:4653
+#findBlockSite,                                        #nameKey,                    call, geml-parser/src/geml.ts:4667
+#findBlockSite,                                        #nameKey,                    call, geml-parser/src/geml.ts:4670
 geml-parser--style-selector.ts.geml#runNamesOf,        #nameKey,                    call, geml-parser/src/style-selector.ts:318
 geml-parser--style-selector.ts.geml#runNamesOf,        #nameKey,                    call, geml-parser/src/style-selector.ts:325
 geml-parser--style-selector.ts.geml#matchSimple,       #nameKey,                    call, geml-parser/src/style-selector.ts:378
@@ -1031,177 +1099,191 @@ geml-parser--verbs.ts.geml#selectUnits,                #nameKey,                
 geml-parser--verbs.ts.geml#selectUnits,                #nameKey,                    call, geml-parser/src/verbs.ts:578
 geml-parser--verbs.ts.geml#reservedMeta,               #nameKey,                    call, geml-parser/src/verbs.ts:621
 geml-parser--verbs.ts.geml#reservedMeta,               #nameKey,                    call, geml-parser/src/verbs.ts:621
-geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2016
-geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2016
-geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2023
-geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2023
-geml-parser--verbs.ts.geml#spliceSpan,                 #nameKey,                    call, geml-parser/src/verbs.ts:2348
-geml-parser--verbs.ts.geml#spliceSpan,                 #nameKey,                    call, geml-parser/src/verbs.ts:2348
-#makeListItem,                                         #interpolate,                call, geml-parser/src/geml.ts:1165
-#scanProse,                                            #interpolate,                call, geml-parser/src/geml.ts:2002
-#scanBlocks,                                           #interpolate,                call, geml-parser/src/geml.ts:2065
-#scanBlocks,                                           #interpolate,                call, geml-parser/src/geml.ts:2193
-#readFencedBlock,                                      #idOf,                       call, geml-parser/src/geml.ts:1690
-#fenceClose,                                           #idOf,                       call, geml-parser/src/geml.ts:3876
-#collectSpans,                                         #idOf,                       call, geml-parser/src/geml.ts:3965
-#closeFenceLine,                                       #idOf,                       call, geml-parser/src/geml.ts:4389
-#readFencedBlock,                                      #registerId,                 call, geml-parser/src/geml.ts:1701
-#scanBlocks,                                           #registerId,                 call, geml-parser/src/geml.ts:2067
-#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1192
-#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1193
-#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1199
+geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2024
+geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2024
+geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2031
+geml-parser--verbs.ts.geml#rename,                     #nameKey,                    call, geml-parser/src/verbs.ts:2031
+geml-parser--verbs.ts.geml#spliceSpan,                 #nameKey,                    call, geml-parser/src/verbs.ts:2358
+geml-parser--verbs.ts.geml#spliceSpan,                 #nameKey,                    call, geml-parser/src/verbs.ts:2358
+#makeListItem,                                         #interpolate,                call, geml-parser/src/geml.ts:1207
+#scanProse,                                            #interpolate,                call, geml-parser/src/geml.ts:2112
+#scanBlocks,                                           #interpolate,                call, geml-parser/src/geml.ts:2180
+#scanBlocks,                                           #interpolate,                call, geml-parser/src/geml.ts:2309
+#readFencedBlock,                                      #idOf,                       call, geml-parser/src/geml.ts:1750
+#fenceClose,                                           #idOf,                       call, geml-parser/src/geml.ts:4052
+#collectSpans,                                         #idOf,                       call, geml-parser/src/geml.ts:4141
+#closeFenceLine,                                       #idOf,                       call, geml-parser/src/geml.ts:4585
+#readFencedBlock,                                      #registerId,                 call, geml-parser/src/geml.ts:1761
+#scanBlocks,                                           #registerId,                 call, geml-parser/src/geml.ts:2183
+#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1234
 #parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1235
-#parseList,                                            #indentColumns,              call, geml-parser/src/geml.ts:1235
-#parseList,                                            #makeListItem,               call, geml-parser/src/geml.ts:1239
-#scanBlocks,                                           #parseList,                  call, geml-parser/src/geml.ts:2107
-#readFencedBlock,                                      #scanFenceBody,              call, geml-parser/src/geml.ts:1692
-#bodyModeFor,                                          #reportUnknownAttrs,         call, geml-parser/src/geml.ts:1322
-#bodyModeFor,                                          #reportUnknownAttrs,         call, geml-parser/src/geml.ts:1346
-#readFencedBlock,                                      #bodyModeFor,                call, geml-parser/src/geml.ts:1693
-#readFencedBlock,                                      #recordEmbedSrc,             call, geml-parser/src/geml.ts:1704
-#readFencedBlock,                                      #readTypedRawBody,           call, geml-parser/src/geml.ts:1740
-#readFencedBlock,                                      #checkFormChild,             call, geml-parser/src/geml.ts:1706
-#readFencedBlock,                                      #checkFieldName,             call, geml-parser/src/geml.ts:1707
-#scanBlocks,                                           #readFencedBlock,            call, geml-parser/src/geml.ts:2050
-#shieldFor,                                            #backtickShield,             call, geml-parser/src/geml.ts:1870
-#structureFor,                                         #backtickShield,             call, geml-parser/src/geml.ts:1941
-#shieldFor,                                            #markdownCodeRuns,           call, geml-parser/src/geml.ts:1872
-#scanBlocks,                                           #markdownCodeRuns,           call, geml-parser/src/geml.ts:2022
-#footnoteEnd,                                          #opensBlock,                 call, geml-parser/src/geml.ts:1861
-#collectSpans,                                         #footnoteEnd,                call, geml-parser/src/geml.ts:3953
-#structureFor,                                         #shieldFor,                  call, geml-parser/src/geml.ts:1942
-#blockMarkersOf,                                       #shieldFor,                  call, geml-parser/src/geml.ts:3188
-#htmlAnchorsOf,                                        #shieldFor,                  call, geml-parser/src/geml.ts:3213
-#structureFor,                                         #markdownBlockRuns,          call, geml-parser/src/geml.ts:1944
-#scanBlocks,                                           #structureFor,               call, geml-parser/src/geml.ts:2019
-#collectMeta,                                          #structureFor,               call, geml-parser/src/geml.ts:2990
-#collectSpans,                                         #structureFor,               call, geml-parser/src/geml.ts:3941
-#headLines,                                            #structureFor,               call, geml-parser/src/geml.ts:4374
-#scanBlocks,                                           #knownTo,                    call, geml-parser/src/geml.ts:2019
-#collectSpans,                                         #knownTo,                    call, geml-parser/src/geml.ts:3941
-#readFencedBlock,                                      #scanProse,                  call, geml-parser/src/geml.ts:1711
-#readFencedBlock,                                      #scanBlocks,                 call, geml-parser/src/geml.ts:1722
-#gatherEmbeds,                                         #scanBlocks,                 call, geml-parser/src/geml.ts:2557
-#tableFromDocument,                                    #scanBlocks,                 call, geml-parser/src/geml.ts:2568
-#gatherIds,                                            #scanBlocks,                 call, geml-parser/src/geml.ts:2937
-#scanForCoordinates,                                   #scanBlocks,                 call, geml-parser/src/geml.ts:3076
-#parse,                                                #scanBlocks,                 call, geml-parser/src/geml.ts:3734
-#parseDataBody,                                        #inexactMessage,             call, geml-parser/src/geml.ts:197
-#readFencedBlock,                                      #inexactMessage,             call, geml-parser/src/geml.ts:1736
-#readFencedBlock,                                      #parseData,                  call, geml-parser/src/geml.ts:1727
-#collectMeta,                                          #parseData,                  call, geml-parser/src/geml.ts:3001
-#resolveCharts,                                        #chartSourceTable,           call, geml-parser/src/geml.ts:3651
-#chartSourceTable,                                     #inferDataFormat,            call, geml-parser/src/geml.ts:2257
-#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:3828
-#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:3836
-#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:3841
-#continuations,                                        #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:3861
-#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1388
-#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1395
-#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1395
-#chainSitesIn,                                         #partOf,                     call, geml-parser/src/geml.ts:2342
-#detectTransclusionCycles,                             #soleParagraph,              call, geml-parser/src/geml.ts:2372
-#projectableInlines,                                   #soleParagraph,              call, geml-parser/src/geml.ts:2479
-#detectTransclusionCycles,                             #chainSitesIn,               call, geml-parser/src/geml.ts:2373
-#parse,                                                #detectTransclusionCycles,   call, geml-parser/src/geml.ts:3752
-#detectTransclusionCycles,                             #reportBorrowedVocabularies, call, geml-parser/src/geml.ts:2413
-#validateProjections,                                  #projectableInlines,         call, geml-parser/src/geml.ts:2517
+#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1241
+#parseList,                                            #matchMarker,                call, geml-parser/src/geml.ts:1277
+#parseList,                                            #indentColumns,              call, geml-parser/src/geml.ts:1277
+#parseList,                                            #makeListItem,               call, geml-parser/src/geml.ts:1281
+#scanBlocks,                                           #parseList,                  call, geml-parser/src/geml.ts:2223
+#gatherEmbeds,                                         #documentLines,              call, geml-parser/src/geml.ts:2680
+#tableFromDocument,                                    #documentLines,              call, geml-parser/src/geml.ts:2691
+#gatherIds,                                            #documentLines,              call, geml-parser/src/geml.ts:3108
+#scanForCoordinates,                                   #documentLines,              call, geml-parser/src/geml.ts:3247
+#parse,                                                #documentLines,              call, geml-parser/src/geml.ts:3870
+#readFencedBlock,                                      #scanFenceBody,              call, geml-parser/src/geml.ts:1752
+#bodyModeFor,                                          #reportUnknownAttrs,         call, geml-parser/src/geml.ts:1378
+#bodyModeFor,                                          #reportUnknownAttrs,         call, geml-parser/src/geml.ts:1402
+#readFencedBlock,                                      #bodyModeFor,                call, geml-parser/src/geml.ts:1753
+#readFencedBlock,                                      #recordEmbedSrc,             call, geml-parser/src/geml.ts:1764
+#readFencedBlock,                                      #readTypedRawBody,           call, geml-parser/src/geml.ts:1800
+#readFencedBlock,                                      #checkFormChild,             call, geml-parser/src/geml.ts:1766
+#readFencedBlock,                                      #checkFieldName,             call, geml-parser/src/geml.ts:1767
+#scanBlocks,                                           #readFencedBlock,            call, geml-parser/src/geml.ts:2165
+#backtickShield,                                       #tickOpen,                   call, geml-parser/src/geml.ts:1861
+#backtickShield,                                       #tickClose,                  call, geml-parser/src/geml.ts:1855
+#shieldFor,                                            #backtickShield,             call, geml-parser/src/geml.ts:1980
+#structureFor,                                         #backtickShield,             call, geml-parser/src/geml.ts:2051
+#shieldFor,                                            #markdownCodeRuns,           call, geml-parser/src/geml.ts:1982
+#scanBlocks,                                           #markdownCodeRuns,           call, geml-parser/src/geml.ts:2132
+#footnoteEnd,                                          #opensBlock,                 call, geml-parser/src/geml.ts:1971
+#collectSpans,                                         #footnoteEnd,                call, geml-parser/src/geml.ts:4129
+#structureFor,                                         #shieldFor,                  call, geml-parser/src/geml.ts:2052
+#blockMarkersOf,                                       #shieldFor,                  call, geml-parser/src/geml.ts:3361
+#htmlAnchorsOf,                                        #shieldFor,                  call, geml-parser/src/geml.ts:3386
+#structureFor,                                         #markdownBlockRuns,          call, geml-parser/src/geml.ts:2054
+#scanBlocks,                                           #structureFor,               call, geml-parser/src/geml.ts:2129
+#collectMeta,                                          #structureFor,               call, geml-parser/src/geml.ts:3161
+#collectSpans,                                         #structureFor,               call, geml-parser/src/geml.ts:4117
+#headLines,                                            #structureFor,               call, geml-parser/src/geml.ts:4571
+#scanBlocks,                                           #knownTo,                    call, geml-parser/src/geml.ts:2129
+#collectSpans,                                         #knownTo,                    call, geml-parser/src/geml.ts:4117
+#readFencedBlock,                                      #scanProse,                  call, geml-parser/src/geml.ts:1771
+#readFencedBlock,                                      #scanBlocks,                 call, geml-parser/src/geml.ts:1782
+#gatherEmbeds,                                         #scanBlocks,                 call, geml-parser/src/geml.ts:2680
+#tableFromDocument,                                    #scanBlocks,                 call, geml-parser/src/geml.ts:2691
+#gatherIds,                                            #scanBlocks,                 call, geml-parser/src/geml.ts:3108
+#scanForCoordinates,                                   #scanBlocks,                 call, geml-parser/src/geml.ts:3247
+#parse,                                                #scanBlocks,                 call, geml-parser/src/geml.ts:3908
+#parseDataBody,                                        #inexactMessage,             call, geml-parser/src/geml.ts:209
+#readFencedBlock,                                      #inexactMessage,             call, geml-parser/src/geml.ts:1796
+#readFencedBlock,                                      #parseData,                  call, geml-parser/src/geml.ts:1787
+#collectMeta,                                          #parseData,                  call, geml-parser/src/geml.ts:3172
+#resolveCharts,                                        #chartSourceTable,           call, geml-parser/src/geml.ts:3817
+#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:4004
+#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:4012
+#foldFence,                                            #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:4017
+#continuations,                                        #trimWhiteSpaceEnd,          call, geml-parser/src/geml.ts:4037
+#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1444
+#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1451
+#recordEmbedSrc,                                       #partOf,                     call, geml-parser/src/geml.ts:1451
+#chainSitesIn,                                         #partOf,                     call, geml-parser/src/geml.ts:2457
+#detectTransclusionCycles,                             #soleParagraph,              call, geml-parser/src/geml.ts:2487
+#projectableInlines,                                   #soleParagraph,              call, geml-parser/src/geml.ts:2602
+#detectTransclusionCycles,                             #chainSitesIn,               call, geml-parser/src/geml.ts:2488
+#parse,                                                #detectTransclusionCycles,   call, geml-parser/src/geml.ts:3928
+#detectTransclusionCycles,                             #reportBorrowedVocabularies, call, geml-parser/src/geml.ts:2528
+#projectableInlines,                                   #proseRunKeys,               call, geml-parser/src/geml.ts:2600
+#validateProjections,                                  #projectableInlines,         call, geml-parser/src/geml.ts:2640
 geml-parser--render.ts.geml#RenderCtx-projectInline,   #projectableInlines,         call, geml-parser/src/render.ts:495
-#docReads,                                             #DocReads-parsed,            call, geml-parser/src/geml.ts:2499
-#validateProjections,                                  #DocReads-parsed,            call, geml-parser/src/geml.ts:2513
-#docReads,                                             #DocReads-text,              call, geml-parser/src/geml.ts:2498
-#validateCoordRef,                                     #DocReads-text,              call, geml-parser/src/geml.ts:3123
-#validateRefs,                                         #DocReads-text,              call, geml-parser/src/geml.ts:3322
-#validateRefs,                                         #DocReads-text,              call, geml-parser/src/geml.ts:3333
-#validateProjections,                                  #docReads,                   call, geml-parser/src/geml.ts:2508
-#validateRefs,                                         #docReads,                   call, geml-parser/src/geml.ts:3296
-#parse,                                                #validateProjections,        call, geml-parser/src/geml.ts:3753
-#detectTransclusionCycles,                             #relJoinPath,                call, geml-parser/src/geml.ts:2383
-#reportBorrowedVocabularies,                           #relJoinPath,                call, geml-parser/src/geml.ts:2446
-#remoteRelation,                                       #relJoinPath,                call, geml-parser/src/geml.ts:2751
-#resolveViewSources,                                   #relJoinPath,                call, geml-parser/src/geml.ts:2819
-#borrowedFiles,                                        #relJoinPath,                call, geml-parser/src/geml.ts:3089
-#validateCoordRef,                                     #relJoinPath,                call, geml-parser/src/geml.ts:3143
+#docReads,                                             #DocReads-parsed,            call, geml-parser/src/geml.ts:2622
+#validateProjections,                                  #DocReads-parsed,            call, geml-parser/src/geml.ts:2636
+#docReads,                                             #DocReads-text,              call, geml-parser/src/geml.ts:2621
+#validateCoordRef,                                     #DocReads-text,              call, geml-parser/src/geml.ts:3294
+#validateRefs,                                         #DocReads-text,              call, geml-parser/src/geml.ts:3495
+#validateRefs,                                         #DocReads-text,              call, geml-parser/src/geml.ts:3506
+#validateProjections,                                  #docReads,                   call, geml-parser/src/geml.ts:2631
+#validateRefs,                                         #docReads,                   call, geml-parser/src/geml.ts:3469
+#parse,                                                #validateProjections,        call, geml-parser/src/geml.ts:3929
+#detectTransclusionCycles,                             #relJoinPath,                call, geml-parser/src/geml.ts:2498
+#reportBorrowedVocabularies,                           #relJoinPath,                call, geml-parser/src/geml.ts:2561
+#remoteRelation,                                       #relJoinPath,                call, geml-parser/src/geml.ts:2875
+#resolveViewSources,                                   #relJoinPath,                call, geml-parser/src/geml.ts:2985
+#borrowedFiles,                                        #relJoinPath,                call, geml-parser/src/geml.ts:3260
+#validateCoordRef,                                     #relJoinPath,                call, geml-parser/src/geml.ts:3314
 geml-parser--verbs.ts.geml#oneHop,                     #relJoinPath,                call, geml-parser/src/verbs.ts:207
 geml-parser--verbs.ts.geml#transform,                  #relJoinPath,                call, geml-parser/src/verbs.ts:1051
-#detectTransclusionCycles,                             #relDirPath,                 call, geml-parser/src/geml.ts:2383
-#reportBorrowedVocabularies,                           #relDirPath,                 call, geml-parser/src/geml.ts:2446
-#remoteRelation,                                       #relDirPath,                 call, geml-parser/src/geml.ts:2750
-#resolveViewSources,                                   #relDirPath,                 call, geml-parser/src/geml.ts:2819
-#borrowedFiles,                                        #relDirPath,                 call, geml-parser/src/geml.ts:3088
-#validateCoordRef,                                     #relDirPath,                 call, geml-parser/src/geml.ts:3143
+#detectTransclusionCycles,                             #relDirPath,                 call, geml-parser/src/geml.ts:2498
+#reportBorrowedVocabularies,                           #relDirPath,                 call, geml-parser/src/geml.ts:2561
+#remoteRelation,                                       #relDirPath,                 call, geml-parser/src/geml.ts:2874
+#resolveViewSources,                                   #relDirPath,                 call, geml-parser/src/geml.ts:2985
+#borrowedFiles,                                        #relDirPath,                 call, geml-parser/src/geml.ts:3259
+#validateCoordRef,                                     #relDirPath,                 call, geml-parser/src/geml.ts:3314
 geml-parser--verbs.ts.geml#oneHop,                     #relDirPath,                 call, geml-parser/src/verbs.ts:207
 geml-parser--verbs.ts.geml#get,                        #relDirPath,                 call, geml-parser/src/verbs.ts:723
 geml-parser--verbs.ts.geml#transform,                  #relDirPath,                 call, geml-parser/src/verbs.ts:979
 geml-parser--verbs.ts.geml#transform,                  #relDirPath,                 call, geml-parser/src/verbs.ts:1051
-#resolveCharts,                                        #tableFromDocument,          call, geml-parser/src/geml.ts:3669
-#parse,                                                #checkReservedMetaId,        call, geml-parser/src/geml.ts:3745
-#chartSourceTable,                                     #borrow,                     call, geml-parser/src/geml.ts:2266
-#overBudget,                                           #borrow,                     call, geml-parser/src/geml.ts:2634
-#resolveTableSources,                                  #borrow,                     call, geml-parser/src/geml.ts:2675
-#resolveViewSources,                                   #borrow,                     call, geml-parser/src/geml.ts:2908
-#chartSourceTable,                                     #overBudget,                 call, geml-parser/src/geml.ts:2250
-#resolveTableSources,                                  #overBudget,                 call, geml-parser/src/geml.ts:2661
-#resolveViewSources,                                   #overBudget,                 call, geml-parser/src/geml.ts:2855
-#scanForCoordinates,                                   #resolveTableSources,        call, geml-parser/src/geml.ts:3077
-#parse,                                                #resolveTableSources,        call, geml-parser/src/geml.ts:3740
-#resolveViewSources,                                   #copyRelation,               call, geml-parser/src/geml.ts:2909
-#resolveViewSources,                                   #copyRelation,               call, geml-parser/src/geml.ts:2914
-#resolveTableSources,                                  #deferBlock,                 call, geml-parser/src/geml.ts:2652
-#resolveViewSources,                                   #deferBlock,                 call, geml-parser/src/geml.ts:2892
-#validateCoordRef,                                     #defers,                     call, geml-parser/src/geml.ts:3145
-#remoteRelation,                                       #relationBlock,              call, geml-parser/src/geml.ts:2764
-#resolveViewSources,                                   #remoteRelation,             call, geml-parser/src/geml.ts:2830
-#scanForCoordinates,                                   #resolveViewSources,         call, geml-parser/src/geml.ts:3078
-#parse,                                                #resolveViewSources,         call, geml-parser/src/geml.ts:3741
-#resolveViewSources,                                   #blockCaption,               call, geml-parser/src/geml.ts:2909
-#resolveViewSources,                                   #blockCaption,               call, geml-parser/src/geml.ts:2914
-#validateRefs,                                         #gatherIds,                  call, geml-parser/src/geml.ts:3353
-#gatherEmbeds,                                         #vocabularyOf,               call, geml-parser/src/geml.ts:2556
-#tableFromDocument,                                    #vocabularyOf,               call, geml-parser/src/geml.ts:2567
-#gatherIds,                                            #vocabularyOf,               call, geml-parser/src/geml.ts:2936
-#scanForCoordinates,                                   #vocabularyOf,               call, geml-parser/src/geml.ts:3075
+#resolveCharts,                                        #tableFromDocument,          call, geml-parser/src/geml.ts:3835
+#resolveCharts,                                        #tableFromDocument,          call, geml-parser/src/geml.ts:3840
+#parse,                                                #checkReservedMetaId,        call, geml-parser/src/geml.ts:3921
+#chartSourceTable,                                     #borrow,                     call, geml-parser/src/geml.ts:2382
+#overBudget,                                           #borrow,                     call, geml-parser/src/geml.ts:2758
+#resolveTableSources,                                  #borrow,                     call, geml-parser/src/geml.ts:2799
+#resolveViewSources,                                   #borrow,                     call, geml-parser/src/geml.ts:3079
+#chartSourceTable,                                     #overBudget,                 call, geml-parser/src/geml.ts:2366
+#resolveTableSources,                                  #overBudget,                 call, geml-parser/src/geml.ts:2785
+#resolveViewSources,                                   #overBudget,                 call, geml-parser/src/geml.ts:2997
+#resolveViewSources,                                   #overBudget,                 call, geml-parser/src/geml.ts:3026
+#scanForCoordinates,                                   #resolveTableSources,        call, geml-parser/src/geml.ts:3248
+#parse,                                                #resolveTableSources,        call, geml-parser/src/geml.ts:3916
+#resolveViewSources,                                   #copyRelation,               call, geml-parser/src/geml.ts:3080
+#resolveViewSources,                                   #copyRelation,               call, geml-parser/src/geml.ts:3085
+#resolveTableSources,                                  #deferBlock,                 call, geml-parser/src/geml.ts:2776
+#resolveViewSources,                                   #deferBlock,                 call, geml-parser/src/geml.ts:3063
+#remoteRelation,                                       #defers,                     call, geml-parser/src/geml.ts:2897
+#validateCoordRef,                                     #defers,                     call, geml-parser/src/geml.ts:3318
+#remoteRelation,                                       #relationBlock,              call, geml-parser/src/geml.ts:2889
+#resolveViewSources,                                   #remoteRelation,             call, geml-parser/src/geml.ts:3001
+#remoteRelation,                                       #relationOfRecords,          call, geml-parser/src/geml.ts:2900
+#dataRelation,                                         #relationOfRecords,          call, geml-parser/src/geml.ts:2937
+#recordsToTable,                                       #relationOfRecords,          call, geml-parser/src/geml.ts:3725
+#resolveViewSources,                                   #dataRelation,               call, geml-parser/src/geml.ts:2964
+#scanForCoordinates,                                   #resolveViewSources,         call, geml-parser/src/geml.ts:3250
+#parse,                                                #resolveViewSources,         call, geml-parser/src/geml.ts:3918
+#resolveViewSources,                                   #blockCaption,               call, geml-parser/src/geml.ts:3080
+#resolveViewSources,                                   #blockCaption,               call, geml-parser/src/geml.ts:3085
+#validateRefs,                                         #gatherIds,                  call, geml-parser/src/geml.ts:3526
+#gatherEmbeds,                                         #vocabularyOf,               call, geml-parser/src/geml.ts:2679
+#tableFromDocument,                                    #vocabularyOf,               call, geml-parser/src/geml.ts:2690
+#gatherIds,                                            #vocabularyOf,               call, geml-parser/src/geml.ts:3107
+#scanForCoordinates,                                   #vocabularyOf,               call, geml-parser/src/geml.ts:3246
 geml-parser--verbs.ts.geml#transform,                  #vocabularyOf,               call, geml-parser/src/verbs.ts:1023
 geml-parser--verbs.ts.geml#transform,                  #vocabularyOf,               call, geml-parser/src/verbs.ts:1031
 geml-parser--verbs.ts.geml#transform,                  #vocabularyOf,               call, geml-parser/src/verbs.ts:1053
-geml-parser--cli.ts.geml#todoSeedProblem,              #metaOf,                     call, geml-parser/src/cli.ts:570
-geml-parser--cli.ts.geml#runCheck,                     #metaOf,                     call, geml-parser/src/cli.ts:941
-#reportBorrowedVocabularies,                           #collectMeta,                call, geml-parser/src/geml.ts:2450
-#vocabularyOf,                                         #collectMeta,                call, geml-parser/src/geml.ts:2963
-#metaOf,                                               #collectMeta,                call, geml-parser/src/geml.ts:2973
-#parse,                                                #collectMeta,                call, geml-parser/src/geml.ts:3700
-#blockSpans,                                           #collectMeta,                call, geml-parser/src/geml.ts:4029
-#unitSpans,                                            #collectMeta,                call, geml-parser/src/geml.ts:4052
-#addressedUnits,                                       #collectMeta,                call, geml-parser/src/geml.ts:4306
-#validateCoordRef,                                     #blockFromDocument,          call, geml-parser/src/geml.ts:3125
-#blockFromDocument,                                    #scanForCoordinates,         call, geml-parser/src/geml.ts:3036
-#blockFromDocument,                                    #borrowedFiles,              call, geml-parser/src/geml.ts:3036
-#validateRefs,                                         #validateCoordRef,           call, geml-parser/src/geml.ts:3299
-#parse,                                                #blockMarkersOf,             call, geml-parser/src/geml.ts:3747
-#parse,                                                #htmlAnchorsOf,              call, geml-parser/src/geml.ts:3749
-#htmlAnchorsOf,                                        #outsideCodeSpans,           call, geml-parser/src/geml.ts:3217
-#htmlAnchorsOf,                                        #htmlAttributes,             call, geml-parser/src/geml.ts:3228
-#validateRefs,                                         #validateWikilink,           call, geml-parser/src/geml.ts:3298
-#parse,                                                #validateRefs,               call, geml-parser/src/geml.ts:3751
-#resolveCodeSources,                                   #parseSourceRoute,           call, geml-parser/src/geml.ts:3434
-#resolveDataSources,                                   #parseSourceRoute,           call, geml-parser/src/geml.ts:3484
-#resolveCodeSources,                                   #sliceSourceRange,           call, geml-parser/src/geml.ts:3453
-#resolveDataSources,                                   #sliceSourceRange,           call, geml-parser/src/geml.ts:3521
-#parse,                                                #resolveCodeSources,         call, geml-parser/src/geml.ts:3743
-#scanForCoordinates,                                   #resolveDataSources,         call, geml-parser/src/geml.ts:3079
-#parse,                                                #resolveDataSources,         call, geml-parser/src/geml.ts:3742
-#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3611
-#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3642
-#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3673
-#parse,                                                #resolveCharts,              call, geml-parser/src/geml.ts:3744
-geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1708
-geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1712
-geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1714
-geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1714
-geml-parser--form-check.ts.geml#checkForm,             #parse,                      call, geml-parser/src/form-check.ts:141
-#detectTransclusionCycles,                             #parse,                      call, geml-parser/src/geml.ts:2357
-#docReads,                                             #parse,                      call, geml-parser/src/geml.ts:2500
-#remoteRelation,                                       #parse,                      call, geml-parser/src/geml.ts:2761
+geml-parser--cli.ts.geml#todoSeedProblem,              #metaOf,                     call, geml-parser/src/cli.ts:571
+geml-parser--cli.ts.geml#runCheck,                     #metaOf,                     call, geml-parser/src/cli.ts:942
+#reportBorrowedVocabularies,                           #collectMeta,                call, geml-parser/src/geml.ts:2565
+#vocabularyOf,                                         #collectMeta,                call, geml-parser/src/geml.ts:3134
+#metaOf,                                               #collectMeta,                call, geml-parser/src/geml.ts:3144
+#parse,                                                #collectMeta,                call, geml-parser/src/geml.ts:3873
+#blockSpans,                                           #collectMeta,                call, geml-parser/src/geml.ts:4205
+#unitSpans,                                            #collectMeta,                call, geml-parser/src/geml.ts:4228
+#addressedUnits,                                       #collectMeta,                call, geml-parser/src/geml.ts:4477
+#validateCoordRef,                                     #blockFromDocument,          call, geml-parser/src/geml.ts:3296
+#blockFromDocument,                                    #scanForCoordinates,         call, geml-parser/src/geml.ts:3207
+#blockFromDocument,                                    #borrowedFiles,              call, geml-parser/src/geml.ts:3207
+#validateRefs,                                         #validateCoordRef,           call, geml-parser/src/geml.ts:3472
+#parse,                                                #blockMarkersOf,             call, geml-parser/src/geml.ts:3923
+#parse,                                                #htmlAnchorsOf,              call, geml-parser/src/geml.ts:3925
+#htmlAnchorsOf,                                        #outsideCodeSpans,           call, geml-parser/src/geml.ts:3390
+#htmlAnchorsOf,                                        #htmlAttributes,             call, geml-parser/src/geml.ts:3401
+#validateRefs,                                         #validateWikilink,           call, geml-parser/src/geml.ts:3471
+#parse,                                                #validateRefs,               call, geml-parser/src/geml.ts:3927
+#resolveCodeSources,                                   #parseSourceRoute,           call, geml-parser/src/geml.ts:3607
+#resolveDataSources,                                   #parseSourceRoute,           call, geml-parser/src/geml.ts:3657
+#resolveCodeSources,                                   #sliceSourceRange,           call, geml-parser/src/geml.ts:3626
+#resolveDataSources,                                   #sliceSourceRange,           call, geml-parser/src/geml.ts:3694
+#parse,                                                #resolveCodeSources,         call, geml-parser/src/geml.ts:3919
+#scanForCoordinates,                                   #resolveDataSources,         call, geml-parser/src/geml.ts:3249
+#parse,                                                #resolveDataSources,         call, geml-parser/src/geml.ts:3917
+#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3775
+#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3808
+#resolveCharts,                                        #recordsToTable,             call, geml-parser/src/geml.ts:3846
+#parse,                                                #resolveCharts,              call, geml-parser/src/geml.ts:3920
+geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1709
+geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1713
+geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1715
+geml-parser--cli.ts.geml#runStyle,                     #parse,                      call, geml-parser/src/cli.ts:1715
+geml-parser--form-check.ts.geml#checkForm,             #parse,                      call, geml-parser/src/form-check.ts:161
+#detectTransclusionCycles,                             #parse,                      call, geml-parser/src/geml.ts:2472
+#docReads,                                             #parse,                      call, geml-parser/src/geml.ts:2623
+#remoteRelation,                                       #parse,                      call, geml-parser/src/geml.ts:2886
 geml-parser--graph-style.ts.geml#parseGraphStyle,      #parse,                      call, geml-parser/src/graph-style.ts:68
 geml-parser--mcp-core.ts.geml#applyWrite,              #parse,                      call, geml-parser/src/mcp-core.ts:137
 geml-parser--mcp-core.ts.geml#applyWrite,              #parse,                      call, geml-parser/src/mcp-core.ts:170
@@ -1212,7 +1294,7 @@ geml-parser--media-timeline.ts.geml#layout,            #parse,                  
 geml-parser--media-verbs.ts.geml#loadProject,          #parse,                      call, geml-parser/src/media-verbs.ts:50
 geml-parser--media-verbs.ts.geml#idsTaken,             #parse,                      call, geml-parser/src/media-verbs.ts:970
 geml-parser--statechart-check.ts.geml#statechartsOf,   #parse,                      call, geml-parser/src/statechart-check.ts:46
-geml-parser--statechart-check.ts.geml#checkStatechart, #parse,                      call, geml-parser/src/statechart-check.ts:77
+geml-parser--statechart-check.ts.geml#checkStatechart, #parse,                      call, geml-parser/src/statechart-check.ts:89
 geml-parser--verbs.ts.geml#resolveSelector,            #parse,                      call, geml-parser/src/verbs.ts:307
 geml-parser--verbs.ts.geml#list,                       #parse,                      call, geml-parser/src/verbs.ts:398
 geml-parser--verbs.ts.geml#reservedMeta,               #parse,                      call, geml-parser/src/verbs.ts:622
@@ -1226,167 +1308,179 @@ geml-parser--verbs.ts.geml#transform,                  #parse,                  
 geml-parser--verbs.ts.geml#transform,                  #parse,                      call, geml-parser/src/verbs.ts:1053
 geml-parser--verbs.ts.geml#replace,                    #parse,                      call, geml-parser/src/verbs.ts:1164
 geml-parser--verbs.ts.geml#replace,                    #parse,                      call, geml-parser/src/verbs.ts:1165
-geml-parser--verbs.ts.geml#asMarkdown,                 #parse,                      call, geml-parser/src/verbs.ts:1316
-geml-parser--verbs.ts.geml#insertFragment,             #parse,                      call, geml-parser/src/verbs.ts:1889
-geml-parser--verbs.ts.geml#insertFragment,             #parse,                      call, geml-parser/src/verbs.ts:1907
-geml-parser--verbs.ts.geml#del,                        #parse,                      call, geml-parser/src/verbs.ts:1983
-geml-parser--verbs.ts.geml#del,                        #parse,                      call, geml-parser/src/verbs.ts:1984
-geml-parser--verbs.ts.geml#rename,                     #parse,                      call, geml-parser/src/verbs.ts:2015
-geml-parser--verbs.ts.geml#rename,                     #parse,                      call, geml-parser/src/verbs.ts:2034
-geml-parser--verbs.ts.geml#rewriteId,                  #parse,                      call, geml-parser/src/verbs.ts:2061
-geml-parser--verbs.ts.geml#contentShape,               #parse,                      call, geml-parser/src/verbs.ts:2106
-geml-parser--verbs.ts.geml#spliceSpan,                 #parse,                      call, geml-parser/src/verbs.ts:2262
-geml-parser--verbs.ts.geml#spliceSpan,                 #parse,                      call, geml-parser/src/verbs.ts:2297
-geml-parser--verbs.ts.geml#revert,                     #parse,                      call, geml-parser/src/verbs.ts:2502
-geml-parser--verbs.ts.geml#revert,                     #parse,                      call, geml-parser/src/verbs.ts:2505
-#collectSpans,                                         #idOfHeading,                call, geml-parser/src/geml.ts:3989
-#scanBlocks,                                           #foldFence,                  call, geml-parser/src/geml.ts:2028
-#collectMeta,                                          #foldFence,                  call, geml-parser/src/geml.ts:2993
-#sectionEnd,                                           #foldFence,                  call, geml-parser/src/geml.ts:3895
-#collectSpans,                                         #foldFence,                  call, geml-parser/src/geml.ts:3946
-#foldFence,                                            #continuations,              call, geml-parser/src/geml.ts:3825
-#collectMeta,                                          #fenceClose,                 call, geml-parser/src/geml.ts:2997
-#sectionEnd,                                           #fenceClose,                 call, geml-parser/src/geml.ts:3903
-#collectSpans,                                         #fenceClose,                 call, geml-parser/src/geml.ts:3966
-#collectSpans,                                         #sectionEnd,                 call, geml-parser/src/geml.ts:3990
-#collectSpans,                                         #keysOf,                     call, geml-parser/src/geml.ts:3973
-#collectSpans,                                         #keysOf,                     call, geml-parser/src/geml.ts:3992
-#blockSpans,                                           #collectSpans,               call, geml-parser/src/geml.ts:4031
-#unitSpans,                                            #collectSpans,               call, geml-parser/src/geml.ts:4055
-#addressedUnits,                                       #collectSpans,               call, geml-parser/src/geml.ts:4309
-#closeFenceLine,                                       #stripEol,                   call, geml-parser/src/geml.ts:4386
-#closeFenceLine,                                       #stripEol,                   call, geml-parser/src/geml.ts:4388
-geml-parser--verbs.ts.geml#headingAttrObject,          #stripEol,                   call, geml-parser/src/verbs.ts:1301
-geml-parser--verbs.ts.geml#declaresId,                 #stripEol,                   call, geml-parser/src/verbs.ts:1329
-geml-parser--verbs.ts.geml#relinkMarkdown,             #stripEol,                   call, geml-parser/src/verbs.ts:1348
-geml-parser--verbs.ts.geml#setIntro,                   #stripEol,                   call, geml-parser/src/verbs.ts:1524
-geml-parser--verbs.ts.geml#insertFragment,             #stripEol,                   call, geml-parser/src/verbs.ts:1902
-geml-parser--verbs.ts.geml#del,                        #stripEol,                   call, geml-parser/src/verbs.ts:1964
-geml-parser--verbs.ts.geml#bodyRange,                  #stripEol,                   call, geml-parser/src/verbs.ts:2090
-geml-parser--verbs.ts.geml#bodyRange,                  #stripEol,                   call, geml-parser/src/verbs.ts:2092
-#matchHeading,                                         #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:671
-#matchHeading,                                         #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:673
-#registerGithubAnchor,                                 #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:927
-#withoutClosingHashes,                                 #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:954
-#closeFenceLine,                                       #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:4388
-geml-parser--verbs.ts.geml#bodyRange,                  #trimSpaceTabEnd,            call, geml-parser/src/verbs.ts:2092
+geml-parser--verbs.ts.geml#asMarkdown,                 #parse,                      call, geml-parser/src/verbs.ts:1320
+geml-parser--verbs.ts.geml#insertFragment,             #parse,                      call, geml-parser/src/verbs.ts:1897
+geml-parser--verbs.ts.geml#insertFragment,             #parse,                      call, geml-parser/src/verbs.ts:1915
+geml-parser--verbs.ts.geml#del,                        #parse,                      call, geml-parser/src/verbs.ts:1991
+geml-parser--verbs.ts.geml#del,                        #parse,                      call, geml-parser/src/verbs.ts:1992
+geml-parser--verbs.ts.geml#rename,                     #parse,                      call, geml-parser/src/verbs.ts:2023
+geml-parser--verbs.ts.geml#rename,                     #parse,                      call, geml-parser/src/verbs.ts:2042
+geml-parser--verbs.ts.geml#rewriteId,                  #parse,                      call, geml-parser/src/verbs.ts:2069
+geml-parser--verbs.ts.geml#contentShape,               #parse,                      call, geml-parser/src/verbs.ts:2116
+geml-parser--verbs.ts.geml#spliceSpan,                 #parse,                      call, geml-parser/src/verbs.ts:2272
+geml-parser--verbs.ts.geml#spliceSpan,                 #parse,                      call, geml-parser/src/verbs.ts:2307
+geml-parser--verbs.ts.geml#revert,                     #parse,                      call, geml-parser/src/verbs.ts:2512
+geml-parser--verbs.ts.geml#revert,                     #parse,                      call, geml-parser/src/verbs.ts:2515
+#collectSpans,                                         #idOfHeading,                call, geml-parser/src/geml.ts:4165
+#backtickShield,                                       #foldFence,                  call, geml-parser/src/geml.ts:1871
+#scanBlocks,                                           #foldFence,                  call, geml-parser/src/geml.ts:2138
+#collectMeta,                                          #foldFence,                  call, geml-parser/src/geml.ts:3164
+#sectionEnd,                                           #foldFence,                  call, geml-parser/src/geml.ts:4071
+#collectSpans,                                         #foldFence,                  call, geml-parser/src/geml.ts:4122
+#foldedHead,                                           #foldFence,                  call, geml-parser/src/geml.ts:4559
+#foldFence,                                            #continuations,              call, geml-parser/src/geml.ts:4001
+#backtickShield,                                       #fenceClose,                 call, geml-parser/src/geml.ts:1874
+#collectMeta,                                          #fenceClose,                 call, geml-parser/src/geml.ts:3168
+#sectionEnd,                                           #fenceClose,                 call, geml-parser/src/geml.ts:4079
+#collectSpans,                                         #fenceClose,                 call, geml-parser/src/geml.ts:4142
+#collectSpans,                                         #sectionEnd,                 call, geml-parser/src/geml.ts:4166
+#collectSpans,                                         #keysOf,                     call, geml-parser/src/geml.ts:4149
+#collectSpans,                                         #keysOf,                     call, geml-parser/src/geml.ts:4168
+#blockSpans,                                           #collectSpans,               call, geml-parser/src/geml.ts:4207
+#unitSpans,                                            #collectSpans,               call, geml-parser/src/geml.ts:4231
+#addressedUnits,                                       #collectSpans,               call, geml-parser/src/geml.ts:4480
+#foldedHead,                                           #stripEol,                   call, geml-parser/src/geml.ts:4551
+#foldedHead,                                           #stripEol,                   call, geml-parser/src/geml.ts:4555
+#closeFenceLine,                                       #stripEol,                   call, geml-parser/src/geml.ts:4584
+geml-parser--verbs.ts.geml#headingAttrObject,          #stripEol,                   call, geml-parser/src/verbs.ts:1305
+geml-parser--verbs.ts.geml#declaresId,                 #stripEol,                   call, geml-parser/src/verbs.ts:1333
+geml-parser--verbs.ts.geml#relinkMarkdown,             #stripEol,                   call, geml-parser/src/verbs.ts:1352
+geml-parser--verbs.ts.geml#setIntro,                   #stripEol,                   call, geml-parser/src/verbs.ts:1528
+geml-parser--verbs.ts.geml#insertFragment,             #stripEol,                   call, geml-parser/src/verbs.ts:1910
+geml-parser--verbs.ts.geml#del,                        #stripEol,                   call, geml-parser/src/verbs.ts:1972
+geml-parser--verbs.ts.geml#bodyRange,                  #stripEol,                   call, geml-parser/src/verbs.ts:2102
+#matchHeading,                                         #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:710
+#matchHeading,                                         #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:712
+#isCloseFence,                                         #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:882
+#registerGithubAnchor,                                 #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:967
+#withoutClosingHashes,                                 #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:994
+#closeFenceLine,                                       #trimSpaceTabEnd,            call, geml-parser/src/geml.ts:4584
+geml-parser--verbs.ts.geml#bodyRange,                  #trimSpaceTabEnd,            call, geml-parser/src/verbs.ts:2102
 geml-parser--verbs.ts.geml#resolveSelector,            #blockSpans,                 call, geml-parser/src/verbs.ts:303
-geml-parser--verbs.ts.geml#extractBlock,               #blockSpans,                 call, geml-parser/src/verbs.ts:1214
-geml-parser--verbs.ts.geml#rename,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2029
-geml-parser--verbs.ts.geml#rewriteId,                  #blockSpans,                 call, geml-parser/src/verbs.ts:2062
-geml-parser--verbs.ts.geml#spliceBlock,                #blockSpans,                 call, geml-parser/src/verbs.ts:2125
-geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2403
-geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2412
-geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2464
-geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2490
-geml-parser--verbs.ts.geml#resurrectPosition,          #blockSpans,                 call, geml-parser/src/verbs.ts:2525
-geml-parser--verbs.ts.geml#resurrectPosition,          #blockSpans,                 call, geml-parser/src/verbs.ts:2533
-#detectTransclusionCycles,                             #selectEmbed,                call, geml-parser/src/geml.ts:2371
+geml-parser--verbs.ts.geml#extractBlock,               #blockSpans,                 call, geml-parser/src/verbs.ts:1218
+geml-parser--verbs.ts.geml#rename,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2037
+geml-parser--verbs.ts.geml#rewriteId,                  #blockSpans,                 call, geml-parser/src/verbs.ts:2070
+geml-parser--verbs.ts.geml#spliceBlock,                #blockSpans,                 call, geml-parser/src/verbs.ts:2135
+geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2413
+geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2422
+geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2474
+geml-parser--verbs.ts.geml#revert,                     #blockSpans,                 call, geml-parser/src/verbs.ts:2500
+geml-parser--verbs.ts.geml#resurrectPosition,          #blockSpans,                 call, geml-parser/src/verbs.ts:2535
+geml-parser--verbs.ts.geml#resurrectPosition,          #blockSpans,                 call, geml-parser/src/verbs.ts:2543
+#detectTransclusionCycles,                             #selectEmbed,                call, geml-parser/src/geml.ts:2486
 geml-parser--render.ts.geml#RenderCtx-transclude,      #selectEmbed,                call, geml-parser/src/render.ts:437
 geml-parser--style-resolve.ts.geml#expandEmbeds,       #selectEmbed,                call, geml-parser/src/style-resolve.ts:597
 geml-parser--verbs.ts.geml#transform,                  #selectEmbed,                call, geml-parser/src/verbs.ts:1024
 geml-parser--verbs.ts.geml#transform,                  #selectEmbed,                call, geml-parser/src/verbs.ts:1054
-#selectEmbed,                                          #narrowEmbed,                call, geml-parser/src/geml.ts:4074
-#findEmbedTarget,                                      #embedCoordinate,            call, geml-parser/src/geml.ts:4122
-#selectEmbed,                                          #findEmbedTarget,            call, geml-parser/src/geml.ts:4073
-#embedCoordinate,                                      #findDeclaredTarget,         call, geml-parser/src/geml.ts:4106
-#findEmbedTarget,                                      #findDeclaredTarget,         call, geml-parser/src/geml.ts:4123
-#projectableInlines,                                   #proseRunTargets,            call, geml-parser/src/geml.ts:2477
-#gatherIds,                                            #proseRunTargets,            call, geml-parser/src/geml.ts:2942
-#parse,                                                #proseRunTargets,            call, geml-parser/src/geml.ts:3737
-#findEmbedTarget,                                      #proseRunTargets,            call, geml-parser/src/geml.ts:4128
+#selectEmbed,                                          #narrowEmbed,                call, geml-parser/src/geml.ts:4250
+#findEmbedTarget,                                      #embedCoordinate,            call, geml-parser/src/geml.ts:4298
+#selectEmbed,                                          #findEmbedTarget,            call, geml-parser/src/geml.ts:4249
+#embedCoordinate,                                      #findDeclaredTarget,         call, geml-parser/src/geml.ts:4282
+#findEmbedTarget,                                      #findDeclaredTarget,         call, geml-parser/src/geml.ts:4299
+#proseRunKeys,                                         #proseRunTargets,            call, geml-parser/src/geml.ts:2587
+#gatherIds,                                            #proseRunTargets,            call, geml-parser/src/geml.ts:3113
+#parse,                                                #proseRunTargets,            call, geml-parser/src/geml.ts:3911
+#findEmbedTarget,                                      #proseRunTargets,            call, geml-parser/src/geml.ts:4304
 geml-parser--style-selector.ts.geml#runNamesOf,        #proseRunTargets,            call, geml-parser/src/style-selector.ts:324
-#proseRunTargets,                                      #collectRunTargets,          call, geml-parser/src/geml.ts:4169
-#addressedUnits,                                       #proseRuns,                  call, geml-parser/src/geml.ts:4315
-#collectRunTargets,                                    #runAddress,                 call, geml-parser/src/geml.ts:4185
-#proseRuns,                                            #runAddress,                 call, geml-parser/src/geml.ts:4279
-#narrowToIntro,                                        #addressedUnits,             call, geml-parser/src/geml.ts:4413
+#proseRunTargets,                                      #collectRunTargets,          call, geml-parser/src/geml.ts:4340
+#addressedUnits,                                       #proseRuns,                  call, geml-parser/src/geml.ts:4486
+#collectRunTargets,                                    #runAddress,                 call, geml-parser/src/geml.ts:4356
+#proseRuns,                                            #runAddress,                 call, geml-parser/src/geml.ts:4450
+#narrowToIntro,                                        #addressedUnits,             call, geml-parser/src/geml.ts:4609
 geml-parser--verbs.ts.geml#oneHop,                     #addressedUnits,             call, geml-parser/src/verbs.ts:218
 geml-parser--verbs.ts.geml#list,                       #addressedUnits,             call, geml-parser/src/verbs.ts:394
 geml-parser--verbs.ts.geml#selectUnits,                #addressedUnits,             call, geml-parser/src/verbs.ts:524
 geml-parser--verbs.ts.geml#findInSource,               #addressedUnits,             call, geml-parser/src/verbs.ts:806
 geml-parser--verbs.ts.geml#replace,                    #addressedUnits,             call, geml-parser/src/verbs.ts:1100
-geml-parser--verbs.ts.geml#idInPlace,                  #addressedUnits,             call, geml-parser/src/verbs.ts:1274
-geml-parser--verbs.ts.geml#reportNewAddress,           #addressedUnits,             call, geml-parser/src/verbs.ts:1382
-geml-parser--verbs.ts.geml#reportNewAddress,           #addressedUnits,             call, geml-parser/src/verbs.ts:1383
-geml-parser--verbs.ts.geml#set,                        #addressedUnits,             call, geml-parser/src/verbs.ts:1470
-geml-parser--verbs.ts.geml#setMeta,                    #addressedUnits,             call, geml-parser/src/verbs.ts:1612
-geml-parser--verbs.ts.geml#editCoord,                  #addressedUnits,             call, geml-parser/src/verbs.ts:1785
-geml-parser--verbs.ts.geml#rename,                     #addressedUnits,             call, geml-parser/src/verbs.ts:2022
-geml-parser--verbs.ts.geml#countBlockUnits,            #addressedUnits,             call, geml-parser/src/verbs.ts:2135
-geml-parser--verbs.ts.geml#spliceSpan,                 #addressedUnits,             call, geml-parser/src/verbs.ts:2303
-geml-parser--verbs.ts.geml#spliceSpan,                 #addressedUnits,             call, geml-parser/src/verbs.ts:2347
-#narrowToIntro,                                        #splitLines,                 call, geml-parser/src/geml.ts:4411
-#sliceUnit,                                            #splitLines,                 call, geml-parser/src/geml.ts:4426
+geml-parser--verbs.ts.geml#idInPlace,                  #addressedUnits,             call, geml-parser/src/verbs.ts:1278
+geml-parser--verbs.ts.geml#reportNewAddress,           #addressedUnits,             call, geml-parser/src/verbs.ts:1386
+geml-parser--verbs.ts.geml#reportNewAddress,           #addressedUnits,             call, geml-parser/src/verbs.ts:1387
+geml-parser--verbs.ts.geml#set,                        #addressedUnits,             call, geml-parser/src/verbs.ts:1474
+geml-parser--verbs.ts.geml#setMeta,                    #addressedUnits,             call, geml-parser/src/verbs.ts:1616
+geml-parser--verbs.ts.geml#editCoord,                  #addressedUnits,             call, geml-parser/src/verbs.ts:1793
+geml-parser--verbs.ts.geml#rename,                     #addressedUnits,             call, geml-parser/src/verbs.ts:2030
+geml-parser--verbs.ts.geml#countBlockUnits,            #addressedUnits,             call, geml-parser/src/verbs.ts:2145
+geml-parser--verbs.ts.geml#spliceSpan,                 #addressedUnits,             call, geml-parser/src/verbs.ts:2313
+geml-parser--verbs.ts.geml#spliceSpan,                 #addressedUnits,             call, geml-parser/src/verbs.ts:2357
+#narrowToIntro,                                        #splitLines,                 call, geml-parser/src/geml.ts:4607
+#sliceUnit,                                            #splitLines,                 call, geml-parser/src/geml.ts:4622
 geml-parser--verbs.ts.geml#replace,                    #splitLines,                 call, geml-parser/src/verbs.ts:1106
-geml-parser--verbs.ts.geml#extractBlock,               #splitLines,                 call, geml-parser/src/verbs.ts:1221
-geml-parser--verbs.ts.geml#idInPlace,                  #splitLines,                 call, geml-parser/src/verbs.ts:1269
-geml-parser--verbs.ts.geml#relinkMarkdown,             #splitLines,                 call, geml-parser/src/verbs.ts:1345
-geml-parser--verbs.ts.geml#set,                        #splitLines,                 call, geml-parser/src/verbs.ts:1481
-geml-parser--verbs.ts.geml#setIntro,                   #splitLines,                 call, geml-parser/src/verbs.ts:1523
-geml-parser--verbs.ts.geml#setBody,                    #splitLines,                 call, geml-parser/src/verbs.ts:1539
-geml-parser--verbs.ts.geml#setMeta,                    #splitLines,                 call, geml-parser/src/verbs.ts:1617
-geml-parser--verbs.ts.geml#rewriteBody,                #splitLines,                 call, geml-parser/src/verbs.ts:1741
-geml-parser--verbs.ts.geml#add,                        #splitLines,                 call, geml-parser/src/verbs.ts:1871
-geml-parser--verbs.ts.geml#del,                        #splitLines,                 call, geml-parser/src/verbs.ts:1963
-geml-parser--verbs.ts.geml#rename,                     #splitLines,                 call, geml-parser/src/verbs.ts:2024
-geml-parser--verbs.ts.geml#rewriteId,                  #splitLines,                 call, geml-parser/src/verbs.ts:2073
-geml-parser--verbs.ts.geml#bodyRange,                  #splitLines,                 call, geml-parser/src/verbs.ts:2089
-geml-parser--verbs.ts.geml#spliceSpan,                 #splitLines,                 call, geml-parser/src/verbs.ts:2268
-geml-parser--verbs.ts.geml#spliceSpan,                 #splitLines,                 call, geml-parser/src/verbs.ts:2346
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2406
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2415
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2466
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2479
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2492
-geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2504
-geml-parser--verbs.ts.geml#resurrectPosition,          #splitLines,                 call, geml-parser/src/verbs.ts:2524
-geml-parser--verbs.ts.geml#idInPlace,                  #newlineOf,                  call, geml-parser/src/verbs.ts:1270
-geml-parser--verbs.ts.geml#insertFragment,             #newlineOf,                  call, geml-parser/src/verbs.ts:1893
-geml-parser--verbs.ts.geml#spliceSpan,                 #newlineOf,                  call, geml-parser/src/verbs.ts:2277
-geml-parser--verbs.ts.geml#revert,                     #newlineOf,                  call, geml-parser/src/verbs.ts:2402
-#toNewline,                                            #toLf,                       call, geml-parser/src/geml.ts:4353
-geml-parser--verbs.ts.geml#setIntro,                   #toLf,                       call, geml-parser/src/verbs.ts:1514
-geml-parser--verbs.ts.geml#setBody,                    #toLf,                       call, geml-parser/src/verbs.ts:1559
-geml-parser--verbs.ts.geml#setMeta,                    #toLf,                       call, geml-parser/src/verbs.ts:1620
-geml-parser--verbs.ts.geml#rewriteBody,                #toLf,                       call, geml-parser/src/verbs.ts:1744
-geml-parser--verbs.ts.geml#revert,                     #toLf,                       call, geml-parser/src/verbs.ts:2401
-geml-parser--verbs.ts.geml#idInPlace,                  #toNewline,                  call, geml-parser/src/verbs.ts:1271
-geml-parser--verbs.ts.geml#insertFragment,             #toNewline,                  call, geml-parser/src/verbs.ts:1898
-geml-parser--verbs.ts.geml#spliceSpan,                 #toNewline,                  call, geml-parser/src/verbs.ts:2278
-geml-parser--verbs.ts.geml#revert,                     #toNewline,                  call, geml-parser/src/verbs.ts:2402
-#sliceUnit,                                            #narrowToHead,               call, geml-parser/src/geml.ts:4427
-geml-parser--verbs.ts.geml#setBody,                    #narrowToHead,               call, geml-parser/src/verbs.ts:1541
-geml-parser--verbs.ts.geml#spliceSpan,                 #narrowToHead,               call, geml-parser/src/verbs.ts:2274
-geml-parser--verbs.ts.geml#revert,                     #narrowToHead,               call, geml-parser/src/verbs.ts:2405
-geml-parser--verbs.ts.geml#revert,                     #narrowToHead,               call, geml-parser/src/verbs.ts:2414
-#narrowToHead,                                         #headLines,                  call, geml-parser/src/geml.ts:4364
-#narrowToBody,                                         #headLines,                  call, geml-parser/src/geml.ts:4398
-#narrowToBody,                                         #closeFenceLine,             call, geml-parser/src/geml.ts:4398
-geml-parser--verbs.ts.geml#setBody,                    #closeFenceLine,             call, geml-parser/src/verbs.ts:1546
-geml-parser--verbs.ts.geml#setMeta,                    #closeFenceLine,             call, geml-parser/src/verbs.ts:1618
-geml-parser--verbs.ts.geml#rewriteBody,                #closeFenceLine,             call, geml-parser/src/verbs.ts:1742
-#narrowToIntro,                                        #narrowToBody,               call, geml-parser/src/geml.ts:4411
-#sliceUnit,                                            #narrowToBody,               call, geml-parser/src/geml.ts:4428
-#sliceUnit,                                            #narrowToIntro,              call, geml-parser/src/geml.ts:4429
-geml-parser--verbs.ts.geml#setIntro,                   #narrowToIntro,              call, geml-parser/src/verbs.ts:1511
-geml-parser--cli.ts.geml#runHistory,                   #sliceUnit,                  call, geml-parser/src/cli.ts:1117
+geml-parser--verbs.ts.geml#extractBlock,               #splitLines,                 call, geml-parser/src/verbs.ts:1225
+geml-parser--verbs.ts.geml#idInPlace,                  #splitLines,                 call, geml-parser/src/verbs.ts:1273
+geml-parser--verbs.ts.geml#relinkMarkdown,             #splitLines,                 call, geml-parser/src/verbs.ts:1349
+geml-parser--verbs.ts.geml#set,                        #splitLines,                 call, geml-parser/src/verbs.ts:1485
+geml-parser--verbs.ts.geml#setIntro,                   #splitLines,                 call, geml-parser/src/verbs.ts:1527
+geml-parser--verbs.ts.geml#setBody,                    #splitLines,                 call, geml-parser/src/verbs.ts:1543
+geml-parser--verbs.ts.geml#setMeta,                    #splitLines,                 call, geml-parser/src/verbs.ts:1621
+geml-parser--verbs.ts.geml#rewriteBody,                #splitLines,                 call, geml-parser/src/verbs.ts:1747
+geml-parser--verbs.ts.geml#add,                        #splitLines,                 call, geml-parser/src/verbs.ts:1879
+geml-parser--verbs.ts.geml#del,                        #splitLines,                 call, geml-parser/src/verbs.ts:1971
+geml-parser--verbs.ts.geml#rename,                     #splitLines,                 call, geml-parser/src/verbs.ts:2032
+geml-parser--verbs.ts.geml#rewriteId,                  #splitLines,                 call, geml-parser/src/verbs.ts:2081
+geml-parser--verbs.ts.geml#bodyRange,                  #splitLines,                 call, geml-parser/src/verbs.ts:2097
+geml-parser--verbs.ts.geml#spliceSpan,                 #splitLines,                 call, geml-parser/src/verbs.ts:2278
+geml-parser--verbs.ts.geml#spliceSpan,                 #splitLines,                 call, geml-parser/src/verbs.ts:2356
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2416
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2425
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2476
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2489
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2502
+geml-parser--verbs.ts.geml#revert,                     #splitLines,                 call, geml-parser/src/verbs.ts:2514
+geml-parser--verbs.ts.geml#resurrectPosition,          #splitLines,                 call, geml-parser/src/verbs.ts:2534
+geml-parser--verbs.ts.geml#idInPlace,                  #newlineOf,                  call, geml-parser/src/verbs.ts:1274
+geml-parser--verbs.ts.geml#insertFragment,             #newlineOf,                  call, geml-parser/src/verbs.ts:1901
+geml-parser--verbs.ts.geml#spliceSpan,                 #newlineOf,                  call, geml-parser/src/verbs.ts:2287
+geml-parser--verbs.ts.geml#revert,                     #newlineOf,                  call, geml-parser/src/verbs.ts:2412
+#toNewline,                                            #toLf,                       call, geml-parser/src/geml.ts:4524
+geml-parser--verbs.ts.geml#setIntro,                   #toLf,                       call, geml-parser/src/verbs.ts:1518
+geml-parser--verbs.ts.geml#setBody,                    #toLf,                       call, geml-parser/src/verbs.ts:1563
+geml-parser--verbs.ts.geml#setMeta,                    #toLf,                       call, geml-parser/src/verbs.ts:1626
+geml-parser--verbs.ts.geml#rewriteBody,                #toLf,                       call, geml-parser/src/verbs.ts:1752
+geml-parser--verbs.ts.geml#revert,                     #toLf,                       call, geml-parser/src/verbs.ts:2411
+geml-parser--verbs.ts.geml#idInPlace,                  #toNewline,                  call, geml-parser/src/verbs.ts:1275
+geml-parser--verbs.ts.geml#insertFragment,             #toNewline,                  call, geml-parser/src/verbs.ts:1906
+geml-parser--verbs.ts.geml#spliceSpan,                 #toNewline,                  call, geml-parser/src/verbs.ts:2288
+geml-parser--verbs.ts.geml#revert,                     #toNewline,                  call, geml-parser/src/verbs.ts:2412
+#sliceUnit,                                            #narrowToHead,               call, geml-parser/src/geml.ts:4623
+geml-parser--verbs.ts.geml#setBody,                    #narrowToHead,               call, geml-parser/src/verbs.ts:1545
+geml-parser--verbs.ts.geml#spliceSpan,                 #narrowToHead,               call, geml-parser/src/verbs.ts:2284
+geml-parser--verbs.ts.geml#revert,                     #narrowToHead,               call, geml-parser/src/verbs.ts:2415
+geml-parser--verbs.ts.geml#revert,                     #narrowToHead,               call, geml-parser/src/verbs.ts:2424
+#headLines,                                            #foldedHead,                 call, geml-parser/src/geml.ts:4570
+#closeFenceLine,                                       #foldedHead,                 call, geml-parser/src/geml.ts:4582
+geml-parser--verbs.ts.geml#extractBlock,               #foldedHead,                 call, geml-parser/src/verbs.ts:1226
+geml-parser--verbs.ts.geml#setMeta,                    #foldedHead,                 call, geml-parser/src/verbs.ts:1625
+geml-parser--verbs.ts.geml#rewriteBody,                #foldedHead,                 call, geml-parser/src/verbs.ts:1751
+geml-parser--verbs.ts.geml#bodyRange,                  #foldedHead,                 call, geml-parser/src/verbs.ts:2099
+#narrowToHead,                                         #headLines,                  call, geml-parser/src/geml.ts:4535
+#narrowToBody,                                         #headLines,                  call, geml-parser/src/geml.ts:4594
+#narrowToBody,                                         #closeFenceLine,             call, geml-parser/src/geml.ts:4594
+geml-parser--verbs.ts.geml#setBody,                    #closeFenceLine,             call, geml-parser/src/verbs.ts:1550
+geml-parser--verbs.ts.geml#setMeta,                    #closeFenceLine,             call, geml-parser/src/verbs.ts:1622
+geml-parser--verbs.ts.geml#rewriteBody,                #closeFenceLine,             call, geml-parser/src/verbs.ts:1748
+#narrowToIntro,                                        #narrowToBody,               call, geml-parser/src/geml.ts:4607
+#sliceUnit,                                            #narrowToBody,               call, geml-parser/src/geml.ts:4624
+#sliceUnit,                                            #narrowToIntro,              call, geml-parser/src/geml.ts:4625
+geml-parser--verbs.ts.geml#setIntro,                   #narrowToIntro,              call, geml-parser/src/verbs.ts:1515
+geml-parser--cli.ts.geml#runHistory,                   #sliceUnit,                  call, geml-parser/src/cli.ts:1118
 geml-parser--verbs.ts.geml#embedSrcOf,                 #sliceUnit,                  call, geml-parser/src/verbs.ts:266
 geml-parser--verbs.ts.geml#get,                        #sliceUnit,                  call, geml-parser/src/verbs.ts:772
 geml-parser--verbs.ts.geml#get,                        #sliceUnit,                  call, geml-parser/src/verbs.ts:786
 geml-parser--verbs.ts.geml#transform,                  #sliceUnit,                  call, geml-parser/src/verbs.ts:1031
-#remoteRelation,                                       #findBlockSite,              call, geml-parser/src/geml.ts:2766
-#validateCoordRef,                                     #findBlockSite,              call, geml-parser/src/geml.ts:3134
+#projectableInlines,                                   #siteIndex,                  call, geml-parser/src/geml.ts:2595
+#remoteRelation,                                       #siteIndex,                  call, geml-parser/src/geml.ts:2891
+#validateCoordRef,                                     #siteIndex,                  call, geml-parser/src/geml.ts:3305
+#findDeclaredTarget,                                   #siteIndex,                  call, geml-parser/src/geml.ts:4313
 geml-parser--verbs.ts.geml#resolveSelector,            #findBlockSite,              call, geml-parser/src/verbs.ts:309
 geml-parser--verbs.ts.geml#reservedMeta,               #findBlockSite,              call, geml-parser/src/verbs.ts:623
 geml-parser--verbs.ts.geml#unitNode,                   #findBlockSite,              call, geml-parser/src/verbs.ts:635
 geml-parser--verbs.ts.geml#unitNode,                   #sectionEndIndex,            call, geml-parser/src/verbs.ts:639
-geml-parser--verbs.ts.geml#contentShape,               #sectionEndIndex,            call, geml-parser/src/verbs.ts:2110
-geml-parser--cli.ts.geml#runHistory,                   #historyPathFor,             call, geml-parser/src/cli.ts:1035
-geml-parser--cli.ts.geml#runRename,                    #historyPathFor,             call, geml-parser/src/cli.ts:1543
-geml-parser--cli.ts.geml#runRevert,                    #historyPathFor,             call, geml-parser/src/cli.ts:1581
-#isCliInvocation,                                      #realOf,                     call, geml-parser/src/geml.ts:4529
-#isCliInvocation,                                      #realOf,                     call, geml-parser/src/geml.ts:4529
+geml-parser--verbs.ts.geml#contentShape,               #sectionEndIndex,            call, geml-parser/src/verbs.ts:2120
+geml-parser--cli.ts.geml#runHistory,                   #historyPathFor,             call, geml-parser/src/cli.ts:1036
+geml-parser--cli.ts.geml#runRename,                    #historyPathFor,             call, geml-parser/src/cli.ts:1544
+geml-parser--cli.ts.geml#runRevert,                    #historyPathFor,             call, geml-parser/src/cli.ts:1582
+#isCliInvocation,                                      #realOf,                     call, geml-parser/src/geml.ts:4756
+#isCliInvocation,                                      #realOf,                     call, geml-parser/src/geml.ts:4756
 ===
 
 === table {#unresolved format=csv hidden}
@@ -1404,6 +1498,8 @@ from,                        to
 #readerForPath,              ReadonlyArray.find
 #readerForPath,              RegExp.exec
 #readerForPath,              String.toLowerCase
+#builtinFormat,              RegExp.exec
+#builtinFormat,              String.toLowerCase
 #sourceFormat,               ReadonlyArray.find
 #sourceFormat,               RegExp.test
 #readDataSource,             String.split
@@ -1412,6 +1508,8 @@ from,                        to
 #stepsText,                  ReadonlyArray.map
 #parseDataBody,              Array.join
 #parseDataBody,              Array.push
+#parseDataBody,              Array.slice
+#parseDataBody,              ArrayConstructor.isArray
 #parseDataBody,              JSON.parse
 #parseDataBody,              ReadonlyArray.find
 #parseDataBody,              ReadonlyArray.some
@@ -1438,7 +1536,6 @@ from,                        to
 #lastAttrObjectLike,         String.slice
 #clip,                       String.slice
 #isCloseFence,               RegExp.test
-#isCloseFence,               String.trimEnd
 #isMarkdownPath,             RegExp.test
 #headingId,                  Map.get
 #headingId,                  Map.set
@@ -1456,10 +1553,8 @@ from,                        to
 #withoutCodeSpans,           String.charAt
 #withoutCodeSpans,           String.indexOf
 #withoutCodeSpans,           String.slice
-#slug,                       String.normalize
 #slug,                       String.replace
 #slug,                       String.toLowerCase
-#nameKey,                    String.normalize
 #interpolate,                Array.push
 #interpolate,                Map.get
 #interpolate,                Map.has
@@ -1479,11 +1574,15 @@ from,                        to
 #parseList,                  Array.push
 #parseList,                  String.startsWith
 #parseList,                  String.trim
+#documentLines,              String.split
+#documentLines,              WeakSet.add
+#scanFenceBody,              Array.pop
 #scanFenceBody,              Array.push
 #scanFenceBody,              Map.has
 #scanFenceBody,              Map.set
 #scanFenceBody,              RegExp.test
 #scanFenceBody,              String.repeat
+#scanFenceBody,              WeakSet.has
 #reportUnknownAttrs,         Array.push
 #reportUnknownAttrs,         ObjectConstructor.keys
 #reportUnknownAttrs,         RegExp.test
@@ -1541,8 +1640,14 @@ from,                        to
 #readFencedBlock,            String.indexOf
 #readFencedBlock,            String.slice
 #readFencedBlock,            String.trim
-#backtickShield,             RegExp.test
+#tickOpen,                   String.charCodeAt
+#tickOpen,                   String.indexOf
+#tickClose,                  String.charCodeAt
+#backtickShield,             Map.get
+#backtickShield,             Map.set
+#backtickShield,             RegExp.exec
 #backtickShield,             Set.add
+#backtickShield,             String.startsWith
 #markdownCodeRuns,           Array.findIndex
 #markdownCodeRuns,           Array.push
 #markdownCodeRuns,           RegExp.exec
@@ -1592,7 +1697,6 @@ from,                        to
 #parseData,                  String.trim
 #chartSourceTable,           Array.push
 #chartSourceTable,           String.split
-#inferDataFormat,            RegExp.test
 #trimWhiteSpaceEnd,          RegExp.test
 #trimWhiteSpaceEnd,          String.slice
 #partOf,                     ReadonlySet.has
@@ -1616,8 +1720,12 @@ from,                        to
 #reportBorrowedVocabularies, Set.add
 #reportBorrowedVocabularies, Set.has
 #reportBorrowedVocabularies, String.split
-#projectableInlines,         Array.some
-#projectableInlines,         Map.keys
+#proseRunKeys,               Array.map
+#proseRunKeys,               Map.keys
+#proseRunKeys,               WeakMap.get
+#proseRunKeys,               WeakMap.set
+#projectableInlines,         Map.get
+#projectableInlines,         Set.has
 #docReads,                   Map.get
 #docReads,                   Map.has
 #docReads,                   Map.set
@@ -1631,9 +1739,7 @@ from,                        to
 #relDirPath,                 String.lastIndexOf
 #relDirPath,                 String.slice
 #gatherEmbeds,               Array.map
-#gatherEmbeds,               String.split
 #tableFromDocument,          Map.get
-#tableFromDocument,          String.split
 #checkReservedMetaId,        Array.push
 #checkReservedMetaId,        Map.get
 #borrow,                     Array.push
@@ -1650,6 +1756,11 @@ from,                        to
 #remoteRelation,             Map.get
 #remoteRelation,             Map.set
 #remoteRelation,             RegExp.test
+#relationOfRecords,          Map.get
+#relationOfRecords,          Map.set
+#dataRelation,               Array.push
+#dataRelation,               Map.get
+#dataRelation,               Set.has
 #resolveViewSources,         Array.includes
 #resolveViewSources,         Array.join
 #resolveViewSources,         Array.map
@@ -1659,7 +1770,6 @@ from,                        to
 #resolveViewSources,         Map.has
 #resolveViewSources,         Map.set
 #resolveViewSources,         RegExp.exec
-#resolveViewSources,         RegExp.test
 #resolveViewSources,         Set.delete
 #resolveViewSources,         Set.has
 #resolveViewSources,         String.indexOf
@@ -1668,7 +1778,6 @@ from,                        to
 #resolveViewSources,         String.trim
 #gatherIds,                  Map.keys
 #gatherIds,                  Set.add
-#gatherIds,                  String.split
 #vocabularyOf,               String.split
 #metaOf,                     String.split
 #collectMeta,                Array.push
@@ -1682,12 +1791,13 @@ from,                        to
 #blockFromDocument,          Map.get
 #blockFromDocument,          Map.has
 #blockFromDocument,          Map.set
-#scanForCoordinates,         String.split
 #validateCoordRef,           Array.push
+#validateCoordRef,           Map.get
 #validateCoordRef,           Map.has
 #validateCoordRef,           String.indexOf
 #validateCoordRef,           String.slice
 #validateCoordRef,           String.startsWith
+#validateCoordRef,           WeakSet.has
 #blockMarkersOf,             Array.forEach
 #blockMarkersOf,             RegExp.exec
 #blockMarkersOf,             Set.add
@@ -1733,19 +1843,16 @@ from,                        to
 #resolveDataSources,         Set.add
 #resolveDataSources,         WeakSet.add
 #recordsToTable,             Array.filter
-#recordsToTable,             Array.includes
 #recordsToTable,             Array.map
 #recordsToTable,             Array.push
-#recordsToTable,             ArrayConstructor.isArray
-#recordsToTable,             JSON.stringify
-#recordsToTable,             NumberConstructor.isFinite
-#recordsToTable,             ObjectConstructor.keys
+#recordsToTable,             ObjectConstructor.hasOwn
 #recordsToTable,             Set.has
 #recordsToTable,             String.split
 #recordsToTable,             String.trim
 #resolveCharts,              Array.push
 #resolveCharts,              Map.get
 #resolveCharts,              Map.has
+#resolveCharts,              Map.set
 #resolveCharts,              RegExp.test
 #resolveCharts,              Set.has
 #resolveCharts,              String.indexOf
@@ -1758,7 +1865,6 @@ from,                        to
 #parse,                      Map.keys
 #parse,                      Map.values
 #parse,                      Set.add
-#parse,                      String.split
 #foldFence,                  RegExp.test
 #foldFence,                  String.endsWith
 #foldFence,                  String.slice
@@ -1792,6 +1898,7 @@ from,                        to
 #findEmbedTarget,            String.indexOf
 #findEmbedTarget,            String.slice
 #findDeclaredTarget,         Array.push
+#findDeclaredTarget,         Map.get
 #collectRunTargets,          Array.pop
 #collectRunTargets,          Array.push
 #collectRunTargets,          Array.some
@@ -1819,6 +1926,9 @@ from,                        to
 #newlineOf,                  RegExp.test
 #toLf,                       String.replace
 #toNewline,                  String.replace
+#foldedHead,                 Array.push
+#foldedHead,                 String.endsWith
+#foldedHead,                 String.startsWith
 #headLines,                  Map.get
 #headLines,                  Map.has
 #headLines,                  String.split
@@ -1827,6 +1937,10 @@ from,                        to
 #narrowToIntro,              Math.max
 #sliceUnit,                  Array.join
 #sliceUnit,                  Array.slice
+#siteIndex,                  Map.has
+#siteIndex,                  Map.set
+#siteIndex,                  WeakMap.get
+#siteIndex,                  WeakMap.set
 #historyPathFor,             String.replace
 #isCliInvocation,            fileURLToPath
 #realOf,                     realpathSync

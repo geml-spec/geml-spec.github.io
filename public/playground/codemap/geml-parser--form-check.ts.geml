@@ -7,26 +7,30 @@ resolution-default = cpg
 
 # geml-parser/form-check.ts
 
-=== code {#asNumber src=geml-parser/src/form-check.ts#L20-23 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/asNumber."}
+=== code {#asNumber src=geml-parser/src/form-check.ts#L20-23 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/asNumber."}
 ===
 
-=== code {#isoDate src=geml-parser/src/form-check.ts#L26-33 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/isoDate."}
+=== code {#isoDate src=geml-parser/src/form-check.ts#L26-33 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/isoDate."}
 ===
 
-=== code {#isPattern .leaf .accessor src=geml-parser/src/form-check.ts#L36-39 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/isPattern."}
+=== code {#patternNesting .leaf src=geml-parser/src/form-check.ts#L40-51 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/patternNesting()."}
 ===
 
-=== code {#unreadable src=geml-parser/src/form-check.ts#L45-64 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/unreadable()."}
+=== code {#isPattern src=geml-parser/src/form-check.ts#L52-56 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/isPattern."}
 ===
 
-=== code {#membersOf src=geml-parser/src/form-check.ts#L70-78 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/membersOf()."}
+=== code {#unreadable src=geml-parser/src/form-check.ts#L62-81 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/unreadable()."}
 ===
 
-=== code {#checkForm src=geml-parser/src/form-check.ts#L80-143 anchor="scip-typescript npm @geml/geml 1.13.1 src/`form-check.ts`/checkForm()."}
+=== code {#membersOf src=geml-parser/src/form-check.ts#L87-95 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/membersOf()."}
+===
+
+=== code {#checkForm src=geml-parser/src/form-check.ts#L97-163 anchor="scip-typescript npm @geml/geml 1.14.0 src/`form-check.ts`/checkForm()."}
 ===
 
 === table {#calls format=csv}
 from,        to,                                              kind, confidence
+#isPattern,  #patternNesting,                                 call,
 #unreadable, #asNumber,                                       call,
 #unreadable, #asNumber,                                       call,
 #unreadable, #asNumber,                                       call,
@@ -39,14 +43,15 @@ from,        to,                                              kind, confidence
 ===
 
 === table {#called-by format=csv}
-from,        to,          kind, site
-#unreadable, #asNumber,   call, geml-parser/src/form-check.ts:51
-#unreadable, #asNumber,   call, geml-parser/src/form-check.ts:55
-#unreadable, #asNumber,   call, geml-parser/src/form-check.ts:59
-#unreadable, #isoDate,    call, geml-parser/src/form-check.ts:52
-#unreadable, #isPattern,  call, geml-parser/src/form-check.ts:62
-#checkForm,  #unreadable, call, geml-parser/src/form-check.ts:133
-#checkForm,  #membersOf,  call, geml-parser/src/form-check.ts:94
+from,        to,              kind, site
+#unreadable, #asNumber,       call, geml-parser/src/form-check.ts:68
+#unreadable, #asNumber,       call, geml-parser/src/form-check.ts:72
+#unreadable, #asNumber,       call, geml-parser/src/form-check.ts:76
+#unreadable, #isoDate,        call, geml-parser/src/form-check.ts:69
+#isPattern,  #patternNesting, call, geml-parser/src/form-check.ts:54
+#unreadable, #isPattern,      call, geml-parser/src/form-check.ts:79
+#checkForm,  #unreadable,     call, geml-parser/src/form-check.ts:153
+#checkForm,  #membersOf,      call, geml-parser/src/form-check.ts:111
 ===
 
 === table {#unresolved format=csv hidden}
@@ -58,9 +63,11 @@ from,        to
 #unreadable, NumberConstructor.isInteger
 #unreadable, ObjectConstructor.hasOwn
 #membersOf,  Array.push
-#checkForm,  Array.find
 #checkForm,  Array.push
 #checkForm,  Array.some
+#checkForm,  Map.get
+#checkForm,  Map.has
+#checkForm,  Map.set
 #checkForm,  ReadonlySet.has
 #checkForm,  Set.add
 #checkForm,  Set.has

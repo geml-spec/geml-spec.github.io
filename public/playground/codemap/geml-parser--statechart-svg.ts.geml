@@ -8,49 +8,49 @@ resolution-default = cpg
 
 # geml-parser/statechart-svg.ts
 
-=== code {#esc src=geml-parser/src/statechart-svg.ts#L47-47 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/esc."}
+=== code {#esc src=geml-parser/src/statechart-svg.ts#L47-47 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/esc."}
 ===
 
-=== code {#escAttr src=geml-parser/src/statechart-svg.ts#L48-48 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/escAttr."}
+=== code {#escAttr src=geml-parser/src/statechart-svg.ts#L48-48 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/escAttr."}
 ===
 
-=== code {#r1 src=geml-parser/src/statechart-svg.ts#L49-49 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/r1."}
+=== code {#r1 src=geml-parser/src/statechart-svg.ts#L49-49 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/r1."}
 ===
 
-=== code {#textWidth src=geml-parser/src/statechart-svg.ts#L53-57 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/textWidth()."}
+=== code {#textWidth src=geml-parser/src/statechart-svg.ts#L53-57 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/textWidth()."}
 ===
 
-=== code {#clip src=geml-parser/src/statechart-svg.ts#L59-59 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/clip."}
+=== code {#clip src=geml-parser/src/statechart-svg.ts#L62-66 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/clip."}
 ===
 
-=== code {#wrapLabel src=geml-parser/src/statechart-svg.ts#L62-69 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/wrapLabel()."}
+=== code {#wrapLabel src=geml-parser/src/statechart-svg.ts#L69-78 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/wrapLabel()."}
 ===
 
-=== code {#ranksOf src=geml-parser/src/statechart-svg.ts#L118-150 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/ranksOf()."}
+=== code {#ranksOf src=geml-parser/src/statechart-svg.ts#L127-159 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/ranksOf()."}
 ===
 
-=== code {#show src=geml-parser/src/statechart-svg.ts#L152-152 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/show."}
+=== code {#show src=geml-parser/src/statechart-svg.ts#L161-161 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/show."}
 ===
 
-=== code {#pillsOf src=geml-parser/src/statechart-svg.ts#L155-175 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/pillsOf()."}
+=== code {#pillsOf src=geml-parser/src/statechart-svg.ts#L164-184 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/pillsOf()."}
 ===
 
-=== code {#flowOf src=geml-parser/src/statechart-svg.ts#L199-214 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/flowOf()."}
+=== code {#flowOf src=geml-parser/src/statechart-svg.ts#L208-223 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/flowOf()."}
 ===
 
-=== code {#pillsWidth src=geml-parser/src/statechart-svg.ts#L216-216 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/pillsWidth."}
+=== code {#pillsWidth src=geml-parser/src/statechart-svg.ts#L225-225 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/pillsWidth."}
 ===
 
-=== code {#pillsHeight src=geml-parser/src/statechart-svg.ts#L217-217 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/pillsHeight."}
+=== code {#pillsHeight src=geml-parser/src/statechart-svg.ts#L226-226 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/pillsHeight."}
 ===
 
-=== code {#layoutOf src=geml-parser/src/statechart-svg.ts#L220-391 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/layoutOf()."}
+=== code {#layoutOf src=geml-parser/src/statechart-svg.ts#L229-400 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/layoutOf()."}
 ===
 
-=== code {#statechartSvg src=geml-parser/src/statechart-svg.ts#L394-487 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/statechartSvg()."}
+=== code {#statechartSvg src=geml-parser/src/statechart-svg.ts#L403-496 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/statechartSvg()."}
 ===
 
-=== code {#statechartSvgDataUrl src=geml-parser/src/statechart-svg.ts#L490-492 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-svg.ts`/statechartSvgDataUrl()."}
+=== code {#statechartSvgDataUrl src=geml-parser/src/statechart-svg.ts#L499-504 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-svg.ts`/statechartSvgDataUrl()."}
 ===
 
 === table {#calls format=csv}
@@ -202,144 +202,144 @@ from,           to,                                        kind, confidence
 === table {#called-by format=csv}
 from,                                                     to,                    kind, site
 #escAttr,                                                 #esc,                  call, geml-parser/src/statechart-svg.ts:48
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:432
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:451
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:461
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:461
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:477
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:481
-#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:482
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:429
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:439
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:451
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:451
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:451
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:453
-#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:477
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:441
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:460
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:470
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:470
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:486
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:490
+#statechartSvg,                                           #esc,                  call, geml-parser/src/statechart-svg.ts:491
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:438
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:460
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:460
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:460
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:462
 #statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:486
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:318
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:318
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:318
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:318
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:318
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:323
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:323
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:323
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:323
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:323
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:342
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:352
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:374
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:380
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:431
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:439
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:439
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:439
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:439
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:439
+#statechartSvg,                                           #escAttr,              call, geml-parser/src/statechart-svg.ts:495
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:327
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:327
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:327
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:327
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:327
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:332
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:332
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:332
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:332
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:332
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:351
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:361
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:383
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
+#layoutOf,                                                #r1,                   call, geml-parser/src/statechart-svg.ts:389
 #statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:440
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:460
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:460
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:460
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:460
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:461
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:461
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:461
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:475
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:475
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:475
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:475
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:478
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:478
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:478
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:478
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:479
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:479
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:479
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:479
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:480
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:480
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:480
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:480
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:481
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:481
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:482
-#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:482
-#pillsOf,                                                 #textWidth,            call, geml-parser/src/statechart-svg.ts:171
-#layoutOf,                                                #textWidth,            call, geml-parser/src/statechart-svg.ts:229
-#layoutOf,                                                #textWidth,            call, geml-parser/src/statechart-svg.ts:229
-#wrapLabel,                                               #clip,                 call, geml-parser/src/statechart-svg.ts:68
-#pillsOf,                                                 #wrapLabel,            call, geml-parser/src/statechart-svg.ts:162
-#flowOf,                                                  #ranksOf,              call, geml-parser/src/statechart-svg.ts:200
-#layoutOf,                                                #ranksOf,              call, geml-parser/src/statechart-svg.ts:223
-#statechartSvg,                                           #show,                 call, geml-parser/src/statechart-svg.ts:444
-#flowOf,                                                  #pillsOf,              call, geml-parser/src/statechart-svg.ts:211
-#layoutOf,                                                #pillsOf,              call, geml-parser/src/statechart-svg.ts:258
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:261
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:289
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:290
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:324
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:329
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:353
-#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:358
-#statechartSvg,                                           #pillsWidth,           call, geml-parser/src/statechart-svg.ts:456
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:261
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:263
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:289
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:320
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:325
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:448
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:449
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:469
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:469
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:469
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:469
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:470
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:470
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:470
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:484
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:484
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:484
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:484
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:487
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:487
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:487
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:487
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:488
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:488
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:488
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:488
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:489
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:489
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:489
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:489
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:490
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:490
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:491
+#statechartSvg,                                           #r1,                   call, geml-parser/src/statechart-svg.ts:491
+#pillsOf,                                                 #textWidth,            call, geml-parser/src/statechart-svg.ts:180
+#layoutOf,                                                #textWidth,            call, geml-parser/src/statechart-svg.ts:238
+#layoutOf,                                                #textWidth,            call, geml-parser/src/statechart-svg.ts:238
+#wrapLabel,                                               #clip,                 call, geml-parser/src/statechart-svg.ts:77
+#pillsOf,                                                 #wrapLabel,            call, geml-parser/src/statechart-svg.ts:171
+#flowOf,                                                  #ranksOf,              call, geml-parser/src/statechart-svg.ts:209
+#layoutOf,                                                #ranksOf,              call, geml-parser/src/statechart-svg.ts:232
+#statechartSvg,                                           #show,                 call, geml-parser/src/statechart-svg.ts:453
+#flowOf,                                                  #pillsOf,              call, geml-parser/src/statechart-svg.ts:220
+#layoutOf,                                                #pillsOf,              call, geml-parser/src/statechart-svg.ts:267
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:270
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:298
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:299
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:333
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:338
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:362
+#layoutOf,                                                #pillsWidth,           call, geml-parser/src/statechart-svg.ts:367
+#statechartSvg,                                           #pillsWidth,           call, geml-parser/src/statechart-svg.ts:465
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:270
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:272
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:298
 #layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:329
-#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:345
-#statechartSvg,                                           #layoutOf,             call, geml-parser/src/statechart-svg.ts:395
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:334
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:338
+#layoutOf,                                                #pillsHeight,          call, geml-parser/src/statechart-svg.ts:354
+#statechartSvg,                                           #layoutOf,             call, geml-parser/src/statechart-svg.ts:404
 geml-parser--statechart-render.ts.geml#statechartDiagram, #statechartSvg,        call, geml-parser/src/statechart-render.ts:59
 geml-parser--statechart-render.ts.geml#statechartDiagram, #statechartSvgDataUrl, call, geml-parser/src/statechart-render.ts:62
 ===
@@ -350,8 +350,10 @@ from,                  to
 #escAttr,              String.replace
 #r1,                   Math.round
 #textWidth,            RegExp.test
+#clip,                 RegExp.test
 #clip,                 String.slice
 #wrapLabel,            Math.max
+#wrapLabel,            RegExp.test
 #wrapLabel,            String.lastIndexOf
 #wrapLabel,            String.replace
 #wrapLabel,            String.slice
@@ -401,5 +403,6 @@ from,                  to
 #statechartSvg,        ObjectConstructor.entries
 #statechartSvg,        Set.has
 #statechartSvg,        String.replace
+#statechartSvgDataUrl, String.replace
 #statechartSvgDataUrl, encodeURIComponent
 ===

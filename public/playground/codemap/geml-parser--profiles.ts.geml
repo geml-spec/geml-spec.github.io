@@ -8,37 +8,37 @@ resolution-default = cpg
 
 # geml-parser/profiles.ts
 
-=== code {#ProfileIO-readDoc .leaf name="ProfileIO.readDoc" src=geml-parser/src/profiles.ts#L74-74 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/ProfileIO#readDoc()."}
+=== code {#ProfileIO-readDoc .leaf name="ProfileIO.readDoc" src=geml-parser/src/profiles.ts#L74-74 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/ProfileIO#readDoc()."}
 ===
 
-=== code {#ProfileIO-hashFile .leaf name="ProfileIO.hashFile" src=geml-parser/src/profiles.ts#L76-76 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/ProfileIO#hashFile()."}
+=== code {#ProfileIO-hashFile .leaf name="ProfileIO.hashFile" src=geml-parser/src/profiles.ts#L76-76 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/ProfileIO#hashFile()."}
 ===
 
-=== code {#ProfileIO-hashText .leaf name="ProfileIO.hashText" src=geml-parser/src/profiles.ts#L78-78 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/ProfileIO#hashText()."}
+=== code {#ProfileIO-hashText .leaf name="ProfileIO.hashText" src=geml-parser/src/profiles.ts#L78-78 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/ProfileIO#hashText()."}
 ===
 
-=== code {#enableProfileRegistration src=geml-parser/src/profiles.ts#L361-364 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/enableProfileRegistration()."}
+=== code {#enableProfileRegistration src=geml-parser/src/profiles.ts#L361-364 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/enableProfileRegistration()."}
 ===
 
-=== code {#registerProfile src=geml-parser/src/profiles.ts#L372-392 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/registerProfile()."}
+=== code {#registerProfile src=geml-parser/src/profiles.ts#L372-392 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/registerProfile()."}
 ===
 
-=== code {#profileDef src=geml-parser/src/profiles.ts#L395-397 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/profileDef()."}
+=== code {#profileDef src=geml-parser/src/profiles.ts#L395-397 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/profileDef()."}
 ===
 
-=== code {#knownProfiles src=geml-parser/src/profiles.ts#L399-401 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/knownProfiles()."}
+=== code {#knownProfiles src=geml-parser/src/profiles.ts#L399-401 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/knownProfiles()."}
 ===
 
-=== code {#misnamespacedMetaKey src=geml-parser/src/profiles.ts#L450-458 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/misnamespacedMetaKey()."}
+=== code {#misnamespacedMetaKey src=geml-parser/src/profiles.ts#L450-458 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/misnamespacedMetaKey()."}
 ===
 
-=== code {#unrecognizedVocabularies src=geml-parser/src/profiles.ts#L460-464 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/unrecognizedVocabularies()."}
+=== code {#unrecognizedVocabularies src=geml-parser/src/profiles.ts#L460-464 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/unrecognizedVocabularies()."}
 ===
 
-=== code {#declaredVocabularies src=geml-parser/src/profiles.ts#L470-474 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/declaredVocabularies()."}
+=== code {#declaredVocabularies src=geml-parser/src/profiles.ts#L470-474 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/declaredVocabularies()."}
 ===
 
-=== code {#vocabularyFor src=geml-parser/src/profiles.ts#L476-499 anchor="scip-typescript npm @geml/geml 1.13.1 src/`profiles.ts`/vocabularyFor()."}
+=== code {#vocabularyFor src=geml-parser/src/profiles.ts#L476-499 anchor="scip-typescript npm @geml/geml 1.14.0 src/`profiles.ts`/vocabularyFor()."}
 ===
 
 === table {#calls format=csv}
@@ -51,9 +51,9 @@ from,                      to,          kind, confidence
 
 === table {#called-by format=csv}
 from,                                                  to,                        kind, site
-geml-parser--cli.ts.geml#todoSeedProblem,              #ProfileIO-readDoc,        call, geml-parser/src/cli.ts:572
-geml-parser--cli.ts.geml#todoSeedProblem,              #ProfileIO-readDoc,        call, geml-parser/src/cli.ts:575
-geml-parser--form-check.ts.geml#checkForm,             #ProfileIO-readDoc,        call, geml-parser/src/form-check.ts:81
+geml-parser--cli.ts.geml#todoSeedProblem,              #ProfileIO-readDoc,        call, geml-parser/src/cli.ts:573
+geml-parser--cli.ts.geml#todoSeedProblem,              #ProfileIO-readDoc,        call, geml-parser/src/cli.ts:576
+geml-parser--form-check.ts.geml#checkForm,             #ProfileIO-readDoc,        call, geml-parser/src/form-check.ts:98
 geml-parser--host-fs.ts.geml#profileIoFor,             #ProfileIO-readDoc,        call, geml-parser/src/host-fs.ts:313
 geml-parser--media-check.ts.geml#checkMedia,           #ProfileIO-readDoc,        call, geml-parser/src/media-check.ts:233
 geml-parser--media-check.ts.geml#promptTextOf,         #ProfileIO-readDoc,        call, geml-parser/src/media-check.ts:778
@@ -62,16 +62,16 @@ geml-parser--media-verbs.ts.geml#exportTimeline,       #ProfileIO-readDoc,      
 geml-parser--media-verbs.ts.geml#buildPlan,            #ProfileIO-readDoc,        call, geml-parser/src/media-verbs.ts:493
 geml-parser--media-verbs.ts.geml#lay,                  #ProfileIO-readDoc,        call, geml-parser/src/media-verbs.ts:732
 geml-parser--media-verbs.ts.geml#importSubtitles,      #ProfileIO-readDoc,        call, geml-parser/src/media-verbs.ts:921
-geml-parser--statechart-check.ts.geml#checkStatechart, #ProfileIO-readDoc,        call, geml-parser/src/statechart-check.ts:74
-geml-parser--statechart-check.ts.geml#checkStatechart, #ProfileIO-readDoc,        call, geml-parser/src/statechart-check.ts:77
-geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:734
-geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:773
-geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:899
+geml-parser--statechart-check.ts.geml#checkStatechart, #ProfileIO-readDoc,        call, geml-parser/src/statechart-check.ts:86
+geml-parser--statechart-check.ts.geml#checkStatechart, #ProfileIO-readDoc,        call, geml-parser/src/statechart-check.ts:89
+geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:735
+geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:774
+geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashFile,       call, geml-parser/src/cli.ts:900
 geml-parser--host-fs.ts.geml#profileIoFor,             #ProfileIO-hashFile,       call, geml-parser/src/host-fs.ts:321
 geml-parser--media-check.ts.geml#checkMedia,           #ProfileIO-hashFile,       call, geml-parser/src/media-check.ts:323
 geml-parser--media-verbs.ts.geml#importPlan,           #ProfileIO-hashFile,       call, geml-parser/src/media-verbs.ts:787
-geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashText,       call, geml-parser/src/cli.ts:755
-geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashText,       call, geml-parser/src/cli.ts:782
+geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashText,       call, geml-parser/src/cli.ts:756
+geml-parser--cli.ts.geml#runMedia,                     #ProfileIO-hashText,       call, geml-parser/src/cli.ts:783
 geml-parser--host-fs.ts.geml#profileIoFor,             #ProfileIO-hashText,       call, geml-parser/src/host-fs.ts:318
 geml-parser--media-check.ts.geml#checkMedia,           #ProfileIO-hashText,       call, geml-parser/src/media-check.ts:618
 geml-parser--media-verbs.ts.geml#importPlan,           #ProfileIO-hashText,       call, geml-parser/src/media-verbs.ts:801
@@ -79,17 +79,17 @@ geml-parser--media-verbs.ts.geml#importPlan,           #ProfileIO-hashText,     
 #unrecognizedVocabularies,                             #profileDef,               call, geml-parser/src/profiles.ts:463
 #declaredVocabularies,                                 #profileDef,               call, geml-parser/src/profiles.ts:473
 #vocabularyFor,                                        #profileDef,               call, geml-parser/src/profiles.ts:484
-geml-parser--geml.ts.geml#parse,                       #misnamespacedMetaKey,     call, geml-parser/src/geml.ts:3725
-geml-parser--geml.ts.geml#reportBorrowedVocabularies,  #unrecognizedVocabularies, call, geml-parser/src/geml.ts:2450
-geml-parser--geml.ts.geml#parse,                       #unrecognizedVocabularies, call, geml-parser/src/geml.ts:3707
-geml-parser--cli.ts.geml#todoSeedProblem,              #declaredVocabularies,     call, geml-parser/src/cli.ts:570
-geml-parser--cli.ts.geml#runCheck,                     #declaredVocabularies,     call, geml-parser/src/cli.ts:941
-geml-parser--geml.ts.geml#parse,                       #declaredVocabularies,     call, geml-parser/src/geml.ts:3723
-geml-parser--geml.ts.geml#vocabularyOf,                #vocabularyFor,            call, geml-parser/src/geml.ts:2963
-geml-parser--geml.ts.geml#parse,                       #vocabularyFor,            call, geml-parser/src/geml.ts:3715
-geml-parser--geml.ts.geml#blockSpans,                  #vocabularyFor,            call, geml-parser/src/geml.ts:4030
-geml-parser--geml.ts.geml#unitSpans,                   #vocabularyFor,            call, geml-parser/src/geml.ts:4053
-geml-parser--geml.ts.geml#addressedUnits,              #vocabularyFor,            call, geml-parser/src/geml.ts:4307
+geml-parser--geml.ts.geml#parse,                       #misnamespacedMetaKey,     call, geml-parser/src/geml.ts:3899
+geml-parser--geml.ts.geml#reportBorrowedVocabularies,  #unrecognizedVocabularies, call, geml-parser/src/geml.ts:2565
+geml-parser--geml.ts.geml#parse,                       #unrecognizedVocabularies, call, geml-parser/src/geml.ts:3880
+geml-parser--cli.ts.geml#todoSeedProblem,              #declaredVocabularies,     call, geml-parser/src/cli.ts:571
+geml-parser--cli.ts.geml#runCheck,                     #declaredVocabularies,     call, geml-parser/src/cli.ts:942
+geml-parser--geml.ts.geml#parse,                       #declaredVocabularies,     call, geml-parser/src/geml.ts:3897
+geml-parser--geml.ts.geml#vocabularyOf,                #vocabularyFor,            call, geml-parser/src/geml.ts:3134
+geml-parser--geml.ts.geml#parse,                       #vocabularyFor,            call, geml-parser/src/geml.ts:3888
+geml-parser--geml.ts.geml#blockSpans,                  #vocabularyFor,            call, geml-parser/src/geml.ts:4206
+geml-parser--geml.ts.geml#unitSpans,                   #vocabularyFor,            call, geml-parser/src/geml.ts:4229
+geml-parser--geml.ts.geml#addressedUnits,              #vocabularyFor,            call, geml-parser/src/geml.ts:4478
 ===
 
 === table {#unresolved format=csv hidden}

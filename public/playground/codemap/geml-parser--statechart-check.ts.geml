@@ -8,19 +8,19 @@ resolution-default = cpg
 
 # geml-parser/statechart-check.ts
 
-=== code {#blocksOf src=geml-parser/src/statechart-check.ts#L15-22 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-check.ts`/blocksOf()."}
+=== code {#blocksOf src=geml-parser/src/statechart-check.ts#L15-22 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-check.ts`/blocksOf()."}
 ===
 
-=== code {#dirOf src=geml-parser/src/statechart-check.ts#L24-24 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-check.ts`/dirOf."}
+=== code {#dirOf src=geml-parser/src/statechart-check.ts#L24-24 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-check.ts`/dirOf."}
 ===
 
-=== code {#joinRel src=geml-parser/src/statechart-check.ts#L25-32 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-check.ts`/joinRel."}
+=== code {#joinRel src=geml-parser/src/statechart-check.ts#L25-32 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-check.ts`/joinRel."}
 ===
 
-=== code {#statechartsOf src=geml-parser/src/statechart-check.ts#L40-71 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-check.ts`/statechartsOf()."}
+=== code {#statechartsOf src=geml-parser/src/statechart-check.ts#L40-83 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-check.ts`/statechartsOf()."}
 ===
 
-=== code {#checkStatechart src=geml-parser/src/statechart-check.ts#L73-85 anchor="scip-typescript npm @geml/geml 1.13.1 src/`statechart-check.ts`/checkStatechart()."}
+=== code {#checkStatechart src=geml-parser/src/statechart-check.ts#L85-97 anchor="scip-typescript npm @geml/geml 1.14.0 src/`statechart-check.ts`/checkStatechart()."}
 ===
 
 === table {#calls format=csv}
@@ -40,11 +40,11 @@ from,             to,                                              kind, confide
 
 === table {#called-by format=csv}
 from,                                                     to,             kind, site
-#statechartsOf,                                           #blocksOf,      call, geml-parser/src/statechart-check.ts:58
-#statechartsOf,                                           #blocksOf,      call, geml-parser/src/statechart-check.ts:63
-#statechartsOf,                                           #dirOf,         call, geml-parser/src/statechart-check.ts:56
-#statechartsOf,                                           #joinRel,       call, geml-parser/src/statechart-check.ts:56
-#checkStatechart,                                         #statechartsOf, call, geml-parser/src/statechart-check.ts:77
+#statechartsOf,                                           #blocksOf,      call, geml-parser/src/statechart-check.ts:57
+#statechartsOf,                                           #blocksOf,      call, geml-parser/src/statechart-check.ts:75
+#statechartsOf,                                           #dirOf,         call, geml-parser/src/statechart-check.ts:68
+#statechartsOf,                                           #joinRel,       call, geml-parser/src/statechart-check.ts:68
+#checkStatechart,                                         #statechartsOf, call, geml-parser/src/statechart-check.ts:89
 geml-parser--statechart-render.ts.geml#statechartDiagram, #statechartsOf, call, geml-parser/src/statechart-render.ts:50
 ===
 
@@ -58,7 +58,6 @@ from,             to
 #joinRel,         Array.pop
 #joinRel,         Array.push
 #joinRel,         String.split
-#statechartsOf,   Array.find
 #statechartsOf,   Array.join
 #statechartsOf,   Array.push
 #statechartsOf,   Map.get

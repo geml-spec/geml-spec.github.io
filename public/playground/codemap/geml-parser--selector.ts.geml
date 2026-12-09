@@ -8,46 +8,46 @@ resolution-default = cpg
 
 # geml-parser/selector.ts
 
-=== code {#sha8 src=geml-parser/src/selector.ts#L103-105 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/sha8()."}
+=== code {#sha8 src=geml-parser/src/selector.ts#L103-105 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/sha8()."}
 ===
 
-=== code {#parseCoordPath src=geml-parser/src/selector.ts#L128-140 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/parseCoordPath()."}
+=== code {#parseCoordPath src=geml-parser/src/selector.ts#L128-140 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/parseCoordPath()."}
 ===
 
-=== code {#parseSelector src=geml-parser/src/selector.ts#L147-206 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/parseSelector()."}
+=== code {#parseSelector src=geml-parser/src/selector.ts#L147-206 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/parseSelector()."}
 ===
 
-=== code {#atKeyOf src=geml-parser/src/selector.ts#L213-216 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/atKeyOf()."}
+=== code {#atKeyOf src=geml-parser/src/selector.ts#L213-216 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/atKeyOf()."}
 ===
 
-=== code {#keyForm src=geml-parser/src/selector.ts#L223-259 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/keyForm()."}
+=== code {#keyForm src=geml-parser/src/selector.ts#L223-259 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/keyForm()."}
 ===
 
-=== code {#addressUnits src=geml-parser/src/selector.ts#L272-281 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/addressUnits()."}
+=== code {#addressUnits src=geml-parser/src/selector.ts#L272-281 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/addressUnits()."}
 ===
 
-=== code {#nameKey src=geml-parser/src/selector.ts#L286-286 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/nameKey."}
+=== code {#nameKey src=geml-parser/src/selector.ts#L286-286 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/nameKey."}
 ===
 
-=== code {#tallyOf src=geml-parser/src/selector.ts#L289-304 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/tallyOf()."}
+=== code {#tallyOf src=geml-parser/src/selector.ts#L289-304 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/tallyOf()."}
 ===
 
-=== code {#shortestAddress src=geml-parser/src/selector.ts#L310-330 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/shortestAddress()."}
+=== code {#shortestAddress src=geml-parser/src/selector.ts#L310-330 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/shortestAddress()."}
 ===
 
-=== code {#matchContent src=geml-parser/src/selector.ts#L342-349 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/matchContent()."}
+=== code {#matchContent src=geml-parser/src/selector.ts#L342-349 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/matchContent()."}
 ===
 
-=== code {#discoveryHint .leaf src=geml-parser/src/selector.ts#L354-356 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/discoveryHint()."}
+=== code {#discoveryHint .leaf src=geml-parser/src/selector.ts#L354-356 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/discoveryHint()."}
 ===
 
-=== code {#matchLine .leaf src=geml-parser/src/selector.ts#L366-375 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/matchLine()."}
+=== code {#matchLine .leaf src=geml-parser/src/selector.ts#L366-375 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/matchLine()."}
 ===
 
-=== code {#matchType src=geml-parser/src/selector.ts#L380-382 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/matchType()."}
+=== code {#matchType src=geml-parser/src/selector.ts#L380-382 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/matchType()."}
 ===
 
-=== code {#matchAttr src=geml-parser/src/selector.ts#L389-399 anchor="scip-typescript npm @geml/geml 1.13.1 src/`selector.ts`/matchAttr()."}
+=== code {#matchAttr src=geml-parser/src/selector.ts#L389-399 anchor="scip-typescript npm @geml/geml 1.14.0 src/`selector.ts`/matchAttr()."}
 ===
 
 === table {#calls format=csv}
@@ -60,6 +60,7 @@ from,             to,                                    kind, confidence
 #keyForm,         geml-parser--attrs.ts.geml#parseAttrs, call,
 #keyForm,         geml-parser--attrs.ts.geml#tokenize,   call,
 #addressUnits,    #sha8,                                 call,
+#nameKey,         geml-parser--attrs.ts.geml#nfd,        call,
 #tallyOf,         #nameKey,                              call,
 #tallyOf,         #nameKey,                              call,
 #shortestAddress, #nameKey,                              call,
@@ -69,22 +70,22 @@ from,             to,                                    kind, confidence
 === table {#called-by format=csv}
 from,                                        to,               kind, site
 #addressUnits,                               #sha8,            call, geml-parser/src/selector.ts:276
-geml-parser--geml.ts.geml#validateCoordRef,  #parseCoordPath,  call, geml-parser/src/geml.ts:3108
-geml-parser--geml.ts.geml#embedCoordinate,   #parseCoordPath,  call, geml-parser/src/geml.ts:4105
+geml-parser--geml.ts.geml#validateCoordRef,  #parseCoordPath,  call, geml-parser/src/geml.ts:3279
+geml-parser--geml.ts.geml#embedCoordinate,   #parseCoordPath,  call, geml-parser/src/geml.ts:4281
 #parseSelector,                              #parseCoordPath,  call, geml-parser/src/selector.ts:187
-geml-parser--cli.ts.geml#runGet,             #parseSelector,   call, geml-parser/src/cli.ts:1396
+geml-parser--cli.ts.geml#runGet,             #parseSelector,   call, geml-parser/src/cli.ts:1397
 geml-parser--verbs.ts.geml#selectUnits,      #parseSelector,   call, geml-parser/src/verbs.ts:509
 geml-parser--verbs.ts.geml#get,              #parseSelector,   call, geml-parser/src/verbs.ts:679
-geml-parser--verbs.ts.geml#resolveSetTarget, #parseSelector,   call, geml-parser/src/verbs.ts:1242
-geml-parser--verbs.ts.geml#set,              #parseSelector,   call, geml-parser/src/verbs.ts:1414
-geml-parser--verbs.ts.geml#editCoord,        #parseSelector,   call, geml-parser/src/verbs.ts:1772
-geml-parser--verbs.ts.geml#add,              #parseSelector,   call, geml-parser/src/verbs.ts:1864
-geml-parser--verbs.ts.geml#del,              #parseSelector,   call, geml-parser/src/verbs.ts:1940
+geml-parser--verbs.ts.geml#resolveSetTarget, #parseSelector,   call, geml-parser/src/verbs.ts:1246
+geml-parser--verbs.ts.geml#set,              #parseSelector,   call, geml-parser/src/verbs.ts:1418
+geml-parser--verbs.ts.geml#editCoord,        #parseSelector,   call, geml-parser/src/verbs.ts:1780
+geml-parser--verbs.ts.geml#add,              #parseSelector,   call, geml-parser/src/verbs.ts:1872
+geml-parser--verbs.ts.geml#del,              #parseSelector,   call, geml-parser/src/verbs.ts:1948
 #keyForm,                                    #atKeyOf,         call, geml-parser/src/selector.ts:235
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:161
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:193
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:202
-geml-parser--geml.ts.geml#addressedUnits,    #addressUnits,    call, geml-parser/src/geml.ts:4328
+geml-parser--geml.ts.geml#addressedUnits,    #addressUnits,    call, geml-parser/src/geml.ts:4499
 #tallyOf,                                    #nameKey,         call, geml-parser/src/selector.ts:298
 #tallyOf,                                    #nameKey,         call, geml-parser/src/selector.ts:298
 #shortestAddress,                            #nameKey,         call, geml-parser/src/selector.ts:318
@@ -93,8 +94,8 @@ geml-parser--verbs.ts.geml#list,             #shortestAddress, call, geml-parser
 geml-parser--verbs.ts.geml#selectUnits,      #shortestAddress, call, geml-parser/src/verbs.ts:582
 geml-parser--verbs.ts.geml#findInSource,     #shortestAddress, call, geml-parser/src/verbs.ts:836
 geml-parser--verbs.ts.geml#replace,          #shortestAddress, call, geml-parser/src/verbs.ts:1159
-geml-parser--verbs.ts.geml#resolveSetTarget, #shortestAddress, call, geml-parser/src/verbs.ts:1253
-geml-parser--verbs.ts.geml#reportNewAddress, #shortestAddress, call, geml-parser/src/verbs.ts:1383
+geml-parser--verbs.ts.geml#resolveSetTarget, #shortestAddress, call, geml-parser/src/verbs.ts:1257
+geml-parser--verbs.ts.geml#reportNewAddress, #shortestAddress, call, geml-parser/src/verbs.ts:1387
 geml-parser--verbs.ts.geml#selectUnits,      #matchContent,    call, geml-parser/src/verbs.ts:527
 geml-parser--verbs.ts.geml#selectUnits,      #discoveryHint,   call, geml-parser/src/verbs.ts:548
 geml-parser--verbs.ts.geml#selectUnits,      #discoveryHint,   call, geml-parser/src/verbs.ts:555
@@ -138,7 +139,6 @@ from,             to
 #addressUnits,    Map.get
 #addressUnits,    Map.set
 #addressUnits,    String.replace
-#nameKey,         String.normalize
 #tallyOf,         Map.get
 #tallyOf,         Map.has
 #tallyOf,         Map.set

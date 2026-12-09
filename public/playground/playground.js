@@ -52449,7 +52449,7 @@ ${lines.join("\n")}`);
   });
 
   // node_modules/lodash-es/isMap.js
-  var nodeIsMap, isMap, isMap_default;
+  var nodeIsMap, isMap2, isMap_default;
   var init_isMap = __esm({
     "node_modules/lodash-es/isMap.js"() {
       init_define_process_argv();
@@ -52457,8 +52457,8 @@ ${lines.join("\n")}`);
       init_baseUnary();
       init_nodeUtil();
       nodeIsMap = nodeUtil_default && nodeUtil_default.isMap;
-      isMap = nodeIsMap ? baseUnary_default(nodeIsMap) : baseIsMap_default;
-      isMap_default = isMap;
+      isMap2 = nodeIsMap ? baseUnary_default(nodeIsMap) : baseIsMap_default;
+      isMap_default = isMap2;
     }
   });
 
@@ -66287,7 +66287,7 @@ ${lines.join("\n")}`);
                 Wbd();
                 return SC(KC(v12, 1), pBe, 500, 0, [Ubd, Vbd]);
               }
-              function nfd() {
+              function nfd2() {
                 kfd();
                 return SC(KC(Y1, 1), pBe, 445, 0, [jfd, ifd]);
               }
@@ -136072,7 +136072,7 @@ ${lines.join("\n")}`);
               var gfd;
               web(445, 23, { 3: 1, 35: 1, 23: 1, 445: 1 }, lfd);
               var ifd, jfd;
-              var Y1 = Ifb(HLe, "RootSelection", 445, FI, nfd, mfd);
+              var Y1 = Ifb(HLe, "RootSelection", 445, FI, nfd2, mfd);
               var ofd;
               web(334, 23, { 3: 1, 35: 1, 23: 1, 334: 1 }, wfd);
               var qfd, rfd, sfd, tfd, ufd;
@@ -182445,7 +182445,7 @@ ${lines.join("\n")}`);
               copyNodesMap(metaNodeMap2, minCutNodeMap);
             }
           }
-          var cut = this.spawn(minCutEdgeIndexes.map(function(e4) {
+          var cut2 = this.spawn(minCutEdgeIndexes.map(function(e4) {
             return edges3[e4[0]];
           }));
           var partition1 = this.spawn();
@@ -182465,7 +182465,7 @@ ${lines.join("\n")}`);
             subset.forEach(function(node3) {
               component2.merge(node3);
               node3.connectedEdges().forEach(function(edge) {
-                if (_this.contains(edge) && !cut.contains(edge)) {
+                if (_this.contains(edge) && !cut2.contains(edge)) {
                   component2.merge(edge);
                 }
               });
@@ -182474,7 +182474,7 @@ ${lines.join("\n")}`);
           };
           var components3 = [constructComponent(partition1), constructComponent(partition2)];
           var ret = {
-            cut,
+            cut: cut2,
             components: components3,
             // n.b. partitions are included to be compatible with the old api spec
             // (could be removed in a future major version)
@@ -185108,7 +185108,7 @@ ${lines.join("\n")}`);
         var index = 0;
         var components3 = [];
         var stack = [];
-        var cut = eles.spawn(eles);
+        var cut2 = eles.spawn(eles);
         var _stronglyConnectedSearch = function stronglyConnectedSearch(sourceNodeId) {
           stack.push(sourceNodeId);
           nodes5[sourceNodeId] = {
@@ -185142,7 +185142,7 @@ ${lines.join("\n")}`);
             var componentEdges = componentNodes.edgesWith(componentNodes);
             var component2 = componentNodes.merge(componentEdges);
             components3.push(component2);
-            cut = cut.difference(component2);
+            cut2 = cut2.difference(component2);
           }
         };
         eles.forEach(function(ele) {
@@ -185154,7 +185154,7 @@ ${lines.join("\n")}`);
           }
         });
         return {
-          cut,
+          cut: cut2,
           components: components3
         };
       };
@@ -265057,8 +265057,8 @@ ${content}`;
         return textElems;
       }, "drawText");
       drawLabel = /* @__PURE__ */ __name(function(elem, txtObject) {
-        function genPoints(x6, y6, width3, height2, cut) {
-          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut) + " " + (x6 + width3 - cut * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
+        function genPoints(x6, y6, width3, height2, cut2) {
+          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut2) + " " + (x6 + width3 - cut2 * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
         }
         __name(genPoints, "genPoints");
         const polygon2 = elem.append("polygon");
@@ -272781,8 +272781,8 @@ g.stateGroup line {
         return drawText(elem, textData);
       }, "drawText");
       drawLabel2 = /* @__PURE__ */ __name(function(elem, txtObject) {
-        function genPoints(x6, y6, width3, height2, cut) {
-          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut) + " " + (x6 + width3 - cut * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
+        function genPoints(x6, y6, width3, height2, cut2) {
+          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut2) + " " + (x6 + width3 - cut2 * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
         }
         __name(genPoints, "genPoints");
         const polygon2 = elem.append("polygon");
@@ -273923,8 +273923,8 @@ g.stateGroup line {
         return textElem;
       }, "drawText");
       drawLabel3 = /* @__PURE__ */ __name(function(elem, txtObject) {
-        function genPoints(x6, y6, width3, height2, cut) {
-          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut) + " " + (x6 + width3 - cut * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
+        function genPoints(x6, y6, width3, height2, cut2) {
+          return x6 + "," + y6 + " " + (x6 + width3) + "," + y6 + " " + (x6 + width3) + "," + (y6 + height2 - cut2) + " " + (x6 + width3 - cut2 * 1.2) + "," + (y6 + height2) + " " + x6 + "," + (y6 + height2);
         }
         __name(genPoints, "genPoints");
         const polygon2 = elem.append("polygon");
@@ -309385,10 +309385,14 @@ ${isHandDrawn ? "" : `
       return true;
     if (t4 === "false")
       return false;
-    if (/^[+-]?\d+$/.test(t4))
-      return parseInt(t4, 10);
-    if (/^[+-]?(\d+\.\d*|\.\d+|\d+)([eE][+-]?\d+)?$/.test(t4) && /[.eE]/.test(t4))
-      return parseFloat(t4);
+    if (/^[+-]?\d+$/.test(t4)) {
+      const n2 = parseInt(t4, 10);
+      return Number.isFinite(n2) ? n2 : t4;
+    }
+    if (/^[+-]?(\d+\.\d*|\.\d+|\d+)([eE][+-]?\d+)?$/.test(t4) && /[.eE]/.test(t4)) {
+      const n2 = parseFloat(t4);
+      return Number.isFinite(n2) ? n2 : t4;
+    }
     return t4;
   }
   var WHITE_SPACE = new RegExp("^\\p{White_Space}$", "u");
@@ -309442,6 +309446,41 @@ ${isHandDrawn ? "" : `
       out.dup = dup;
     return out;
   }
+  var LONG_MARK_RUN = new RegExp("\\p{M}{33,}", "u");
+  function nfd(s2) {
+    return LONG_MARK_RUN.test(s2) ? nfdSorted(s2) : s2.normalize("NFD");
+  }
+  function nfdSorted(s2) {
+    const cps = [];
+    for (const ch2 of s2)
+      for (const d3 of ch2.normalize("NFD"))
+        cps.push(d3);
+    const swaps = (a2, b3) => a2 !== b3 && (a2 + b3).normalize("NFD") === b3 + a2;
+    const rank3 = /* @__PURE__ */ new Map();
+    for (const c3 of cps)
+      if (!rank3.has(c3))
+        rank3.set(c3, swaps(c3, "\u0334") || swaps("\u0345", c3) ? 1 : 0);
+    const marks = [...rank3].filter(([, r3]) => r3 > 0).map(([c3]) => c3).sort((a2, b3) => swaps(a2, b3) ? 1 : swaps(b3, a2) ? -1 : 0);
+    let r2 = 0;
+    marks.forEach((c3, k3) => {
+      if (k3 === 0 || swaps(c3, marks[k3 - 1]))
+        r2++;
+      rank3.set(c3, r2);
+    });
+    let out = "";
+    for (let i4 = 0; i4 < cps.length; ) {
+      if (rank3.get(cps[i4]) === 0) {
+        out += cps[i4++];
+        continue;
+      }
+      let j3 = i4;
+      while (j3 < cps.length && rank3.get(cps[j3]) !== 0)
+        j3++;
+      out += cps.slice(i4, j3).sort((a2, b3) => rank3.get(a2) - rank3.get(b3)).join("");
+      i4 = j3;
+    }
+    return out;
+  }
 
   // ../../geml-parser/dist/inline.js
   init_define_process_argv();
@@ -309456,6 +309495,15 @@ ${isHandDrawn ? "" : `
   var BORROWED_CELLS = 4e6;
 
   // ../../geml-parser/dist/inline.js
+  var MARK = "\0";
+  var MARKS = /\u0000(\d+)\u0000/g;
+  var markOf = (index) => MARK + index + MARK;
+  function expandMarks(s2, subs) {
+    return subs === void 0 || !s2.includes(MARK) ? s2 : s2.replace(MARKS, (m3, n2) => subs[Number(n2)]?.value ?? m3);
+  }
+  function restoreMarks(s2, subs) {
+    return subs === void 0 || !s2.includes(MARK) ? s2 : s2.replace(MARKS, (m3, n2) => subs[Number(n2)]?.src ?? m3);
+  }
   function backtickRun(s2, i4) {
     let n2 = 0;
     while (s2.charCodeAt(i4 + n2) === 96)
@@ -309478,8 +309526,19 @@ ${isHandDrawn ? "" : `
   var META_REF_SRC = "\\{\\{\\s*([\\p{L}\\p{M}\\p{N}_-]+)\\s*\\}\\}";
   var SAFE_SCHEMES = /* @__PURE__ */ new Set(["http", "https", "mailto", "tel"]);
   function schemeOf(url) {
-    const m3 = /^([a-z][a-z0-9+.-]*):/i.exec(url.replace(/[\x00-\x20]/g, ""));
-    return m3 ? m3[1].toLowerCase() : null;
+    let scheme = "";
+    for (let k3 = 0; k3 < url.length; k3++) {
+      const c3 = url.charCodeAt(k3);
+      if (c3 <= 32)
+        continue;
+      if (c3 === 58)
+        return scheme === "" ? null : scheme.toLowerCase();
+      const letter = c3 >= 65 && c3 <= 90 || c3 >= 97 && c3 <= 122;
+      if (scheme === "" ? !letter : !(letter || c3 >= 48 && c3 <= 57 || c3 === 43 || c3 === 45 || c3 === 46))
+        return null;
+      scheme += url[k3];
+    }
+    return null;
   }
   function isSafeUrl(url, allowDataImage = false) {
     const scheme = schemeOf(url);
@@ -309574,7 +309633,17 @@ ${isHandDrawn ? "" : `
         }
       }
     }
-    return { br, lb, pa, off: 0 };
+    const wk = new Int32Array(n2 + 2).fill(-1);
+    const wq = new Int32Array(n2 + 2).fill(-1);
+    const nb = new Int32Array(n2 + 2).fill(-1);
+    const past = (j3) => j3 < 0 ? -1 : wk[j3 + 1];
+    for (let k3 = n2 - 1; k3 >= 0; k3--) {
+      const c3 = s2.charCodeAt(k3);
+      wq[k3] = c3 === 92 ? wq[k3 + 2] : c3 === 34 ? k3 : wq[k3 + 1];
+      nb[k3] = c3 === 93 ? k3 : c3 === 10 ? -1 : nb[k3 + 1];
+      wk[k3] = c3 === 91 ? s2.charCodeAt(k3 + 1) === 34 ? past(past(wq[k3 + 2])) : past(wk[k3 + 1]) : c3 === 93 ? k3 : c3 === 10 ? -1 : wk[k3 + 1];
+    }
+    return { br, lb, pa, wk, nb, off: 0 };
   }
   function pairEnd(m3, p3, s2, i4) {
     const j3 = m3[p3.off + i4];
@@ -309583,14 +309652,39 @@ ${isHandDrawn ? "" : `
     const end = j3 - p3.off;
     return end < s2.length ? end : -1;
   }
+  function cut(s2, from2, to, p3) {
+    return p3.ex === void 0 ? s2.slice(from2, to) : p3.ex.s.slice(p3.ex.at[p3.off + from2], p3.ex.at[p3.off + to]);
+  }
+  function expansionOf(s2, subs) {
+    const at3 = new Int32Array(s2.length + 1);
+    const parts = [];
+    let len = 0, from2 = 0, k3 = 0;
+    while (k3 < s2.length) {
+      if (s2.charCodeAt(k3) === 0) {
+        const close2 = s2.indexOf(MARK, k3 + 1);
+        const sub2 = close2 > k3 + 1 && /^\d+$/.test(s2.slice(k3 + 1, close2)) ? subs[Number(s2.slice(k3 + 1, close2))] : void 0;
+        if (sub2 !== void 0) {
+          parts.push(s2.slice(from2, k3), sub2.value);
+          for (let j3 = k3; j3 <= close2; j3++)
+            at3[j3] = len;
+          len += sub2.value.length;
+          k3 = from2 = close2 + 1;
+          continue;
+        }
+      }
+      at3[k3++] = len++;
+    }
+    at3[s2.length] = len;
+    parts.push(s2.slice(from2));
+    return { s: parts.join(""), at: at3 };
+  }
   function readParen(s2, i4, p3) {
     if (s2[i4] !== "(")
       return null;
     const j3 = pairEnd(p3.pa, p3, s2, i4);
     if (j3 < 0)
       return null;
-    const content = s2.slice(i4 + 1, j3);
-    return content.includes("\n") ? null : { content, end: j3 + 1 };
+    return s2.slice(i4 + 1, j3).includes("\n") ? null : { content: cut(s2, i4 + 1, j3, p3), end: j3 + 1 };
   }
   function readLabel(s2, i4, p3) {
     if (s2[i4] !== "[")
@@ -309598,11 +309692,9 @@ ${isHandDrawn ? "" : `
     const j3 = pairEnd(p3.lb, p3, s2, i4);
     return j3 < 0 ? null : { content: s2.slice(i4 + 1, j3), end: j3 + 1 };
   }
-  function readBracket(s2, i4, p3) {
-    if (s2[i4] !== "[")
-      return null;
-    const j3 = pairEnd(p3.br, p3, s2, i4);
-    return j3 < 0 ? null : { content: s2.slice(i4 + 1, j3), end: j3 + 1 };
+  function readTarget(s2, i4, p3) {
+    const j3 = pairEnd(p3.wk, p3, s2, i4);
+    return j3 < 0 || s2[j3 + 1] !== "]" ? null : { content: cut(s2, i4, j3, p3), end: j3 + 2 };
   }
   function attrEnds(s2) {
     const end = new Int32Array(s2.length + 2).fill(-1);
@@ -309623,7 +309715,7 @@ ${isHandDrawn ? "" : `
     if (p3.ab?.s !== s2)
       p3.ab = { s: s2, end: attrEnds(s2) };
     const k3 = p3.ab.end[i4 + 1];
-    return k3 < 0 ? null : { attrs: parseAttrs(s2.slice(i4, k3 + 1)), end: k3 + 1 };
+    return k3 < 0 ? null : { attrs: parseAttrs(restoreMarks(s2.slice(i4, k3 + 1), p3.subs)), end: k3 + 1 };
   }
   function lineOf(s2, first4) {
     const nl = [];
@@ -309659,20 +309751,32 @@ ${isHandDrawn ? "" : `
     let i4 = 0;
     while (i4 < s2.length) {
       const code = s2.charCodeAt(i4);
-      if (code !== 92 && code !== 96 && code !== 36 && code !== 91 && code !== 33) {
+      if (code !== 92 && code !== 96 && code !== 36 && code !== 91 && code !== 33 && code !== 0) {
         i4++;
         continue;
       }
       const c3 = s2[i4];
+      if (code === 0) {
+        const close2 = s2.indexOf(MARK, i4 + 1);
+        const sub2 = close2 > i4 + 1 && /^\d+$/.test(s2.slice(i4 + 1, close2)) ? p3.subs?.[Number(s2.slice(i4 + 1, close2))] : void 0;
+        if (sub2 === void 0) {
+          i4++;
+          continue;
+        }
+        flush(i4);
+        out.push({ node: { type: "text", value: sub2.value }, first: "{", last: "}" });
+        textFrom = i4 = close2 + 1;
+        continue;
+      }
       if (c3 === "\\") {
         const next3 = s2[i4 + 1];
-        if (next3 === void 0 || next3 === "\n") {
+        if (next3 === "\n" || next3 === void 0 && p3.lineEnd === true) {
           const end = i4 + (next3 === void 0 ? 1 : 2);
           atom2({ type: "break" }, i4, end);
           i4 = end;
           continue;
         }
-        if (/[!-/:-@[-`{-~]/.test(next3)) {
+        if (next3 !== void 0 && /[!-/:-@[-`{-~]/.test(next3)) {
           atom2({ type: "text", value: next3 }, i4, i4 + 2);
           i4 += 2;
           continue;
@@ -309702,38 +309806,38 @@ ${isHandDrawn ? "" : `
         continue;
       }
       if (sink.markdown && (c3 === "[" ? s2[i4 + 1] === "[" : c3 === "!" && s2[i4 + 1] === "[" && s2[i4 + 2] === "[")) {
-        const inner2 = readBracket(s2, c3 === "!" ? i4 + 2 : i4 + 1, p3);
-        if (inner2 && s2[inner2.end] === "]") {
+        const inner2 = readTarget(s2, c3 === "!" ? i4 + 3 : i4 + 2, p3);
+        if (inner2) {
           const bar = inner2.content.indexOf("|");
           const dest = (bar < 0 ? inner2.content : inner2.content.slice(0, bar)).trim();
           const hash = dest.indexOf("#");
           const name = (hash < 0 ? dest : dest.slice(0, hash)).trim();
           const frag = hash < 0 ? void 0 : dest.slice(hash + 1).trim();
           if ((name !== "" || frag !== void 0 && frag !== "") && schemeOf(name) === null) {
-            const node2 = frag !== void 0 ? { type: "autoref", anchor: frag, ...name !== "" ? { doc: name } : {} } : { type: "text", value: s2.slice(i4, inner2.end + 1) };
-            atom2(node2, i4, inner2.end + 1);
+            const node2 = frag !== void 0 ? { type: "autoref", anchor: frag, ...name !== "" ? { doc: name } : {} } : { type: "text", value: s2.slice(i4, inner2.end) };
+            atom2(node2, i4, inner2.end);
             if (/\.geml$/i.test(name)) {
               sink.refs.push({ kind: "cross", doc: name, anchor: frag, line: at3(i4), ...node2.type === "autoref" ? { node: node2 } : {} });
             } else {
               sink.refs.push({ kind: "wikilink", ...name !== "" ? { doc: name } : {}, anchor: frag, line: at3(i4) });
             }
-            i4 = inner2.end + 1;
+            i4 = inner2.end;
             continue;
           }
         }
       }
-      if (c3 === "!" && s2[i4 + 1] === "[" && s2[i4 + 2] === "[") {
-        const inner2 = readBracket(s2, i4 + 2, p3);
-        if (inner2 && s2[inner2.end] === "]") {
+      if (c3 === "!" && s2[i4 + 1] === "[" && s2[i4 + 2] === "[" && !sink.markdown) {
+        const inner2 = readTarget(s2, i4 + 3, p3);
+        if (inner2) {
           const { doc, anchor: anchor2 } = classifyDest(inner2.content.trim());
           if (anchor2) {
             const node2 = { type: "project", anchor: anchor2 };
             if (doc)
               node2.doc = doc;
-            atom2(node2, i4, inner2.end + 1);
+            atom2(node2, i4, inner2.end);
             sink.refs.push({ kind: doc ? "cross" : "autoref", doc, anchor: anchor2, line: at3(i4), node: node2 });
             (sink.projections ??= []).push(doc === void 0 ? { anchor: anchor2, line: at3(i4) } : { doc, anchor: anchor2, line: at3(i4) });
-            i4 = inner2.end + 1;
+            i4 = inner2.end;
             continue;
           }
         }
@@ -309750,7 +309854,7 @@ ${isHandDrawn ? "" : `
             (sink.mediaDocTargets ??= []).push({ src, line: at3(i4) });
           const node2 = {
             type: "image",
-            alt: label.content,
+            alt: cut(s2, i4 + 2, label.end - 1, p3),
             src,
             attrs: attrObj.attrs
           };
@@ -309767,33 +309871,33 @@ ${isHandDrawn ? "" : `
           continue;
         }
       }
-      if (c3 === "[" && s2[i4 + 1] === "[") {
-        const inner2 = readBracket(s2, i4 + 1, p3);
-        if (inner2 && s2[inner2.end] === "]") {
+      if (c3 === "[" && s2[i4 + 1] === "[" && p3.inLink !== true && !sink.markdown) {
+        const inner2 = readTarget(s2, i4 + 2, p3);
+        if (inner2) {
           const target = inner2.content.trim();
           const { doc, anchor: anchor2 } = classifyDest(target);
           if (anchor2) {
             const node2 = { type: "autoref", anchor: anchor2 };
             if (doc)
               node2.doc = doc;
-            atom2(node2, i4, inner2.end + 1);
+            atom2(node2, i4, inner2.end);
             sink.refs.push({ kind: doc ? "cross" : "autoref", doc, anchor: anchor2, line: at3(i4), node: node2 });
-            i4 = inner2.end + 1;
+            i4 = inner2.end;
             continue;
           }
         }
       }
       if (c3 === "[" && s2[i4 + 1] === "^") {
-        const br = readBracket(s2, i4, p3);
-        if (br && br.content.startsWith("^")) {
-          const ref = br.content.slice(1).trim();
-          atom2({ type: "footnote", ref }, i4, br.end);
+        const close2 = pairEnd(p3.nb, p3, s2, i4 + 2);
+        const ref = close2 < 0 ? "" : cut(s2, i4 + 2, close2, p3).trim();
+        if (ref !== "") {
+          atom2({ type: "footnote", ref }, i4, close2 + 1);
           sink.refs.push({ kind: "footnote", anchor: ref, line: at3(i4) });
-          i4 = br.end;
+          i4 = close2 + 1;
           continue;
         }
       }
-      if (c3 === "[") {
+      if (c3 === "[" && p3.inLink !== true) {
         const label = readLabel(s2, i4, p3);
         const paren = label ? readParen(s2, label.end, p3) : null;
         if (label && paren) {
@@ -309804,7 +309908,7 @@ ${isHandDrawn ? "" : `
             type: "link",
             // The label window starts one character past this `[`, so the shared
             // maps are read at that offset instead of being rebuilt for it.
-            children: parseInline(label.content, at3(i4 + 1), sink, depth + 1, { br: p3.br, lb: p3.lb, pa: p3.pa, off: p3.off + i4 + 1 }),
+            children: parseInline(label.content, at3(i4 + 1), sink, depth + 1, { br: p3.br, lb: p3.lb, pa: p3.pa, wk: p3.wk, nb: p3.nb, off: p3.off + i4 + 1, inLink: true, ex: p3.ex, subs: p3.subs }),
             attrs: attrObj.attrs
           };
           if (dest.href)
@@ -309829,6 +309933,21 @@ ${isHandDrawn ? "" : `
   var PUNCT = /[\p{P}\p{S}]/u;
   var isPunct = (c3) => c3 !== void 0 && PUNCT.test(c3);
   var isWS = (c3) => c3 === void 0 || /\s/.test(c3);
+  function inlineHeight(node2) {
+    let max10 = 0;
+    const todo = [[node2, 0]];
+    while (todo.length > 0) {
+      const [n2, above] = todo.pop();
+      const kids = n2.children;
+      if (!Array.isArray(kids))
+        continue;
+      if (above + 1 > max10)
+        max10 = above + 1;
+      for (const k3 of kids)
+        todo.push([k3, above + 1]);
+    }
+    return max10;
+  }
   function flank(before, after) {
     const bWS = isWS(before), aWS = isWS(after), bP = isPunct(before), aP = isPunct(after);
     return { open: !aWS && (!aP || bWS || bP), close: !bWS && (!bP || aWS || aP) };
@@ -309917,7 +310036,7 @@ ${isHandDrawn ? "" : `
       unlinkDelim(node2);
     return head;
   }
-  function processEmphasis(head, first4) {
+  function processEmphasis(head, first4, level, tooDeep2) {
     const bottom2 = /* @__PURE__ */ new Map();
     let closer = first4;
     while (closer) {
@@ -309937,6 +310056,18 @@ ${isHandDrawn ? "" : `
         }
         opener = opener.dprev;
       }
+      let height2 = 1;
+      if (found) {
+        for (let p3 = found.next; p3 && p3 !== closer; p3 = p3.next) {
+          const h2 = p3.t === "wrap" ? p3.h : p3.t === "atom" ? inlineHeight(p3.node) : 0;
+          if (h2 + 1 > height2)
+            height2 = h2 + 1;
+        }
+        if (level + height2 > INLINE_NESTING) {
+          tooDeep2();
+          found = null;
+        }
+      }
       if (found) {
         const use = ch2 === "~" ? 2 : found.n >= 2 && closer.n >= 2 ? 2 : 1;
         const kind = ch2 === "~" ? "strike" : use === 2 ? "strong" : "emph";
@@ -309954,7 +310085,7 @@ ${isHandDrawn ? "" : `
           kidsTail = p3;
           p3 = q3;
         }
-        const wrap3 = { t: "wrap", kind, kids: kidsHead, prev: found, next: closer };
+        const wrap3 = { t: "wrap", kind, kids: kidsHead, h: height2, prev: found, next: closer };
         found.next = wrap3;
         closer.prev = wrap3;
         found.n -= use;
@@ -309997,22 +310128,289 @@ ${isHandDrawn ? "" : `
     }
     return out;
   }
-  function emphasize(parts) {
+  function emphasize(parts, level, tooDeep2) {
     const { head, first: first4 } = tokenizeRuns(parts);
-    return head ? finalize(processEmphasis(head, first4)) : [];
+    return head ? finalize(processEmphasis(head, first4, level, tooDeep2)) : [];
   }
-  function parseInline(s2, line2, sink, depth = 0, pairs2) {
-    if (depth > INLINE_NESTING) {
+  function parseInline(s2, line2, sink, depth = 0, pairs2, lineEnd = false) {
+    const tooDeep2 = () => {
       const diags = sink.diags;
       if (Array.isArray(diags) && !diags.some((d3) => d3.code === "inline-nesting-too-deep"))
         diags.push({ severity: "error", code: "inline-nesting-too-deep", message: `inline nesting too deep (max ${INLINE_NESTING})`, line: line2 });
-      return emphasize([s2]);
+    };
+    if (depth > INLINE_NESTING) {
+      tooDeep2();
+      return emphasize([s2], 0, tooDeep2);
     }
-    return emphasize(scanAtoms(s2, line2, sink, depth, pairs2 ?? pairsOf(s2)));
+    let p3 = pairs2;
+    if (p3 === void 0) {
+      p3 = pairsOf(s2);
+      if (lineEnd)
+        p3.lineEnd = true;
+      if (sink.interp !== void 0 && s2.includes(MARK)) {
+        p3.subs = sink.interp;
+        p3.ex = expansionOf(s2, sink.interp);
+      }
+    }
+    return emphasize(scanAtoms(s2, line2, sink, depth, p3), depth, tooDeep2);
   }
 
   // ../../geml-parser/dist/table.js
   init_define_process_argv();
+
+  // ../../geml-parser/dist/ijson.js
+  init_define_process_argv();
+  var LONE_SURROGATE = new RegExp("\\p{Cs}", "u");
+  function tooDeep(text4) {
+    let depth = 0;
+    for (let i4 = 0; i4 < text4.length; i4++) {
+      const c3 = text4[i4];
+      if (c3 === '"') {
+        i4++;
+        while (i4 < text4.length && text4[i4] !== '"')
+          i4 += text4[i4] === "\\" ? 2 : 1;
+        continue;
+      }
+      if (c3 === "{" || c3 === "[") {
+        if (++depth > DATA_DEPTH)
+          return i4;
+        continue;
+      }
+      if (c3 === "}" || c3 === "]")
+        depth--;
+    }
+    return -1;
+  }
+  function iJsonFault(text4) {
+    const stack = [];
+    let expectKey = false;
+    let i4 = 0;
+    while (i4 < text4.length) {
+      const c3 = text4[i4];
+      if (c3 === "{") {
+        stack.push(/* @__PURE__ */ new Set());
+        expectKey = true;
+        i4++;
+        continue;
+      }
+      if (c3 === "[") {
+        stack.push(null);
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === "}" || c3 === "]") {
+        stack.pop();
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === ",") {
+        expectKey = stack[stack.length - 1] instanceof Set;
+        i4++;
+        continue;
+      }
+      if (c3 === ":") {
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === '"') {
+        let j3 = i4 + 1;
+        while (text4[j3] !== '"')
+          j3 += text4[j3] === "\\" ? 2 : 1;
+        const s2 = JSON.parse(text4.slice(i4, j3 + 1));
+        if (LONE_SURROGATE.test(s2))
+          return { why: "a string holds a lone surrogate, which no Unicode text can carry", offset: i4 };
+        const names = stack[stack.length - 1];
+        if (expectKey && names instanceof Set) {
+          if (names.has(s2))
+            return { why: `the member name ${JSON.stringify(s2)} occurs twice in one object`, offset: i4 };
+          names.add(s2);
+        }
+        i4 = j3 + 1;
+        continue;
+      }
+      if (c3 === "-" || c3 >= "0" && c3 <= "9") {
+        const m3 = /^-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/.exec(text4.slice(i4));
+        if (!Number.isFinite(Number(m3[0])))
+          return { why: `the number ${m3[0]} is past the range of a binary64 value`, offset: i4 };
+        i4 += m3[0].length;
+        continue;
+      }
+      i4++;
+    }
+    return null;
+  }
+  function decimalOf(literal) {
+    const m3 = /^([+-]?)(\d*)(?:\.(\d*))?(?:[eE]([+-]?\d+))?$/.exec(literal);
+    if (!m3 || m3[2] + (m3[3] ?? "") === "")
+      return null;
+    const all = m3[2] + (m3[3] ?? "");
+    const lead = all.replace(/^0+/, "");
+    if (lead === "")
+      return "0";
+    let end = lead.length;
+    while (end > 0 && lead.charCodeAt(end - 1) === 48)
+      end--;
+    const digits = lead.slice(0, end);
+    const exp = BigInt(m3[4] ?? "0") - BigInt((m3[3] ?? "").length) + BigInt(lead.length - digits.length);
+    return `${m3[1] === "-" ? "-" : ""}${digits}e${exp}`;
+  }
+  function inexactNumber(literal, value2) {
+    if (!Number.isFinite(value2))
+      return null;
+    const shown = String(value2);
+    const radix = /^([+-]?)(0[xo][0-9a-fA-F]+)$/.exec(literal);
+    if (radix) {
+      const exact = Number.isInteger(value2) && BigInt(radix[2]) * (radix[1] === "-" ? -1n : 1n) === BigInt(value2);
+      return exact ? null : shown;
+    }
+    const written = decimalOf(literal);
+    return written === null || written === decimalOf(shown) ? null : shown;
+  }
+  function numberLiterals(text4) {
+    const out = [];
+    const NUM = /-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/y;
+    for (let i4 = 0; i4 < text4.length; i4++) {
+      const c3 = text4[i4];
+      if (c3 === '"') {
+        let j3 = i4 + 1;
+        while (j3 < text4.length && text4[j3] !== '"')
+          j3 += text4[j3] === "\\" ? 2 : 1;
+        i4 = j3;
+        continue;
+      }
+      if (c3 === "-" || c3 >= "0" && c3 <= "9") {
+        NUM.lastIndex = i4;
+        const m3 = NUM.exec(text4);
+        if (m3) {
+          out.push({ literal: m3[0], offset: i4 });
+          i4 += m3[0].length - 1;
+        }
+      }
+    }
+    return out;
+  }
+  var DEPTH_FAULT = "nesting past the depth bound";
+  function valueFault(v3, inside2 = 0) {
+    if (typeof v3 === "number")
+      return Number.isFinite(v3) ? null : "a number has no finite value";
+    if (typeof v3 === "string")
+      return LONE_SURROGATE.test(v3) ? "a string holds a lone surrogate, which no Unicode text can carry" : null;
+    if (v3 === null || typeof v3 !== "object")
+      return null;
+    if (inside2 >= DATA_DEPTH)
+      return DEPTH_FAULT;
+    if (Array.isArray(v3)) {
+      for (const x6 of v3) {
+        const f2 = valueFault(x6, inside2 + 1);
+        if (f2)
+          return f2;
+      }
+      return null;
+    }
+    for (const [k3, x6] of Object.entries(v3)) {
+      if (LONE_SURROGATE.test(k3))
+        return "a key holds a lone surrogate, which no Unicode text can carry";
+      const f2 = valueFault(x6, inside2 + 1);
+      if (f2)
+        return f2;
+    }
+    return null;
+  }
+  function lineCounter(text4) {
+    let at3 = 0;
+    let line2 = 1;
+    return (offset) => {
+      if (offset < at3) {
+        at3 = 0;
+        line2 = 1;
+      }
+      const end = Math.min(offset, text4.length);
+      for (; at3 < end; at3++)
+        if (text4.charCodeAt(at3) === 10)
+          line2++;
+      return line2;
+    };
+  }
+  var WRITTEN_KEYS = /* @__PURE__ */ new WeakMap();
+  var INDEX_KEY = /^(?:0|[1-9]\d*)$/;
+  var isIndexKey = (k3) => INDEX_KEY.test(k3);
+  function noteKeys(map6, keys3) {
+    if (keys3.some(isIndexKey))
+      WRITTEN_KEYS.set(map6, keys3);
+  }
+  var writtenKeys = (map6) => WRITTEN_KEYS.get(map6) ?? Object.keys(map6);
+  function memberNames(text4, depth) {
+    const out = [];
+    const stack = [];
+    let expectKey = false;
+    let i4 = 0;
+    while (i4 < text4.length) {
+      const c3 = text4[i4];
+      if (c3 === "{") {
+        const names = [];
+        if (stack.length === depth)
+          out.push(names);
+        stack.push(names);
+        expectKey = true;
+        i4++;
+        continue;
+      }
+      if (c3 === "[") {
+        stack.push(null);
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === "}" || c3 === "]") {
+        stack.pop();
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === ",") {
+        expectKey = Array.isArray(stack[stack.length - 1]);
+        i4++;
+        continue;
+      }
+      if (c3 === ":") {
+        expectKey = false;
+        i4++;
+        continue;
+      }
+      if (c3 === '"') {
+        let j3 = i4 + 1;
+        while (text4[j3] !== '"')
+          j3 += text4[j3] === "\\" ? 2 : 1;
+        const names = stack[stack.length - 1];
+        if (expectKey && Array.isArray(names) && stack.length === depth + 1)
+          names.push(JSON.parse(text4.slice(i4, j3 + 1)));
+        i4 = j3 + 1;
+        continue;
+      }
+      i4++;
+    }
+    return out;
+  }
+  var isMap = (v3) => v3 !== null && typeof v3 === "object" && !Array.isArray(v3);
+  function noteRecordKeys(records, text4, depth) {
+    const maps = records.filter(isMap);
+    if (!maps.some((r2) => Object.keys(r2).some(isIndexKey)))
+      return;
+    const names = memberNames(text4, depth);
+    maps.forEach((r2, i4) => noteKeys(r2, names[i4]));
+  }
+  function sortedJson(v3) {
+    if (Array.isArray(v3))
+      return `[${v3.map(sortedJson).join(",")}]`;
+    if (isMap(v3))
+      return `{${Object.keys(v3).sort().map((k3) => `${JSON.stringify(k3)}:${sortedJson(v3[k3])}`).join(",")}}`;
+    return JSON.stringify(v3);
+  }
+
+  // ../../geml-parser/dist/table.js
   var SEP_CELL = /^:?-+:?$/;
   function alignOf(sep2) {
     const l4 = sep2.startsWith(":");
@@ -310090,7 +310488,9 @@ ${isHandDrawn ? "" : `
     const width3 = rows.reduce((m3, r2) => Math.max(m3, r2.length), 0);
     return { columns: letters(width3), align: [], header: false, cells: rows, lines: kept };
   }
-  function parseDelimited(body, sep2, header) {
+  var naturalDelimiter = (fmt4) => fmt4 === "tsv" ? "	" : ",";
+  var delimitedFormatOf = (path4) => /\.tsv$/i.test(path4) ? "tsv" : "csv";
+  function readDelimited(body, sep2, header) {
     const kept = [];
     const rows = [];
     body.forEach((l4, i4) => {
@@ -310100,19 +310500,46 @@ ${isHandDrawn ? "" : `
       }
     });
     if (header && rows.length) {
-      return { columns: rows[0], align: [], header: true, cells: rows.slice(1), lines: kept.slice(1) };
+      return { columns: rows[0], align: [], header: true, cells: rows.slice(1), lines: kept.slice(1), headerLine: kept[0] };
     }
     const width3 = rows.reduce((m3, r2) => Math.max(m3, r2.length), 0);
     return { columns: letters(width3), align: [], header: false, cells: rows, lines: kept };
   }
-  function resolveDelim(fmt4, raw, diagnostics) {
-    const natural = fmt4 === "tsv" ? "	" : ",";
+  function delimitedRecords(body, fmt4) {
+    const grid = readDelimited(body, naturalDelimiter(fmt4), true);
+    const header = grid.header ? grid.columns : [];
+    const faults = [];
+    const names = /* @__PURE__ */ new Set();
+    for (const name of header) {
+      if (names.has(name)) {
+        faults.push({ line: grid.headerLine, message: `the header names the column ${JSON.stringify(name)} twice, and a record holds a key once` });
+        break;
+      }
+      names.add(name);
+    }
+    const records = [];
+    grid.cells.forEach((cells, ri) => {
+      if (cells.length !== header.length) {
+        faults.push({ line: grid.lines[ri], message: `row ${ri + 1} has ${cells.length} cell${cells.length === 1 ? "" : "s"} for a header of ${header.length}` });
+        return;
+      }
+      if (faults.length > 0)
+        return;
+      const record = {};
+      header.forEach((k3, ci) => Object.defineProperty(record, k3, { value: cells[ci], enumerable: true, writable: true, configurable: true }));
+      noteKeys(record, header);
+      records.push(record);
+    });
+    return faults.length > 0 ? { faults } : { records };
+  }
+  function tableDelimiter(fmt4, raw, diagnostics) {
+    const natural = naturalDelimiter(fmt4);
     if (raw === void 0)
       return natural;
     const d3 = String(raw);
     if ([...d3].length === 1)
       return d3;
-    diagnostics.push({
+    diagnostics?.push({
       severity: "error",
       code: "bad-table-delimiter",
       message: `\`delim="${d3}"\` must be exactly one character (for a tab use \`format=tsv\`); split on ${fmt4 === "tsv" ? "a tab" : "`,`"} instead`
@@ -310159,12 +310586,10 @@ ${isHandDrawn ? "" : `
         i4++;
         continue;
       }
-      if (/[0-9.]/.test(c3)) {
-        let j4 = i4;
-        while (j4 < s2.length && /[0-9.]/.test(s2[j4]))
-          j4++;
-        out.push({ t: "num", v: s2.slice(i4, j4) });
-        i4 = j4;
+      const num4 = /^(?:\d[\d.]*|\.\d[\d.]*)(?:[eE][+-]?\d+)?/.exec(s2.slice(i4, i4 + 400));
+      if (num4) {
+        out.push({ t: "num", v: num4[0] });
+        i4 += num4[0].length;
         continue;
       }
       if (c3 === "'") {
@@ -310266,6 +310691,10 @@ ${isHandDrawn ? "" : `
         next3();
         return -parseFactor();
       }
+      if (tk.t === "op" && tk.v === "+") {
+        next3();
+        return parseFactor();
+      }
       if (tk.t === "lp") {
         next3();
         const v4 = parseExpr();
@@ -310276,7 +310705,10 @@ ${isHandDrawn ? "" : `
       }
       if (tk.t === "num") {
         next3();
-        return parseFloat(tk.v);
+        const n2 = cellNumber(tk.v);
+        if (n2 === void 0)
+          throw new Error(`\`${tk.v}\` is not a number`);
+        return n2;
       }
       if (tk.t === "name") {
         next3();
@@ -310309,6 +310741,65 @@ ${isHandDrawn ? "" : `
   function tooLarge(columns, rows) {
     return columns * rows > TABLE_CELLS ? { severity: "error", code: "table-too-large", message: `${columns} columns \xD7 ${rows} rows is more than ${TABLE_CELLS} cells; no rows are kept` } : null;
   }
+  function cellNumber(text4) {
+    const v3 = coerce(text4);
+    return typeof v3 === "number" ? v3 : void 0;
+  }
+  var EMPTY_CELLS = /* @__PURE__ */ new Map();
+  function emptyCell(align) {
+    let cell = EMPTY_CELLS.get(align);
+    if (cell === void 0) {
+      const inlines = Object.freeze([]);
+      cell = Object.freeze(align === void 0 ? { text: "", inlines } : { text: "", inlines, align });
+      EMPTY_CELLS.set(align, cell);
+    }
+    return cell;
+  }
+  var copyCell = (cell) => Object.isFrozen(cell) ? cell : { ...cell, inlines: [...cell.inlines] };
+  function ownCell(row, ci) {
+    let cell = ensureCell(row, ci);
+    if (Object.isFrozen(cell)) {
+      cell = cell.align === void 0 ? { text: "", inlines: [] } : { text: "", inlines: [], align: cell.align };
+      row[ci] = cell;
+    }
+    return cell;
+  }
+  function recordCell(v3) {
+    const text4 = v3 === void 0 || v3 === null ? "" : typeof v3 === "string" ? v3 : typeof v3 === "object" ? sortedJson(v3) : String(v3);
+    if (text4 === "")
+      return emptyCell();
+    const cell = { text: text4, inlines: [{ type: "text", value: text4 }] };
+    if (typeof v3 === "number")
+      cell.value = v3;
+    else if (typeof v3 === "string") {
+      const n2 = cellNumber(trimWhiteSpace(v3));
+      if (n2 !== void 0)
+        cell.value = n2;
+    }
+    return cell;
+  }
+  function recordRelation(value2) {
+    if (!Array.isArray(value2) || value2.length === 0)
+      return { fault: "its value is not a non-empty record array" };
+    const columns = [];
+    const seen = /* @__PURE__ */ new Set();
+    for (let i4 = 0; i4 < value2.length; i4++) {
+      const r2 = value2[i4];
+      if (r2 === null || typeof r2 !== "object" || Array.isArray(r2))
+        return { fault: `record ${i4 + 1} is not an object` };
+      for (const k3 of writtenKeys(r2))
+        if (!seen.has(k3)) {
+          seen.add(k3);
+          columns.push(k3);
+        }
+    }
+    const align = columns.map(() => void 0);
+    const huge = tooLarge(columns.length, value2.length);
+    if (huge !== null)
+      return { model: { header: true, columns, align, rows: [] }, diag: huge };
+    const rows = value2.map((r2) => columns.map((c3) => recordCell(Object.hasOwn(r2, c3) ? r2[c3] : void 0)));
+    return { model: { header: true, columns, align, rows } };
+  }
   function parseTable(body, attrs, line2, sink) {
     const diagnostics = [];
     const fmt4 = typeof attrs["format"] === "string" ? attrs["format"] : void 0;
@@ -310329,7 +310820,7 @@ ${isHandDrawn ? "" : `
     if (fmt4 === "csv" || fmt4 === "tsv") {
       const headerAttr = attrs["header"];
       const header = !(headerAttr === false || headerAttr === 0 || headerAttr === "0" || headerAttr === "false");
-      raw = parseDelimited(body, resolveDelim(fmt4, attrs["delim"], diagnostics), header);
+      raw = readDelimited(body, tableDelimiter(fmt4, attrs["delim"], diagnostics), header);
     } else {
       if (fmt4 !== void 0)
         diagnostics.push({ severity: "warning", code: "unknown-table-format", message: `unknown table format \`${fmt4}\`; parsed as visual grid` });
@@ -310358,12 +310849,16 @@ ${isHandDrawn ? "" : `
       const row = [];
       for (let c3 = 0; c3 < columns.length; c3++) {
         const text4 = r2[c3] ?? "";
-        const cell = { text: text4, inlines: parseInline(text4, line2, sink) };
         const align = raw.align[c3];
+        if (text4 === "") {
+          row.push(emptyCell(align));
+          continue;
+        }
+        const cell = { text: text4, inlines: parseInline(text4, line2, sink) };
         if (align)
           cell.align = align;
-        const v3 = coerce(text4);
-        if (typeof v3 === "number")
+        const v3 = cellNumber(text4);
+        if (v3 !== void 0)
           cell.value = v3;
         row.push(cell);
       }
@@ -310480,7 +310975,7 @@ ${isHandDrawn ? "" : `
       for (let r2 = 0; r2 < model.rows.length && !failed; r2++) {
         try {
           const v3 = evalExpr(toks, r2, colResolve, aggResolve);
-          const cell = ensureCell(model.rows[r2], ci);
+          const cell = ownCell(model.rows[r2], ci);
           const text4 = fmt4 ? applyFormat(fmt4, v3) : defaultNum(v3);
           cell.text = text4;
           cell.computed = true;
@@ -310497,7 +310992,7 @@ ${isHandDrawn ? "" : `
       if (failed)
         for (const row of model.rows) {
           ensureCell(row, ci);
-          row[ci] = { text: "", inlines: [] };
+          row[ci] = emptyCell();
         }
     }
     const summaryDecls = Object.entries(attrs).filter(([k3]) => k3 === "summary" || /^summary\d+$/.test(k3)).map(([, v3]) => v3).filter((v3) => typeof v3 === "string").flatMap((v3) => v3.split(";")).map((s2) => s2.trim()).filter((s2) => s2 !== "");
@@ -310585,8 +311080,11 @@ ${isHandDrawn ? "" : `
         i4 += cmp[0].length;
         continue;
       }
-      const num4 = /^(?:\d+(?:\.\d*)?|\.\d+)/.exec(source.slice(i4));
+      const signed = out[out.length - 1]?.t === "cmp" ? "[+-]?" : "";
+      const num4 = new RegExp(`^${signed}(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[eE][+-]?\\d+)?`).exec(source.slice(i4, i4 + 400));
       if (num4) {
+        if (!Number.isFinite(Number(num4[0])))
+          throw new Error(`\`${num4[0]}\` is not a number`);
         out.push({ t: "num", v: num4[0] });
         i4 += num4[0].length;
         continue;
@@ -310841,10 +311339,10 @@ ${isHandDrawn ? "" : `
       let head = p3;
       for (const w4 of ["desc", "asc"]) {
         if (p3.toLowerCase().endsWith(w4)) {
-          const cut = p3.length - w4.length;
-          if (cut > 0 && /\s/.test(p3[cut - 1])) {
+          const cut2 = p3.length - w4.length;
+          if (cut2 > 0 && /\s/.test(p3[cut2 - 1])) {
             dirWord = w4;
-            head = p3.slice(0, cut).trimEnd();
+            head = p3.slice(0, cut2).trimEnd();
           }
           break;
         }
@@ -310898,7 +311396,7 @@ ${isHandDrawn ? "" : `
     }
     model.columns = indexes.map((i4) => model.columns[i4]);
     model.align = indexes.map((i4) => model.align[i4]);
-    model.rows = model.rows.map((row) => indexes.map((i4) => row[i4] ?? { text: "", inlines: [] }));
+    model.rows = model.rows.map((row) => indexes.map((i4) => row[i4] ?? emptyCell()));
   }
   function deriveView(model, attrs, line2, sink, diagnostics) {
     const originalColumns = new Set(model.columns);
@@ -310989,7 +311487,7 @@ ${isHandDrawn ? "" : `
   }
   function ensureCell(row, ci) {
     while (row.length <= ci)
-      row.push({ text: "", inlines: [] });
+      row.push(emptyCell());
     return row[ci];
   }
 
@@ -311141,20 +311639,97 @@ ${isHandDrawn ? "" : `
       return Number(t4);
     return t4;
   }
-  function quotedScalar(s2) {
+  function quotedScalar(s2, refuse) {
     const t4 = s2.trim();
-    if (t4.length >= 2 && t4[0] === '"' && t4[t4.length - 1] === '"') {
-      try {
-        return JSON.parse(t4);
-      } catch {
-        return t4.slice(1, -1);
+    const q3 = t4[0];
+    if (q3 !== '"' && q3 !== "'")
+      return null;
+    if (q3 === "'") {
+      let out2 = "";
+      for (let i5 = 1; i5 < t4.length; i5++) {
+        if (t4[i5] !== "'") {
+          out2 += t4[i5];
+          continue;
+        }
+        if (t4[i5 + 1] === "'") {
+          out2 += "'";
+          i5++;
+          continue;
+        }
+        if (i5 !== t4.length - 1)
+          refuse("text follows a single-quoted scalar on its line");
+        return out2;
       }
+      return refuse("a single-quoted scalar is not closed");
     }
-    if (t4.length >= 2 && t4[0] === "'" && t4[t4.length - 1] === "'") {
-      return t4.slice(1, -1).split("''").join("'");
+    let out = "";
+    let i4 = 1;
+    const hex2 = (n2) => {
+      const h2 = t4.slice(i4, i4 + n2);
+      if (h2.length < n2 || !/^[0-9a-fA-F]+$/.test(h2))
+        refuse("a double-quoted scalar holds a short or malformed hex escape");
+      return parseInt(h2, 16);
+    };
+    for (; ; ) {
+      if (i4 >= t4.length)
+        return refuse("a double-quoted scalar is not closed");
+      const c3 = t4[i4];
+      if (c3 === '"')
+        break;
+      if (c3 !== "\\") {
+        out += c3;
+        i4++;
+        continue;
+      }
+      const e3 = t4[i4 + 1];
+      if (e3 === void 0)
+        return refuse("a double-quoted scalar is not closed");
+      i4 += 2;
+      const plain = DQ_ESCAPES[e3];
+      if (plain !== void 0) {
+        out += plain;
+        continue;
+      }
+      if (e3 !== "x" && e3 !== "u" && e3 !== "U")
+        return refuse(`\`\\${e3}\` is no escape of a double-quoted scalar`);
+      const n2 = e3 === "x" ? 2 : e3 === "u" ? 4 : 8;
+      const v3 = hex2(n2);
+      i4 += n2;
+      if (v3 >= 55296 && v3 < 57344) {
+        if (v3 < 56320 && t4[i4] === "\\" && t4[i4 + 1] === "u") {
+          i4 += 2;
+          const lo = hex2(4);
+          if (lo >= 56320 && lo < 57344) {
+            i4 += 4;
+            out += String.fromCodePoint(65536 + (v3 - 55296 << 10) + (lo - 56320));
+            continue;
+          }
+        }
+        return refuse("a double-quoted scalar escapes a lone surrogate, which is no character");
+      }
+      if (v3 > 1114111)
+        return refuse("a double-quoted scalar escapes past U+10FFFF");
+      out += String.fromCodePoint(v3);
     }
-    return null;
+    if (i4 !== t4.length - 1)
+      return refuse("text follows a double-quoted scalar on its line");
+    return out;
   }
+  var DQ_ESCAPES = Object.assign(/* @__PURE__ */ Object.create(null), {
+    '"': '"',
+    "\\": "\\",
+    "/": "/",
+    n: "\n",
+    t: "	",
+    r: "\r",
+    b: "\b",
+    f: "\f",
+    "0": "\0",
+    a: "\x07",
+    e: "\x1B",
+    v: "\v",
+    " ": " "
+  });
   function keyEnd(s2) {
     let qc = null;
     for (let i4 = 0; i4 < s2.length; i4++) {
@@ -311258,7 +311833,9 @@ ${isHandDrawn ? "" : `
           s2 += "\n";
         return s2;
       }
-      const q3 = quotedScalar(t4);
+      const q3 = quotedScalar(t4, (why) => {
+        throw new Refusal(why, at3);
+      });
       const v3 = q3 === null ? plainScalar(t4) : q3;
       if (typeof v3 === "number")
         numbers?.push({ literal: t4, line: at3 });
@@ -311310,7 +311887,9 @@ ${isHandDrawn ? "" : `
     }
     function parseMap(indent, depth) {
       const out = {};
+      const order2 = [];
       const setKey = (k3, v3) => {
+        order2.push(k3);
         if (k3 === "__proto__")
           Object.defineProperty(out, k3, { value: v3, enumerable: true, writable: true, configurable: true });
         else
@@ -311324,18 +311903,20 @@ ${isHandDrawn ? "" : `
           throw new Refusal("this line is indented deeper than the mapping it belongs to", l4.n);
         if (l4.text === "-" || l4.text.startsWith("- "))
           break;
-        const cut = keyEnd(l4.text);
-        if (cut < 0)
+        const cut2 = keyEnd(l4.text);
+        if (cut2 < 0)
           throw new Refusal(`\`${l4.text.slice(0, 40)}\` is neither a mapping entry (\`key: value\`) nor a sequence item (\`- value\`)`, l4.n);
-        const rawKey = l4.text.slice(0, cut).trim();
+        const rawKey = l4.text.slice(0, cut2).trim();
         if (rawKey.startsWith("<<"))
           throw new Refusal("a merge key (`<<`) is outside this subset \u2014 write the keys out", l4.n);
         refuseExtras(rawKey, l4.n);
-        const qk = quotedScalar(rawKey);
+        const qk = quotedScalar(rawKey, (why) => {
+          throw new Refusal(why, l4.n);
+        });
         const key = qk === null ? rawKey : qk;
         if (Object.prototype.hasOwnProperty.call(out, key))
           throw new Refusal(`the mapping has the key \`${key}\` twice`, l4.n);
-        const rest = l4.text.slice(cut + 1).trim();
+        const rest = l4.text.slice(cut2 + 1).trim();
         const at3 = l4.n;
         p3++;
         if (rest === "") {
@@ -311349,9 +311930,14 @@ ${isHandDrawn ? "" : `
         }
         setKey(key, inlineValue(rest, at3, indent, depth + 1));
       }
+      noteKeys(out, order2);
       return out;
     }
     try {
+      const only = lines.length === 1 ? lines[0] : void 0;
+      if (only !== void 0 && only.text !== "-" && !only.text.startsWith("- ") && keyEnd(only.text) < 0) {
+        return { value: inlineValue(only.text, only.n, only.indent, 0) };
+      }
       const value2 = parseBlock(lines[0].indent, 0);
       if (p3 < lines.length) {
         return { error: `\`${lines[p3].text.slice(0, 40)}\` is not part of the document above it`, line: lines[p3].n };
@@ -311380,13 +311966,23 @@ ${isHandDrawn ? "" : `
       this.text = text4;
       this.numbers = numbers;
     }
-    /** 0-based line of the current position, for diagnostics. */
+    /**
+     * 0-based line of the current position, for diagnostics. Counted on from the
+     * last position asked: every number of a body asks, in order, and counting
+     * each from the top cost the square of the body's length.
+     */
+    lineAt = 0;
+    lineNo = 0;
     line(at3 = this.i) {
-      let n2 = 0;
-      for (let k3 = 0; k3 < at3 && k3 < this.text.length; k3++)
-        if (this.text[k3] === "\n")
-          n2++;
-      return n2;
+      if (at3 < this.lineAt) {
+        this.lineAt = 0;
+        this.lineNo = 0;
+      }
+      const end = Math.min(at3, this.text.length);
+      for (; this.lineAt < end; this.lineAt++)
+        if (this.text.charCodeAt(this.lineAt) === 10)
+          this.lineNo++;
+      return this.lineNo;
     }
     /** Whitespace, commas, `;` comments and `#_` discards, in one pass. */
     skip() {
@@ -311602,7 +312198,7 @@ ${isHandDrawn ? "" : `
       }
       if (/^[+-]?\d+\/\d+$/.test(t4))
         this.refuse(`the ratio \`${t4}\` \u2014 a JSON number cannot hold it`, at3);
-      if (/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(t4)) {
+      if (/^[+-]?(\d+(\.\d*)?|\.\d+)([eE][+-]?\d+)?$/.test(t4)) {
         const n2 = Number(t4);
         if (Number.isFinite(n2)) {
           this.numbers?.push({ literal: t4, line: this.line(at3) });
@@ -311645,162 +312241,6 @@ ${isHandDrawn ? "" : `
         return { error: e3.what, line: e3.at };
       throw e3;
     }
-  }
-
-  // ../../geml-parser/dist/ijson.js
-  init_define_process_argv();
-  var LONE_SURROGATE = new RegExp("\\p{Cs}", "u");
-  function tooDeep(text4) {
-    let depth = 0;
-    for (let i4 = 0; i4 < text4.length; i4++) {
-      const c3 = text4[i4];
-      if (c3 === '"') {
-        i4++;
-        while (i4 < text4.length && text4[i4] !== '"')
-          i4 += text4[i4] === "\\" ? 2 : 1;
-        continue;
-      }
-      if (c3 === "{" || c3 === "[") {
-        if (++depth > DATA_DEPTH)
-          return i4;
-        continue;
-      }
-      if (c3 === "}" || c3 === "]")
-        depth--;
-    }
-    return -1;
-  }
-  function iJsonFault(text4) {
-    const stack = [];
-    let expectKey = false;
-    let i4 = 0;
-    while (i4 < text4.length) {
-      const c3 = text4[i4];
-      if (c3 === "{") {
-        stack.push(/* @__PURE__ */ new Set());
-        expectKey = true;
-        i4++;
-        continue;
-      }
-      if (c3 === "[") {
-        stack.push(null);
-        expectKey = false;
-        i4++;
-        continue;
-      }
-      if (c3 === "}" || c3 === "]") {
-        stack.pop();
-        expectKey = false;
-        i4++;
-        continue;
-      }
-      if (c3 === ",") {
-        expectKey = stack[stack.length - 1] instanceof Set;
-        i4++;
-        continue;
-      }
-      if (c3 === ":") {
-        expectKey = false;
-        i4++;
-        continue;
-      }
-      if (c3 === '"') {
-        let j3 = i4 + 1;
-        while (text4[j3] !== '"')
-          j3 += text4[j3] === "\\" ? 2 : 1;
-        const s2 = JSON.parse(text4.slice(i4, j3 + 1));
-        if (LONE_SURROGATE.test(s2))
-          return { why: "a string holds a lone surrogate, which no Unicode text can carry", offset: i4 };
-        const names = stack[stack.length - 1];
-        if (expectKey && names instanceof Set) {
-          if (names.has(s2))
-            return { why: `the member name ${JSON.stringify(s2)} occurs twice in one object`, offset: i4 };
-          names.add(s2);
-        }
-        i4 = j3 + 1;
-        continue;
-      }
-      if (c3 === "-" || c3 >= "0" && c3 <= "9") {
-        const m3 = /^-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/.exec(text4.slice(i4));
-        if (!Number.isFinite(Number(m3[0])))
-          return { why: `the number ${m3[0]} is past the range of a binary64 value`, offset: i4 };
-        i4 += m3[0].length;
-        continue;
-      }
-      i4++;
-    }
-    return null;
-  }
-  function decimalOf(literal) {
-    const m3 = /^([+-]?)(\d*)(?:\.(\d*))?(?:[eE]([+-]?\d+))?$/.exec(literal);
-    if (!m3 || m3[2] + (m3[3] ?? "") === "")
-      return null;
-    const all = m3[2] + (m3[3] ?? "");
-    const lead = all.replace(/^0+/, "");
-    if (lead === "")
-      return "0";
-    const digits = lead.replace(/0+$/, "");
-    const exp = BigInt(m3[4] ?? "0") - BigInt((m3[3] ?? "").length) + BigInt(lead.length - digits.length);
-    return `${m3[1] === "-" ? "-" : ""}${digits}e${exp}`;
-  }
-  function inexactNumber(literal, value2) {
-    if (!Number.isFinite(value2))
-      return null;
-    const shown = String(value2);
-    const radix = /^([+-]?)(0[xo][0-9a-fA-F]+)$/.exec(literal);
-    if (radix) {
-      const exact = Number.isInteger(value2) && BigInt(radix[2]) * (radix[1] === "-" ? -1n : 1n) === BigInt(value2);
-      return exact ? null : shown;
-    }
-    const written = decimalOf(literal);
-    return written === null || written === decimalOf(shown) ? null : shown;
-  }
-  function numberLiterals(text4) {
-    const out = [];
-    const NUM = /-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/y;
-    for (let i4 = 0; i4 < text4.length; i4++) {
-      const c3 = text4[i4];
-      if (c3 === '"') {
-        let j3 = i4 + 1;
-        while (j3 < text4.length && text4[j3] !== '"')
-          j3 += text4[j3] === "\\" ? 2 : 1;
-        i4 = j3;
-        continue;
-      }
-      if (c3 === "-" || c3 >= "0" && c3 <= "9") {
-        NUM.lastIndex = i4;
-        const m3 = NUM.exec(text4);
-        if (m3) {
-          out.push({ literal: m3[0], offset: i4 });
-          i4 += m3[0].length - 1;
-        }
-      }
-    }
-    return out;
-  }
-  function valueFault(v3) {
-    if (typeof v3 === "number")
-      return Number.isFinite(v3) ? null : "a number has no finite value";
-    if (typeof v3 === "string")
-      return LONE_SURROGATE.test(v3) ? "a string holds a lone surrogate, which no Unicode text can carry" : null;
-    if (Array.isArray(v3)) {
-      for (const x6 of v3) {
-        const f2 = valueFault(x6);
-        if (f2)
-          return f2;
-      }
-      return null;
-    }
-    if (v3 !== null && typeof v3 === "object") {
-      for (const [k3, x6] of Object.entries(v3)) {
-        if (LONE_SURROGATE.test(k3))
-          return "a key holds a lone surrogate, which no Unicode text can carry";
-        const f2 = valueFault(x6);
-        if (f2)
-          return f2;
-      }
-    }
-    return null;
   }
 
   // ../../geml-parser/dist/selector.js
@@ -313250,8 +313690,8 @@ ${isHandDrawn ? "" : `
             if (n2.indexOf(q3) === 0)
               return 1;
             var c22 = n2.lastIndexOf("::"), d3 = n2.lastIndexOf(".");
-            var cut = Math.max(c22 >= 0 ? c22 + 2 : 0, d3 >= 0 ? d3 + 1 : 0);
-            if (cut > 0 && n2.slice(cut).indexOf(q3) === 0)
+            var cut2 = Math.max(c22 >= 0 ? c22 + 2 : 0, d3 >= 0 ? d3 + 1 : 0);
+            if (cut2 > 0 && n2.slice(cut2).indexOf(q3) === 0)
               return 2;
             return n2.indexOf(q3) >= 0 ? 3 : -1;
           }, candidates3 = function(q3, cb) {
@@ -314442,14 +314882,16 @@ ${isHandDrawn ? "" : `
   function serSeq(ns, esc3) {
     return ns.map((n2) => serInline(n2, esc3)).join("");
   }
-  function serInlines(ns) {
-    const lazy = serSeq(ns, false);
-    if (JSON.stringify(parseInline(lazy, 0, { refs: [] })) === JSON.stringify(ns))
+  function serInlines(ns, lineEnd = false) {
+    const last3 = lineEnd && ns.length > 0 && ns[ns.length - 1].type === "break";
+    const whole = (esc3) => last3 ? serSeq(ns, esc3).slice(0, -1) : serSeq(ns, esc3);
+    const lazy = whole(false);
+    if (JSON.stringify(parseInline(lazy, 0, { refs: [] }, 0, void 0, lineEnd)) === JSON.stringify(ns))
       return lazy;
-    const escaped = serSeq(ns, true);
-    if (JSON.stringify(parseInline(escaped, 0, { refs: [] })) === JSON.stringify(ns))
+    const escaped = whole(true);
+    if (JSON.stringify(parseInline(escaped, 0, { refs: [] }, 0, void 0, lineEnd)) === JSON.stringify(ns))
       return escaped;
-    return serSeq(ns, true).replace(/!(?=\[\[)/g, "\\!");
+    return escaped.replace(/!(?=\[\[)/g, "\\!");
   }
   function serList(list, indent) {
     const out = [];
@@ -314457,7 +314899,8 @@ ${isHandDrawn ? "" : `
     list.items.forEach((item, k3) => {
       const marker = list.ordered ? `${start2 + k3}. ` : "- ";
       const task = item.checked === void 0 ? "" : item.checked ? "[x] " : "[ ] ";
-      const [head, ...cont] = serInlines(item.inlines).split("\n");
+      const [first4, ...cont] = serInlines(item.inlines, true).split("\n");
+      const head = item.checked === void 0 && /^\[[ xX]\](?:[ \t]|$)/.test(first4) ? "\\" + first4 : first4;
       out.push(indent + marker + task + head);
       const contIndent = indent + " ".repeat(marker.length + task.length);
       for (const l4 of cont)
@@ -314507,7 +314950,7 @@ ${isHandDrawn ? "" : `
         return "#".repeat(b3.level) + " " + serInlines(b3.inlines) + (attrs ? " " + attrs : "");
       }
       case "paragraph":
-        return escBlockStarts(serInlines(b3.inlines));
+        return escBlockStarts(serInlines(b3.inlines, true));
       case "hidden":
         return "%%" + (b3.text ? " " + b3.text : "");
       case "list":
@@ -314542,7 +314985,14 @@ ${isHandDrawn ? "" : `
   var NAME2 = /^[\p{L}\p{M}\p{N}_-]+$/u;
   var isObject = (v3) => typeof v3 === "object" && v3 !== null && !Array.isArray(v3);
   var str2 = (v3) => v3 === void 0 ? void 0 : typeof v3 === "string" ? v3 : String(v3);
-  var isReference = (s2) => s2.startsWith("#") || /^[^#\s]+\.geml#./.test(s2);
+  var isReference = (s2) => {
+    if (s2.startsWith("#"))
+      return true;
+    if (new RegExp("\\p{White_Space}", "u").test(s2))
+      return false;
+    const hash = s2.indexOf("#");
+    return hash >= 0 && hash + 1 < s2.length && s2.slice(0, hash).endsWith(".geml");
+  };
   function buildStatechart(input) {
     const diagnostics = [];
     const report = (code, message) => diagnostics.push({ severity: STATECHART_SEVERITY[code], code, message });
@@ -314560,10 +315010,19 @@ ${isHandDrawn ? "" : `
       }
       def = input.dataValue;
     } else {
+      if (tooDeep(input.body) >= 0) {
+        report("statechart-body", `the body nests deeper than ${DATA_DEPTH} levels`);
+        return fail();
+      }
       try {
         def = JSON.parse(input.body);
       } catch (e3) {
         report("statechart-body", `the body is not JSON: ${e3.message}`);
+        return fail();
+      }
+      const fault = iJsonFault(input.body);
+      if (fault !== null) {
+        report("statechart-body", `the body is not JSON a \`data\` block reads: ${fault.why}`);
         return fail();
       }
       if (!isObject(def)) {
@@ -314653,6 +315112,7 @@ ${isHandDrawn ? "" : `
       report("statechart-transition", "`transitions` is missing or is not an array");
     } else {
       const perPair = /* @__PURE__ */ new Map();
+      const refSchemas = /* @__PURE__ */ new Map();
       rawTransitions.forEach((t4, index) => {
         if (!isObject(t4)) {
           report("statechart-transition", `transition ${index + 1} is not an object`);
@@ -314682,6 +315142,7 @@ ${isHandDrawn ? "" : `
         const name = n2 === 1 ? pair : `${pair}[${n2}]`;
         let guard;
         let reads = [];
+        let undeclared;
         const g2 = t4["guard"];
         if (g2 !== void 0) {
           if (isObject(g2)) {
@@ -314694,30 +315155,39 @@ ${isHandDrawn ? "" : `
             }
           } else if (typeof g2 === "string" && isReference(g2)) {
             const target = input.resolveRef?.(g2);
-            if (target === void 0) {
-              report("statechart-guard", `${name}: \`${g2}\` does not resolve to a \`data\` block`);
-              guard = { kind: "ref", ref: g2, schema: null };
-            } else if (!isObject(target)) {
-              report("statechart-guard", `${name}: \`${g2}\` is not a \`data\` block whose value is an object`);
-              guard = { kind: "ref", ref: g2, schema: null };
-            } else {
-              const problems = schemaProblems(target, g2);
-              for (const p3 of problems)
-                report("statechart-guard", `${name}: ${p3}`);
-              guard = { kind: "ref", ref: g2, schema: problems.length === 0 ? target : null };
-              if (problems.length === 0)
-                reads = readsOf(target);
+            let checked = refSchemas.get(g2);
+            const first4 = checked === void 0;
+            if (checked === void 0) {
+              let problems;
+              let read = [];
+              if (input.leaveReferences === true)
+                problems = [];
+              else if (target === void 0)
+                problems = [`\`${g2}\` does not resolve to a \`data\` block`];
+              else if (!isObject(target))
+                problems = [`\`${g2}\` is not a \`data\` block whose value is an object`];
+              else {
+                problems = schemaProblems(target, g2);
+                if (problems.length === 0)
+                  read = readsOf(target);
+              }
+              checked = { problems, reads: read, undeclared: read.filter((v3) => !varNames.has(v3)) };
+              refSchemas.set(g2, checked);
             }
+            if (first4)
+              for (const p3 of checked.problems)
+                report("statechart-guard", `${name}: ${p3}`);
+            undeclared = first4 ? checked.undeclared : [];
+            guard = { kind: "ref", ref: g2, schema: isObject(target) && checked.problems.length === 0 ? target : null };
+            reads = checked.reads;
           } else if (typeof g2 === "string") {
             guard = { kind: "text", text: g2 };
           } else {
             report("statechart-guard", `${name}: \`guard\` is neither an object nor a string`);
           }
-          if (varsKnown) {
-            for (const v3 of reads)
-              if (!varNames.has(v3))
-                report("statechart-guard", `${name}: the guard reads \`${v3}\`, which is not in \`vars\``);
-          }
+          if (varsKnown)
+            for (const v3 of undeclared ?? reads.filter((x6) => !varNames.has(x6)))
+              report("statechart-guard", `${name}: the guard reads \`${v3}\`, which is not in \`vars\``);
         }
         const resets = [];
         let actions = [];
@@ -314971,24 +315441,19 @@ ${isHandDrawn ? "" : `
   function rowText(block2, cells) {
     const fmt4 = attrStr(block2.attrs, "format");
     const texts = cells.map((c3) => c3.text);
-    if (fmt4 === "tsv")
-      return texts.join("	");
-    if (fmt4 === "csv") {
-      return texts.join(`${delimOf(block2.attrs)} `);
+    if (fmt4 === "csv" || fmt4 === "tsv") {
+      const d3 = tableDelimiter(fmt4, block2.attrs["delim"]);
+      return texts.join(d3 === "	" ? d3 : `${d3} `);
     }
     return `| ${texts.map(escapeCellPipes).join(" | ")} |`;
   }
   function noValueTree(block2) {
     const fmt4 = attrStr(block2.attrs, "format") ?? "json";
-    if (fmt4 === "json" || fmt4 === "jsonl") {
+    if (fmt4 === "json" || fmt4 === "jsonl" || fmt4 === "csv" || fmt4 === "tsv") {
       return `this \`data\` block's body did not parse as \`${fmt4}\`, so it has no value tree to address`;
     }
     return `this \`data\` block declares \`format=${fmt4}\`, which this processor keeps raw \u2014 there is no value tree to address`;
   }
-  var delimOf = (attrs) => {
-    const d3 = attrStr(attrs, "delim");
-    return d3 !== void 0 && d3.length === 1 ? d3 : ",";
-  };
   function projectTable(block2, model, path4) {
     const first4 = path4[0];
     let cells;
@@ -315181,17 +315646,21 @@ ${isHandDrawn ? "" : `
   function labeledClose(id38) {
     return new RegExp(`^={3,}[ \\t]*#${reLit(id38)}[ \\t]*$`);
   }
-  var BUILTIN_DATA_EXT = /\.(json|jsonl|yaml|yml)$/i;
+  var BUILTIN_DATA_EXT = /\.(json|jsonl|yaml|yml|csv|tsv)$/i;
   function readerForPath(readers, path4) {
     const ext = /\.[^./\\]+$/.exec(path4)?.[0]?.toLowerCase();
     return ext === void 0 ? void 0 : readers?.find((r2) => r2.extensions.some((e3) => e3.toLowerCase() === ext));
+  }
+  function builtinFormat(path4) {
+    const ext = /\.([^./\\]+)$/.exec(path4)?.[1]?.toLowerCase();
+    return ext === "jsonl" || ext === "csv" || ext === "tsv" ? ext : ext === "yaml" || ext === "yml" ? "yaml" : "json";
   }
   function sourceFormat(path4, formatAttr, readers) {
     const builtin = BUILTIN_DATA_EXT.test(path4);
     const claimed = builtin ? void 0 : readerForPath(readers, path4);
     if (!builtin && claimed === void 0)
       return null;
-    const fmt4 = typeof formatAttr === "string" ? formatAttr : claimed !== void 0 ? claimed.format : /\.jsonl$/i.test(path4) ? "jsonl" : /\.(yaml|yml)$/i.test(path4) ? "yaml" : "json";
+    const fmt4 = typeof formatAttr === "string" ? formatAttr : claimed !== void 0 ? claimed.format : builtinFormat(path4);
     const reader = readers?.find((r2) => r2.format === fmt4);
     return reader === void 0 ? { fmt: fmt4 } : { fmt: fmt4, reader };
   }
@@ -315199,6 +315668,7 @@ ${isHandDrawn ? "" : `
     return at3.map((s2) => typeof s2 === "number" ? `[${s2}]` : `[${JSON.stringify(s2)}]`).join("");
   }
   var NO_ENGINE = /* @__PURE__ */ new WeakSet();
+  var PARSE_FAILED = /* @__PURE__ */ new WeakSet();
   function parseDataBody(fmt4, body, openLineNo, readers, path4 = "") {
     const diags = [];
     const outside = (why, line2) => {
@@ -315207,6 +315677,7 @@ ${isHandDrawn ? "" : `
     const tooDeepAt = (line2) => {
       diags.push({ severity: "error", code: "data-parse", message: `data: nesting deeper than ${DATA_DEPTH} levels is outside what this processor reads`, line: line2 });
     };
+    const faulty = (fault, line2) => fault === DEPTH_FAULT ? tooDeepAt(line2) : outside(fault, line2);
     const exactness = (literal, value2, line2) => {
       const shown = inexactNumber(literal, value2);
       if (shown !== null)
@@ -315232,8 +315703,11 @@ ${isHandDrawn ? "" : `
       }
       const fault = iJsonFault(text4);
       if (!fault) {
+        const lineOf2 = lineCounter(text4);
         for (const n2 of numberLiterals(text4))
-          exactness(n2.literal, Number(n2.literal), openLineNo + text4.slice(0, n2.offset).split("\n").length);
+          exactness(n2.literal, Number(n2.literal), openLineNo + lineOf2(n2.offset));
+        if (Array.isArray(value2))
+          noteRecordKeys(value2, text4, 1);
         return { value: value2, diags };
       }
       outside(fault.why, openLineNo + text4.slice(0, fault.offset).split("\n").length);
@@ -315264,9 +315738,16 @@ ${isHandDrawn ? "" : `
         }
         for (const n2 of numberLiterals(t4))
           exactness(n2.literal, Number(n2.literal), openLineNo + 1 + li);
+        noteRecordKeys(values2.slice(-1), t4, 0);
       }
       if (ok)
         return { value: values2, diags };
+    } else if (fmt4 === "csv" || fmt4 === "tsv") {
+      const read = delimitedRecords(body, fmt4);
+      if ("records" in read)
+        return { value: read.records, diags };
+      for (const f2 of read.faults)
+        diags.push({ severity: "error", code: "data-parse", message: `data: ${f2.message}`, line: openLineNo + 1 + f2.line });
     } else if (fmt4 === "yaml") {
       const read = [];
       const r2 = parseYaml(body, read);
@@ -315276,7 +315757,7 @@ ${isHandDrawn ? "" : `
           numbersRead(read);
           return { value: r2.value, diags };
         }
-        outside(fault, openLineNo);
+        faulty(fault, openLineNo);
       } else
         diags.push({ severity: "error", code: "data-parse", message: `data: body is not YAML this processor reads (${r2.error})`, line: openLineNo + 1 + r2.line });
     } else if (fmt4 === "edn") {
@@ -315288,7 +315769,7 @@ ${isHandDrawn ? "" : `
           numbersRead(read);
           return { value: r2.value, diags };
         }
-        outside(fault, openLineNo);
+        faulty(fault, openLineNo);
       } else
         diags.push({ severity: "error", code: "data-parse", message: `data: body is not EDN this processor reads (${r2.error})`, line: openLineNo + 1 + r2.line });
     } else if (readers?.some((r2) => r2.format === fmt4)) {
@@ -315302,7 +315783,7 @@ ${isHandDrawn ? "" : `
       }
       const fault = valueFault(r2?.value);
       if (fault) {
-        outside(fault, openLineNo);
+        faulty(fault, openLineNo);
         return { diags };
       }
       for (const d3 of r2.diagnostics ?? []) {
@@ -315613,7 +316094,7 @@ ${isHandDrawn ? "" : `
   var ATTR_EVIDENCE = /[{}]|[A-Za-z][A-Za-z0-9_-]*=/;
   var LIST_ITEM = /^[ \t]*(?:[-*]|\d+\.)[ \t]+(.*)$/;
   function isCloseFence(line2, openLen) {
-    const t4 = line2.trimEnd();
+    const t4 = trimSpaceTabEnd(line2);
     return /^=+$/.test(t4) && t4.length === openLen;
   }
   function headingId(explicit, rawText, ctx) {
@@ -315730,11 +316211,11 @@ ${isHandDrawn ? "" : `
     return out;
   }
   function slug(text4) {
-    const kept = withoutCodeSpans(text4.toLowerCase().normalize("NFD")).replace(/[^\p{L}\p{N}\p{White_Space}\-_]/gu, "");
+    const kept = withoutCodeSpans(nfd(text4.toLowerCase())).replace(/[^\p{L}\p{N}\p{White_Space}\-_]/gu, "");
     return trimWhiteSpace(kept).replace(new RegExp("\\p{White_Space}+", "gu"), "-");
   }
   function nameKey(name) {
-    return name.normalize("NFD");
+    return nfd(name);
   }
   var META_REF = new RegExp(META_REF_SRC, "yu");
   function interpolate(text4, line2, ctx) {
@@ -315781,7 +316262,7 @@ ${isHandDrawn ? "" : `
         if (m3) {
           const key = m3[1];
           if (ctx.meta.has(key))
-            out += ctx.meta.get(key);
+            out += markOf((ctx.interp ??= []).push({ src: m3[0], value: ctx.meta.get(key) }) - 1);
           else {
             ctx.diags.push({ severity: "error", code: "unknown-metadata-reference", message: `unknown metadata reference \`{{${key}}}\``, line: at3(i4) });
             out += m3[0];
@@ -315842,13 +316323,13 @@ ${isHandDrawn ? "" : `
     const nl = text4.indexOf("\n");
     const first4 = nl === -1 ? text4 : text4.slice(0, nl);
     const task = /^\[([ xX])\](?:[ \t]+(.*))?$/.exec(first4);
-    const item = { text: text4, inlines: [] };
+    const item = { text: "", inlines: [] };
     if (task) {
       item.checked = task[1] !== " ";
       text4 = (task[2] ?? "") + (nl === -1 ? "" : text4.slice(nl));
-      item.text = text4;
     }
-    item.inlines = parseInline(text4, lineNo, ctx);
+    item.text = expandMarks(text4, ctx.interp);
+    item.inlines = parseInline(text4, lineNo, ctx, 0, void 0, true);
     return item;
   }
   function parseList(lines, i4, base, ctx) {
@@ -315912,6 +316393,13 @@ ${isHandDrawn ? "" : `
     }
     return { block: root4, next: i4 };
   }
+  var ENDS_WITH_NEWLINE = /* @__PURE__ */ new WeakSet();
+  function documentLines(source) {
+    const lines = normalizeSource(source).split("\n");
+    if (lines.length > 1 && lines[lines.length - 1] === "")
+      ENDS_WITH_NEWLINE.add(lines);
+    return lines;
+  }
   function scanFenceBody(lines, start2, base, openLen, id38, type3, openLineNo, ctx) {
     const labeled = id38 !== void 0 ? labeledClose(id38) : null;
     const body = [];
@@ -315934,6 +316422,8 @@ ${isHandDrawn ? "" : `
       (ctx.bareClosed ??= /* @__PURE__ */ new Map()).set(nameKey(id38), base + j3 + 1);
     }
     if (!closed) {
+      if (ENDS_WITH_NEWLINE.has(lines) && body.length > 0)
+        body.pop();
       const how = id38 !== void 0 ? `${"=".repeat(openLen)} or \`=== #${id38}\`` : "=".repeat(openLen);
       ctx.diags.push({ severity: "error", code: "unterminated-block", message: `unterminated \`${type3}\` block (no matching ${how})`, line: openLineNo });
     }
@@ -316028,6 +316518,11 @@ ${isHandDrawn ? "" : `
         diags.push(d3);
       if (parsed.value !== void 0)
         block2.value = parsed.value;
+      else if (parsed.diags.some((d3) => d3.code === "data-parse")) {
+        PARSE_FAILED.add(block2);
+        if (block2.id !== void 0)
+          (ctx.dataFailed ??= /* @__PURE__ */ new Set()).add(nameKey(block2.id));
+      }
       if (parsed.noEngine) {
         NO_ENGINE.add(block2);
         if (block2.id !== void 0)
@@ -316229,20 +316724,65 @@ ${isHandDrawn ? "" : `
     }
     return { block: block2, next: closed ? end + 1 : end };
   }
-  var TICK_FENCE = /^[ ]{0,3}`{3,}/;
+  function tickOpen(line2) {
+    let s2 = 0;
+    while (line2.charCodeAt(s2) === 32 || line2.charCodeAt(s2) === 9)
+      s2++;
+    let n2 = 0;
+    while (line2.charCodeAt(s2 + n2) === 96)
+      n2++;
+    return n2 >= 3 && line2.indexOf("`", s2 + n2) < 0 ? n2 : 0;
+  }
+  function tickClose(line2, n2) {
+    let s2 = 0;
+    while (line2.charCodeAt(s2) === 32 || line2.charCodeAt(s2) === 9)
+      s2++;
+    let e3 = line2.length;
+    while (e3 > s2 && (line2.charCodeAt(e3 - 1) === 32 || line2.charCodeAt(e3 - 1) === 9))
+      e3--;
+    if (e3 - s2 < n2)
+      return false;
+    for (let i4 = s2; i4 < e3; i4++)
+      if (line2.charCodeAt(i4) !== 96)
+        return false;
+    return true;
+  }
   function backtickShield(lines) {
     const out = /* @__PURE__ */ new Set();
-    let open2 = -1;
-    for (let i4 = 0; i4 < lines.length; i4++) {
-      if (!TICK_FENCE.test(lines[i4]))
-        continue;
-      if (open2 < 0) {
-        open2 = i4;
+    const closeFor = /* @__PURE__ */ new Map();
+    const closeAfter = (n2, from2) => {
+      const known = closeFor.get(n2);
+      if (known !== void 0 && (known < 0 || known > from2))
+        return known;
+      let k3 = from2 + 1;
+      while (k3 < lines.length && !tickClose(lines[k3], n2))
+        k3++;
+      const at3 = k3 < lines.length ? k3 : -1;
+      closeFor.set(n2, at3);
+      return at3;
+    };
+    for (let i4 = 0; i4 < lines.length; ) {
+      const n2 = tickOpen(lines[i4]);
+      if (n2 > 0) {
+        const k3 = closeAfter(n2, i4);
+        if (k3 < 0) {
+          i4++;
+          continue;
+        }
+        for (let j3 = i4 + 1; j3 < k3; j3++)
+          out.add(j3);
+        i4 = k3 + 1;
         continue;
       }
-      for (let j3 = open2 + 1; j3 < i4; j3++)
-        out.add(j3);
-      open2 = -1;
+      if (lines[i4].startsWith("===")) {
+        const { line: line2, consumed } = foldFence(lines, i4);
+        const open2 = FENCE_OPEN.exec(line2);
+        if (open2) {
+          i4 = fenceClose(lines, i4, open2, consumed).end;
+          continue;
+        }
+      }
+      i4++;
     }
     return out;
   }
@@ -316457,8 +316997,8 @@ ${isHandDrawn ? "" : `
     const flush = () => {
       if (para.length === 0)
         return;
-      const text4 = interpolate(para.join("\n"), base + start2, ctx);
-      blocks2.push({ kind: "paragraph", text: text4, inlines: parseInline(text4, base + start2, ctx) });
+      const marked = interpolate(para.join("\n"), base + start2, ctx);
+      blocks2.push({ kind: "paragraph", text: expandMarks(marked, ctx.interp), inlines: parseInline(marked, base + start2, ctx, 0, void 0, true) });
       para = [];
     };
     for (let i4 = 0; i4 < lines.length; i4++) {
@@ -316491,12 +317031,12 @@ ${isHandDrawn ? "" : `
       }
       const runEnd = codeRunAt.get(i4);
       if (runEnd !== void 0) {
-        const text5 = lines.slice(i4, runEnd).join("\n");
-        blocks2.push({ kind: "paragraph", text: text5, inlines: [{ type: "code", value: text5 }] });
+        const text4 = lines.slice(i4, runEnd).join("\n");
+        blocks2.push({ kind: "paragraph", text: text4, inlines: [{ type: "code", value: text4 }] });
         i4 = runEnd;
         continue;
       }
-      const hid = shielded.has(i4) ? null : /^[ \t]*%%[ \t]?(.*)$/.exec(line2);
+      const hid = shielded.has(i4) ? null : /^[ \t]*%%[ \t]?(.*)$/s.exec(line2);
       if (hid) {
         blocks2.push({ kind: "hidden", text: hid[1] });
         i4 += consumed;
@@ -316518,7 +317058,8 @@ ${isHandDrawn ? "" : `
         const a2 = parseAttrs(h2[3] ?? "");
         reportOddNames(a2, lineNo, diags);
         reportDuplicateNames(a2, lineNo, diags);
-        const text5 = interpolate(rawText, lineNo, ctx);
+        const marked2 = interpolate(rawText, lineNo, ctx);
+        const text4 = expandMarks(marked2, ctx.interp);
         const id38 = headingId(a2.id, rawText, ctx);
         if (id38 !== void 0)
           registerId(ctx, id38, lineNo);
@@ -316545,8 +317086,8 @@ ${isHandDrawn ? "" : `
         const block2 = {
           kind: "heading",
           level,
-          text: text5,
-          inlines: parseInline(text5, lineNo, ctx),
+          text: text4,
+          inlines: parseInline(marked2, lineNo, ctx),
           id: id38,
           classes: a2.classes,
           attrs: a2.attrs
@@ -316610,8 +317151,8 @@ ${isHandDrawn ? "" : `
           });
         }
       }
-      const text4 = interpolate(para.join("\n"), paraStart, ctx);
-      blocks2.push({ kind: "paragraph", text: text4, inlines: parseInline(text4, paraStart, ctx) });
+      const marked = interpolate(para.join("\n"), paraStart, ctx);
+      blocks2.push({ kind: "paragraph", text: expandMarks(marked, ctx.interp), inlines: parseInline(marked, paraStart, ctx, 0, void 0, true) });
     }
     return blocks2;
   }
@@ -316647,7 +317188,7 @@ ${isHandDrawn ? "" : `
       return null;
     }
     const attrs = {
-      format: typeof block2.attrs["format-data"] === "string" ? block2.attrs["format-data"] : inferDataFormat(target),
+      format: typeof block2.attrs["format-data"] === "string" ? block2.attrs["format-data"] : delimitedFormatOf(target),
       header: block2.attrs["header"] === void 0 ? true : block2.attrs["header"]
     };
     const delim = block2.attrs["delim"];
@@ -316661,7 +317202,6 @@ ${isHandDrawn ? "" : `
     model.src = target;
     return model;
   }
-  var inferDataFormat = (target) => /\.tsv$/i.test(target) ? "tsv" : "csv";
   var EMBED_TOTAL_CAP = 1e3;
   var WHITE_CHAR = new RegExp("^\\p{White_Space}$", "u");
   function trimWhiteSpaceEnd(s2) {
@@ -316814,22 +317354,21 @@ ${isHandDrawn ? "" : `
       }
     }
   }
+  var PROSE_RUN_KEYS = /* @__PURE__ */ new WeakMap();
+  function proseRunKeys(blocks2) {
+    let keys3 = PROSE_RUN_KEYS.get(blocks2);
+    if (keys3 === void 0) {
+      keys3 = new Set([...proseRunTargets(blocks2).keys()].map(nameKey));
+      PROSE_RUN_KEYS.set(blocks2, keys3);
+    }
+    return keys3;
+  }
   function projectableInlines(blocks2, id38) {
     const key = nameKey(id38);
-    const found = (function find4(bs) {
-      for (const b3 of bs) {
-        if ((b3.kind === "block" || b3.kind === "heading") && b3.id !== void 0 && nameKey(b3.id) === key)
-          return b3;
-        if (b3.kind === "block" && b3.children) {
-          const inner2 = find4(b3.children);
-          if (inner2)
-            return inner2;
-        }
-      }
-      return void 0;
-    })(blocks2);
+    const site = siteIndex(blocks2, false).get(key);
+    const found = site?.siblings[site.index];
     if (found === void 0) {
-      return [...proseRunTargets(blocks2).keys()].some((k3) => nameKey(k3) === key) ? "not-inline" : null;
+      return proseRunKeys(blocks2).has(key) ? "not-inline" : null;
     }
     const sole = soleParagraph(found);
     return sole === null ? "not-inline" : { inlines: sole.inlines };
@@ -316902,7 +317441,7 @@ ${isHandDrawn ? "" : `
   }
   function tableFromDocument(source, id38) {
     const ctx = { diags: [], ids: /* @__PURE__ */ new Map(), refs: [], meta: /* @__PURE__ */ new Map(), vocab: vocabularyOf(source) };
-    const blocks2 = scanBlocks(normalizeSource(source).split("\n"), 0, ctx);
+    const blocks2 = scanBlocks(documentLines(source), 0, ctx);
     const found = ctx.tables?.get(nameKey(id38));
     if (found !== void 0)
       return found;
@@ -316953,14 +317492,15 @@ ${isHandDrawn ? "" : `
     }
   }
   function borrow(ctx, cells, line2, what) {
-    ctx.borrowed = (ctx.borrowed ?? 0) + cells;
-    if (ctx.borrowed <= BORROWED_CELLS)
+    const budget = ctx.budget ??= { cells: 0 };
+    budget.cells += cells;
+    if (budget.cells <= BORROWED_CELLS)
       return true;
     ctx.diags.push({ severity: "error", code: "table-too-large", message: `${what} takes this document past ${BORROWED_CELLS} cells read from elsewhere (\xA79.2); it keeps no rows`, line: line2 });
     return false;
   }
   function overBudget(ctx, line2, what) {
-    return (ctx.borrowed ?? 0) >= BORROWED_CELLS && !borrow(ctx, 0, line2, what);
+    return (ctx.budget?.cells ?? 0) >= BORROWED_CELLS && !borrow(ctx, 0, line2, what);
   }
   function resolveTableSources(ctx, opts) {
     const pending = ctx.tableSources ?? [];
@@ -317009,7 +317549,7 @@ ${isHandDrawn ? "" : `
       header: source.header,
       columns: [...source.columns],
       align: [...source.align],
-      rows: source.rows.map((row) => row.map((cell) => ({ ...cell, inlines: [...cell.inlines] }))),
+      rows: source.rows.map((row) => row.map(copyCell)),
       src: target
     };
     if (caption !== void 0)
@@ -317051,7 +317591,7 @@ ${isHandDrawn ? "" : `
     }
     return null;
   }
-  function remoteRelation(source, id38, opts, path4, canonical) {
+  function remoteRelation(source, id38, opts, path4, canonical, budget) {
     const cache4 = opts._docCache ??= /* @__PURE__ */ new Map();
     let document2 = cache4.get(canonical);
     if (document2 === void 0) {
@@ -317062,7 +317602,8 @@ ${isHandDrawn ? "" : `
         self: canonical,
         resolveDoc: (d3) => opts.resolveDoc(rebase2(d3)),
         _viewStack: [...opts._viewStack ?? [opts.self ?? ""], canonical],
-        _docCache: cache4
+        _docCache: cache4,
+        _borrowed: budget
       };
       if (opts.docExists)
         nested.docExists = (d3) => opts.docExists(rebase2(d3));
@@ -317073,8 +317614,16 @@ ${isHandDrawn ? "" : `
     }
     const block2 = relationBlock(document2.children, id38);
     if (block2 === null) {
-      const exists = findBlockSite(document2.children, id38) !== void 0;
-      return exists ? "not-a-relation" : null;
+      const site = siteIndex(document2.children, true).get(nameKey(id38));
+      if (site === void 0)
+        return null;
+      const found = site.siblings[site.index];
+      if (found.kind !== "block" || found.type !== "data")
+        return "not-a-relation";
+      if (found.value === void 0)
+        return defers(found) ? "defer" : "not-a-relation";
+      const made = relationOfRecords(opts._recordRelations ??= /* @__PURE__ */ new Map(), found.value);
+      return "fault" in made || made.diag ? "not-a-relation" : made.model;
     }
     if (block2.table === void 0)
       return "defer";
@@ -317083,6 +317632,28 @@ ${isHandDrawn ? "" : `
       return { unresolved: why?.message ?? `\`#${id38}\` did not resolve in that document`, ...why ? { code: why.code } : {} };
     }
     return block2.table ?? null;
+  }
+  function relationOfRecords(cache4, value2) {
+    let made = cache4.get(value2);
+    if (made === void 0) {
+      made = recordRelation(value2);
+      cache4.set(value2, made);
+    }
+    return made;
+  }
+  function dataRelation(ctx, id38, line2, what) {
+    const key = nameKey(id38);
+    const value2 = ctx.dataValues?.get(key);
+    if (value2 === void 0)
+      return ctx.dataSrcPending?.has(id38) ? "defer" : void 0;
+    const made = relationOfRecords(ctx.recordRelations ??= /* @__PURE__ */ new Map(), value2);
+    if ("fault" in made) {
+      ctx.diags.push({ severity: "error", code: "view-source-not-a-relation", message: `${what} is a \`data\` block that is no relation: ${made.fault}`, line: line2 });
+      return null;
+    }
+    if (made.diag)
+      ctx.diags.push({ ...made.diag, line: line2 });
+    return made.model;
   }
   function resolveViewSources(ctx, opts) {
     const pending = ctx.viewSources ?? [];
@@ -317101,7 +317672,10 @@ ${isHandDrawn ? "" : `
         if (path4 === "") {
           const source = ctx.relations?.get(nameKey(id38));
           if (source === void 0) {
-            error3(line2, ctx.ids.has(nameKey(id38)) ? "view-source-not-a-relation" : "unresolved-reference", ctx.ids.has(nameKey(id38)) ? `view source \`#${id38}\` is not a table or view` : `unresolved reference \`#${id38}\``);
+            const records = dataRelation(ctx, id38, line2, `view source \`#${id38}\``);
+            if (records !== void 0)
+              return records;
+            error3(line2, ctx.ids.has(nameKey(id38)) ? "view-source-not-a-relation" : "unresolved-reference", ctx.ids.has(nameKey(id38)) ? `view source \`#${id38}\` is not a table, a view or a record-array data block` : `unresolved reference \`#${id38}\``);
             return null;
           }
           const waiting = pendingBlocks.get(source);
@@ -317123,12 +317697,14 @@ ${isHandDrawn ? "" : `
           error3(line2, "view-source-too-deep", `view source \`${target}\` is ${stack.length} documents deep; the bound is ${CHAIN_DEPTH} (\xA79.3)`);
           return null;
         }
-        const text5 = opts.resolveDoc(path4);
+        if (overBudget(ctx, line2, `view source \`${target}\``))
+          return null;
+        const text5 = opts._docCache?.has(canonical) ? "" : opts.resolveDoc(path4);
         if (text5 === null) {
           error3(line2, "unresolvable-document", `cannot resolve document \`${path4}\``);
           return null;
         }
-        const remote = remoteRelation(text5, id38, opts, path4, canonical);
+        const remote = remoteRelation(text5, id38, opts, path4, canonical, ctx.budget ??= { cells: 0 });
         if (remote === null) {
           error3(line2, "unresolved-cross-document-reference", `unresolved reference \`${target}\``);
           return null;
@@ -317139,7 +317715,7 @@ ${isHandDrawn ? "" : `
           return null;
         }
         if (remote === "not-a-relation") {
-          error3(line2, "view-source-not-a-relation", `view source \`${target}\` is not a table or view`);
+          error3(line2, "view-source-not-a-relation", `view source \`${target}\` is not a table, a view or a record-array data block`);
           return null;
         }
         return remote;
@@ -317162,7 +317738,7 @@ ${isHandDrawn ? "" : `
         error3(line2, "unresolvable-table-source", `cannot resolve view source \`${target}\``);
         return null;
       }
-      const attrs = { format: /\.tsv$/i.test(target) ? "tsv" : "csv", header: 1 };
+      const attrs = { format: delimitedFormatOf(target), header: 1 };
       const parsed = parseTable(normalizeSource(text4).split("\n"), attrs, line2, ctx);
       for (const diag of parsed.diagnostics)
         ctx.diags.push({ ...diag, line: line2 });
@@ -317231,7 +317807,7 @@ ${isHandDrawn ? "" : `
   }
   function gatherIds(source) {
     const ctx = { diags: [], ids: /* @__PURE__ */ new Map(), refs: [], meta: /* @__PURE__ */ new Map(), vocab: vocabularyOf(source) };
-    const blocks2 = scanBlocks(normalizeSource(source).split("\n"), 0, ctx);
+    const blocks2 = scanBlocks(documentLines(source), 0, ctx);
     const out = new Set(ctx.ids.keys());
     for (const addr of proseRunTargets(blocks2).keys())
       out.add(nameKey(addr));
@@ -317308,10 +317884,10 @@ ${isHandDrawn ? "" : `
   }
   function scanForCoordinates(source, files = {}) {
     const ctx = { diags: [], ids: /* @__PURE__ */ new Map(), refs: [], meta: /* @__PURE__ */ new Map(), vocab: vocabularyOf(source), readers: files.readers };
-    const blocks2 = scanBlocks(normalizeSource(source).split("\n"), 0, ctx);
+    const blocks2 = scanBlocks(documentLines(source), 0, ctx);
     resolveTableSources(ctx, files);
-    resolveViewSources(ctx, {});
     resolveDataSources(ctx, files);
+    resolveViewSources(ctx, {});
     return { blocks: blocks2, ctx };
   }
   function borrowedFiles(doc, opts) {
@@ -317360,14 +317936,14 @@ ${isHandDrawn ? "" : `
     } else {
       if (!ctx.ids.has(nameKey(base)))
         return err("unresolved-reference", `unresolved reference \`#${base}\``);
-      const site = findBlockSite(children2, base);
+      const site = siteIndex(children2, true).get(nameKey(base));
       block2 = site ? site.siblings[site.index] : null;
       if (!block2)
         return err("unresolved-reference", `unresolved reference \`#${base}\``);
     }
     const doc = ref.doc;
     const rebase2 = doc === void 0 ? void 0 : (src) => src.startsWith("#") ? `${doc}${src}` : relJoinPath(relDirPath(doc), src);
-    if (defers(block2))
+    if (defers(block2) || PARSE_FAILED.has(block2))
       return true;
     const hit = projectCoord(block2, path4, rebase2);
     if (!hit.ok)
@@ -317673,17 +318249,14 @@ ${isHandDrawn ? "" : `
       ctx.diags.push({ severity: "error", code: "chart-data-not-records", message: `geml-chart: ${msg}`, line: line2 });
       return null;
     };
-    if (!Array.isArray(value2) || value2.length === 0)
-      return fail("data target is not a non-empty record array");
-    const columns = [];
-    for (let i4 = 0; i4 < value2.length; i4++) {
-      const r2 = value2[i4];
-      if (r2 === null || typeof r2 !== "object" || Array.isArray(r2))
-        return fail(`record ${i4 + 1} is not an object`);
-      for (const k3 of Object.keys(r2))
-        if (!columns.includes(k3))
-          columns.push(k3);
+    const made = relationOfRecords(ctx.recordRelations ??= /* @__PURE__ */ new Map(), value2);
+    if ("fault" in made)
+      return fail(`data target is no record array: ${made.fault}`);
+    if (made.diag) {
+      ctx.diags.push({ ...made.diag, line: line2 });
+      return null;
     }
+    const records = value2;
     const typeAttr = String(attrs["type"] ?? "");
     const uses = USES[typeAttr] ?? /* @__PURE__ */ new Set(["x", "y"]);
     const channels2 = [];
@@ -317696,22 +318269,14 @@ ${isHandDrawn ? "" : `
           channels2.push(name);
     }
     for (const col of channels2) {
-      for (let i4 = 0; i4 < value2.length; i4++) {
-        const v3 = value2[i4][col];
-        if (v3 === void 0 || v3 === null || typeof v3 === "object") {
+      for (let i4 = 0; i4 < records.length; i4++) {
+        const v3 = Object.hasOwn(records[i4], col) ? records[i4][col] : void 0;
+        if (v3 === void 0 || v3 !== null && typeof v3 === "object") {
           return fail(`column \`${col}\` is missing or non-scalar in record ${i4 + 1}`);
         }
       }
     }
-    const rows = value2.map((r2) => columns.map((c3) => {
-      const v3 = r2[c3];
-      const text4 = v3 === void 0 ? "" : typeof v3 === "object" ? JSON.stringify(v3) : String(v3);
-      const cell = { text: text4, inlines: text4 === "" ? [] : [{ type: "text", value: text4 }] };
-      if (typeof v3 === "number" && Number.isFinite(v3))
-        cell.value = v3;
-      return cell;
-    }));
-    return { header: true, columns, align: columns.map(() => void 0), rows };
+    return made.model;
   }
   function resolveCharts(ctx, opts) {
     for (const { block: block2, line: line2 } of ctx.charts ?? []) {
@@ -317732,6 +318297,8 @@ ${isHandDrawn ? "" : `
             continue;
           table = projected;
         }
+        if (!table && ctx.dataFailed?.has(nameKey(id38)))
+          continue;
         if (!table && ctx.dataSrcPending?.has(id38)) {
           continue;
         }
@@ -317776,12 +318343,20 @@ ${isHandDrawn ? "" : `
           ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `geml-chart: data target \`${ref}\` not checked (no document resolver)`, line: line2 });
           continue;
         }
-        const text4 = opts.resolveDoc(docPath);
-        if (text4 === null) {
-          ctx.diags.push({ severity: "error", code: "unresolvable-document", message: `geml-chart: cannot resolve document \`${docPath}\``, line: line2 });
-          continue;
+        const remotes = ctx.chartRemotes ??= /* @__PURE__ */ new Map();
+        const remoteKey = `${docPath}\0${nameKey(id38)}`;
+        let remote;
+        if (remotes.has(remoteKey))
+          remote = remotes.get(remoteKey);
+        else {
+          const text4 = opts.resolveDoc(docPath);
+          if (text4 === null) {
+            ctx.diags.push({ severity: "error", code: "unresolvable-document", message: `geml-chart: cannot resolve document \`${docPath}\``, line: line2 });
+            continue;
+          }
+          remote = tableFromDocument(text4, id38);
+          remotes.set(remoteKey, remote);
         }
-        const remote = tableFromDocument(text4, id38);
         if (remote === null) {
           ctx.diags.push({ severity: "error", code: "unresolved-cross-document-reference", message: `geml-chart: unresolved reference \`${ref}\``, line: line2 });
           continue;
@@ -317810,7 +318385,7 @@ ${isHandDrawn ? "" : `
     }
   }
   function parse(source, opts = {}) {
-    const lines = normalizeSource(source).split("\n");
+    const lines = documentLines(source);
     const diags = [];
     const definedAt = /* @__PURE__ */ new Map();
     const meta3 = collectMeta(lines, diags, definedAt, opts.markdown);
@@ -317826,6 +318401,8 @@ ${isHandDrawn ? "" : `
       }
     }
     const ctx = { diags, ids: /* @__PURE__ */ new Map(), refs: [], meta: meta3, vocab: opts.vocab ?? vocabularyFor(meta3), resolveDoc: opts.resolveDoc, readers: opts.readers, markdown: opts.markdown === true };
+    if (opts._borrowed !== void 0)
+      ctx.budget = opts._borrowed;
     if (opts.vocab === void 0) {
       const declaredNames = declaredVocabularies(meta3);
       for (const [k3] of meta3) {
@@ -317844,8 +318421,8 @@ ${isHandDrawn ? "" : `
     const children2 = scanBlocks(lines, 0, ctx);
     ctx.runIds = new Set([...proseRunTargets(children2).keys()].map(nameKey));
     resolveTableSources(ctx, opts);
-    resolveViewSources(ctx, opts);
     resolveDataSources(ctx, opts);
+    resolveViewSources(ctx, opts);
     resolveCodeSources(ctx, opts);
     resolveCharts(ctx, opts);
     checkReservedMetaId(children2, ctx);
@@ -318096,27 +318673,20 @@ ${isHandDrawn ? "" : `
     return null;
   }
   function findDeclaredTarget(blocks2, id38) {
-    for (let i4 = 0; i4 < blocks2.length; i4++) {
-      const b3 = blocks2[i4];
-      if (b3.kind === "heading" && b3.id !== void 0 && nameKey(b3.id) === nameKey(id38)) {
-        const out = [b3];
-        for (let j3 = i4 + 1; j3 < blocks2.length; j3++) {
-          const next3 = blocks2[j3];
-          if (next3.kind === "heading" && next3.level <= b3.level)
-            break;
-          out.push(next3);
-        }
-        return out;
-      }
-      if (b3.kind === "block" && b3.id !== void 0 && nameKey(b3.id) === nameKey(id38))
-        return [b3];
-      if (b3.kind === "block" && b3.children) {
-        const inner2 = findDeclaredTarget(b3.children, id38);
-        if (inner2 !== null)
-          return inner2;
-      }
+    const site = siteIndex(blocks2, false).get(nameKey(id38));
+    if (site === void 0)
+      return null;
+    const b3 = site.siblings[site.index];
+    if (b3.kind !== "heading")
+      return [b3];
+    const out = [b3];
+    for (let j3 = site.index + 1; j3 < site.siblings.length; j3++) {
+      const next3 = site.siblings[j3];
+      if (next3.kind === "heading" && next3.level <= b3.level)
+        break;
+      out.push(next3);
     }
-    return null;
+    return out;
   }
   function proseRunTargets(blocks2) {
     const out = /* @__PURE__ */ new Map();
@@ -318236,18 +318806,33 @@ ${isHandDrawn ? "" : `
   function narrowToHead(span, source, o2 = {}) {
     return { start: span.start, end: span.start + headLines(source, span.start, o2) };
   }
+  function foldedHead(lines, start2) {
+    const first4 = stripEol(lines[start2] ?? "");
+    if (!(first4.endsWith("\\") && (first4.startsWith("===") || first4.startsWith("#"))))
+      return { line: first4, consumed: 1 };
+    const run6 = [first4];
+    for (let k3 = start2 + 1; k3 < lines.length; k3++) {
+      const next3 = stripEol(lines[k3]);
+      run6.push(next3);
+      if (!trimWhiteSpace(next3).endsWith("\\"))
+        break;
+    }
+    return foldFence(run6, 0);
+  }
   var lastHeads = null;
   function headLines(source, start2, o2) {
-    if (source === void 0 || o2.markdown !== true)
+    if (source === void 0)
       return 1;
-    if (lastHeads?.source !== source) {
-      lastHeads = { source, setext: structureFor(normalizeSource(source).split("\n"), true, (t4) => REGISTRY.has(t4)).setext };
-    }
-    const st2 = lastHeads.setext.get(start2);
+    if (lastHeads?.source !== source)
+      lastHeads = { source };
+    if (o2.markdown !== true)
+      return foldedHead(lastHeads.lines ??= source.split("\n"), start2).consumed;
+    const setext = lastHeads.setext ??= structureFor(normalizeSource(source).split("\n"), true, (t4) => REGISTRY.has(t4)).setext;
+    const st2 = setext.get(start2);
     return st2 === void 0 ? 1 : st2.end - start2;
   }
   function closeFenceLine(lines, span) {
-    const open2 = FENCE_OPEN.exec(stripEol(lines[span.start] ?? ""));
+    const open2 = FENCE_OPEN.exec(foldedHead(lines, span.start).line);
     if (!open2)
       return null;
     const lastText = trimSpaceTabEnd(stripEol(lines[span.end - 1] ?? ""));
@@ -318277,28 +318862,33 @@ ${isHandDrawn ? "" : `
     const s2 = part === "head" ? narrowToHead(span, source, o2) : part === "body" ? narrowToBody(lines, span, source, o2) : part === "intro" ? narrowToIntro(source, span, o2) : span;
     return lines.slice(s2.start, s2.end).join("");
   }
-  function findBlockSite(blocks2, id38) {
-    const key = nameKey(id38);
-    for (let i4 = 0; i4 < blocks2.length; i4++) {
-      const b3 = blocks2[i4];
-      if ((b3.kind === "heading" || b3.kind === "block") && b3.id !== void 0 && nameKey(b3.id) === key)
-        return { siblings: blocks2, index: i4 };
-      if (b3.kind === "block" && b3.children) {
-        const hit = findBlockSite(b3.children, id38);
-        if (hit)
-          return hit;
-      }
-      if (b3.kind === "list") {
-        for (const it of b3.items) {
-          if (it.children) {
-            const hit = findBlockSite(it.children, id38);
-            if (hit)
-              return hit;
+  var SITE_INDEX = [/* @__PURE__ */ new WeakMap(), /* @__PURE__ */ new WeakMap()];
+  function siteIndex(blocks2, lists) {
+    const cache4 = SITE_INDEX[lists ? 1 : 0];
+    let index = cache4.get(blocks2);
+    if (index === void 0) {
+      const made = /* @__PURE__ */ new Map();
+      (function walk2(bs) {
+        for (let i4 = 0; i4 < bs.length; i4++) {
+          const b3 = bs[i4];
+          if ((b3.kind === "heading" || b3.kind === "block") && b3.id !== void 0) {
+            const key = nameKey(b3.id);
+            if (!made.has(key))
+              made.set(key, { siblings: bs, index: i4 });
+          }
+          if (b3.kind === "block" && b3.children)
+            walk2(b3.children);
+          if (lists && b3.kind === "list") {
+            for (const it of b3.items)
+              if (it.children)
+                walk2(it.children);
           }
         }
-      }
+      })(blocks2);
+      index = made;
+      cache4.set(blocks2, index);
     }
-    return void 0;
+    return index;
   }
   var PARSER_VERSION = (() => {
     let dir2;
@@ -318542,14 +319132,20 @@ ${isHandDrawn ? "" : `
       w4 += CJK.test(ch2) ? size5 : size5 * (mono ? 0.62 : 0.56);
     return w4;
   }
-  var clip2 = (s2, max10 = LABEL_MAX) => s2.length > max10 ? `${s2.slice(0, max10 - 1)}\u2026` : s2;
+  var clip2 = (s2, max10 = LABEL_MAX) => {
+    if (s2.length <= max10)
+      return s2;
+    const cut2 = s2.slice(0, max10 - 1);
+    return `${/[\ud800-\udbff]$/.test(cut2) ? cut2.slice(0, -1) : cut2}\u2026`;
+  };
   function wrapLabel(label) {
     if (label.length <= PILL_CHARS)
       return [label];
-    const cut = Math.max(label.lastIndexOf(", ", PILL_CHARS), label.lastIndexOf(" ", PILL_CHARS));
-    const at3 = cut > 6 ? cut : PILL_CHARS;
-    const first4 = label.slice(0, at3).replace(/,\s*$/, "");
-    const rest = label.slice(at3).replace(/^[,\s]+/, "");
+    const cut2 = Math.max(label.lastIndexOf(", ", PILL_CHARS), label.lastIndexOf(" ", PILL_CHARS));
+    const at3 = cut2 > 6 ? cut2 : PILL_CHARS;
+    const split = /[\ud800-\udbff]/.test(label[at3 - 1] ?? "") ? at3 - 1 : at3;
+    const first4 = label.slice(0, split).replace(/,\s*$/, "");
+    const rest = label.slice(split).replace(/^[,\s]+/, "");
     return [first4, clip2(rest, PILL_CHARS)];
   }
   function ranksOf(model) {
@@ -318864,7 +319460,7 @@ ${isHandDrawn ? "" : `
     return `<svg class="geml-statechart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L3.width} ${L3.height}" width="100%" style="max-width:${L3.width}px;height:auto;display:block;margin:0 auto" role="img" aria-label="${escAttr2(label)}">${out.join("")}</svg>`;
   }
   function statechartSvgDataUrl(svg2) {
-    return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg2)}`;
+    return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg2.replace(new RegExp("\\p{Cs}", "gu"), "\uFFFD"))}`;
   }
 
   // src/render.js
@@ -319474,6 +320070,10 @@ ${isHandDrawn ? "" : `
     }
     return true;
   }
+  function dataFormatOf(src) {
+    const ext = /\.([a-z0-9]+)$/i.exec(src)?.[1]?.toLowerCase();
+    return ext === "jsonl" || ext === "csv" || ext === "tsv" ? ext : "json";
+  }
   function parsesAsData(text4, fmt4) {
     const body = (text4 || "").replace(/^﻿/, "");
     if (fmt4 === "json") {
@@ -319494,6 +320094,7 @@ ${isHandDrawn ? "" : `
         return false;
       }
     }
+    if (fmt4 === "csv" || fmt4 === "tsv") return looksTabular(body);
     return false;
   }
   function fenceFor(base, body) {
@@ -319503,6 +320104,10 @@ ${isHandDrawn ? "" : `
       if (/^=+$/.test(t4) && t4.length >= n2) n2 = t4.length + 1;
     }
     return "=".repeat(n2);
+  }
+  var LABELED_CLOSE_LINE = /^={3,}[ \t]*#\S+[ \t]*$/m;
+  function holdsLabeledClose(body) {
+    return LABELED_CLOSE_LINE.test((body || "").replace(/\r\n?/g, "\n"));
   }
   async function inlineSrcTables(raw, resolveUrl, fetchText) {
     const lines = raw.replace(/\r\n?/g, "\n").split("\n");
@@ -319528,8 +320133,8 @@ ${isHandDrawn ? "" : `
         text4 = null;
       }
       const declared = findFormat(m3[3]);
-      const fmt4 = declared ?? (type3 === "data" ? /\.jsonl$/i.test(src.value) ? "jsonl" : "json" : null);
-      const usable = text4 != null && text4.trim() !== "" && (type3 === "table" || type3 === "view" ? true : parsesAsData(text4, fmt4));
+      const fmt4 = declared ?? (type3 === "data" ? dataFormatOf(src.value) : null);
+      const usable = text4 != null && text4.trim() !== "" && !holdsLabeledClose(text4) && (type3 === "table" || type3 === "view" ? true : parsesAsData(text4, fmt4));
       if (usable) {
         let s2 = src.start;
         while (s2 > 0 && /\s/.test(m3[3][s2 - 1])) s2--;

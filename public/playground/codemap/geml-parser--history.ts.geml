@@ -8,129 +8,137 @@ resolution-default = cpg
 
 # geml-parser/history.ts
 
-=== code {#loadBytes src=geml-parser/src/history.ts#L21-25 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/loadBytes()."}
+=== code {#loadBytes src=geml-parser/src/history.ts#L21-25 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/loadBytes()."}
 ===
 
-=== code {#bytesOf src=geml-parser/src/history.ts#L27-29 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/bytesOf()."}
+=== code {#bytesOf src=geml-parser/src/history.ts#L27-29 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/bytesOf()."}
 ===
 
-=== code {#writeBytes src=geml-parser/src/history.ts#L31-33 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/writeBytes()."}
+=== code {#writeBytes src=geml-parser/src/history.ts#L31-33 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/writeBytes()."}
 ===
 
-=== code {#fullHash src=geml-parser/src/history.ts#L35-37 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/fullHash()."}
+=== code {#refuseLinkedSidecar src=geml-parser/src/history.ts#L40-44 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/refuseLinkedSidecar()."}
 ===
 
-=== code {#shortOf src=geml-parser/src/history.ts#L48-50 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/shortOf()."}
+=== code {#writeSidecar src=geml-parser/src/history.ts#L46-49 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/writeSidecar()."}
 ===
 
-=== code {#makeId src=geml-parser/src/history.ts#L52-54 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/makeId()."}
+=== code {#fullHash src=geml-parser/src/history.ts#L51-53 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/fullHash()."}
 ===
 
-=== code {#stampUTC src=geml-parser/src/history.ts#L57-63 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/stampUTC()."}
+=== code {#shortOf src=geml-parser/src/history.ts#L64-66 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/shortOf()."}
 ===
 
-=== code {#locate src=geml-parser/src/history.ts#L77-99 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/locate()."}
+=== code {#makeId src=geml-parser/src/history.ts#L68-70 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/makeId()."}
 ===
 
-=== code {#attrs src=geml-parser/src/history.ts#L108-137 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/attrs()."}
+=== code {#stampUTC src=geml-parser/src/history.ts#L73-79 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/stampUTC()."}
 ===
 
-=== code {#attr src=geml-parser/src/history.ts#L138-140 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/attr()."}
+=== code {#locate src=geml-parser/src/history.ts#L93-115 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/locate()."}
 ===
 
-=== code {#quoteAttr src=geml-parser/src/history.ts#L144-144 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/quoteAttr."}
+=== code {#attrs src=geml-parser/src/history.ts#L124-153 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/attrs()."}
 ===
 
-=== code {#fenceFor src=geml-parser/src/history.ts#L146-153 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/fenceFor()."}
+=== code {#attr src=geml-parser/src/history.ts#L154-156 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/attr()."}
 ===
 
-=== code {#sha8 src=geml-parser/src/history.ts#L174-176 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/sha8()."}
+=== code {#quoteAttr src=geml-parser/src/history.ts#L160-160 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/quoteAttr."}
 ===
 
-=== code {#tile src=geml-parser/src/history.ts#L184-221 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/tile()."}
+=== code {#fenceFor src=geml-parser/src/history.ts#L162-169 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/fenceFor()."}
 ===
 
-=== code {#keyedUnits src=geml-parser/src/history.ts#L229-246 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/keyedUnits()."}
+=== code {#sha8 src=geml-parser/src/history.ts#L190-192 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/sha8()."}
 ===
 
-=== code {#locateUnit src=geml-parser/src/history.ts#L248-252 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/locateUnit()."}
+=== code {#tile src=geml-parser/src/history.ts#L200-237 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/tile()."}
 ===
 
-=== code {#parseAnchor src=geml-parser/src/history.ts#L257-262 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/parseAnchor()."}
+=== code {#keyedUnits src=geml-parser/src/history.ts#L245-262 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/keyedUnits()."}
 ===
 
-=== code {#anchorStr .leaf src=geml-parser/src/history.ts#L264-266 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/anchorStr()."}
+=== code {#locateUnit src=geml-parser/src/history.ts#L264-268 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/locateUnit()."}
 ===
 
-=== code {#parseOps src=geml-parser/src/history.ts#L268-287 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/parseOps()."}
+=== code {#parseAnchor src=geml-parser/src/history.ts#L273-278 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/parseAnchor()."}
 ===
 
-=== code {#insertAt src=geml-parser/src/history.ts#L291-296 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/insertAt()."}
+=== code {#anchorStr .leaf src=geml-parser/src/history.ts#L280-282 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/anchorStr()."}
 ===
 
-=== code {#applyReverse src=geml-parser/src/history.ts#L299-360 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/applyReverse()."}
+=== code {#parseOps src=geml-parser/src/history.ts#L284-303 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/parseOps()."}
 ===
 
-=== code {#lcsMatch src=geml-parser/src/history.ts#L382-406 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/lcsMatch()."}
+=== code {#insertAt src=geml-parser/src/history.ts#L307-312 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/insertAt()."}
 ===
 
-=== code {#diffReverse src=geml-parser/src/history.ts#L408-444 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/diffReverse()."}
+=== code {#applyReverse src=geml-parser/src/history.ts#L315-376 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/applyReverse()."}
 ===
 
-=== code {#opLine src=geml-parser/src/history.ts#L446-451 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/opLine()."}
+=== code {#lcsMatch src=geml-parser/src/history.ts#L398-422 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/lcsMatch()."}
 ===
 
-=== code {#nlNamed .leaf src=geml-parser/src/history.ts#L466-466 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/nlNamed."}
+=== code {#diffReverse src=geml-parser/src/history.ts#L424-460 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/diffReverse()."}
 ===
 
-=== code {#nlOf .leaf src=geml-parser/src/history.ts#L467-468 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/nlOf."}
+=== code {#opLine src=geml-parser/src/history.ts#L462-467 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/opLine()."}
 ===
 
-=== code {#hashMatchesRecorded src=geml-parser/src/history.ts#L469-474 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/hashMatchesRecorded()."}
+=== code {#nlNamed .leaf src=geml-parser/src/history.ts#L482-482 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/nlNamed."}
 ===
 
-=== code {#parseHistory src=geml-parser/src/history.ts#L487-529 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/parseHistory()."}
+=== code {#nlOf .leaf src=geml-parser/src/history.ts#L483-484 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/nlOf."}
 ===
 
-=== code {#chainFrom src=geml-parser/src/history.ts#L531-544 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/chainFrom()."}
+=== code {#hashMatchesRecorded src=geml-parser/src/history.ts#L485-490 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/hashMatchesRecorded()."}
 ===
 
-=== code {#reconstruct src=geml-parser/src/history.ts#L547-558 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/reconstruct()."}
+=== code {#parseHistory src=geml-parser/src/history.ts#L503-546 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/parseHistory()."}
 ===
 
-=== code {#renderHistory src=geml-parser/src/history.ts#L564-608 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/renderHistory()."}
+=== code {#chainFrom src=geml-parser/src/history.ts#L548-561 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/chainFrom()."}
 ===
 
-=== code {#save src=geml-parser/src/history.ts#L621-675 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/save()."}
+=== code {#reconstruct src=geml-parser/src/history.ts#L564-575 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/reconstruct()."}
 ===
 
-=== code {#verify src=geml-parser/src/history.ts#L679-729 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/verify()."}
+=== code {#renderHistory src=geml-parser/src/history.ts#L581-625 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/renderHistory()."}
 ===
 
-=== code {#restore src=geml-parser/src/history.ts#L733-760 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/restore()."}
+=== code {#save src=geml-parser/src/history.ts#L638-693 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/save()."}
 ===
 
-=== code {#isCurrent src=geml-parser/src/history.ts#L776-782 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/isCurrent()."}
+=== code {#verify src=geml-parser/src/history.ts#L697-747 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/verify()."}
 ===
 
-=== code {#listRevisions src=geml-parser/src/history.ts#L785-791 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/listRevisions()."}
+=== code {#restore src=geml-parser/src/history.ts#L751-778 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/restore()."}
 ===
 
-=== code {#resolveRevision src=geml-parser/src/history.ts#L806-818 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/resolveRevision()."}
+=== code {#isCurrent src=geml-parser/src/history.ts#L794-800 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/isCurrent()."}
 ===
 
-=== code {#resolveContent src=geml-parser/src/history.ts#L820-824 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/resolveContent()."}
+=== code {#listRevisions src=geml-parser/src/history.ts#L803-809 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/listRevisions()."}
 ===
 
-=== code {#checkedReconstruct src=geml-parser/src/history.ts#L830-837 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/checkedReconstruct()."}
+=== code {#resolveRevision src=geml-parser/src/history.ts#L824-836 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/resolveRevision()."}
 ===
 
-=== code {#firstChangedContent src=geml-parser/src/history.ts#L843-855 anchor="scip-typescript npm @geml/geml 1.13.1 src/`history.ts`/firstChangedContent()."}
+=== code {#resolveContent src=geml-parser/src/history.ts#L838-842 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/resolveContent()."}
+===
+
+=== code {#checkedReconstruct src=geml-parser/src/history.ts#L848-855 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/checkedReconstruct()."}
+===
+
+=== code {#firstChangedContent src=geml-parser/src/history.ts#L861-887 anchor="scip-typescript npm @geml/geml 1.14.0 src/`history.ts`/firstChangedContent()."}
 ===
 
 === table {#calls format=csv}
 from,                 to,                                    kind, confidence
 #writeBytes,          #bytesOf,                              call,
+#writeSidecar,        #refuseLinkedSidecar,                  call,
+#writeSidecar,        #writeBytes,                           call,
 #fullHash,            #bytesOf,                              call,
 #makeId,              #shortOf,                              call,
 #attr,                #attrs,                                call,
@@ -165,6 +173,7 @@ from,                 to,                                    kind, confidence
 #parseHistory,        #loadBytes,                            call,
 #parseHistory,        #locate,                               call,
 #parseHistory,        #parseOps,                             call,
+#parseHistory,        #refuseLinkedSidecar,                  call,
 #reconstruct,         #applyReverse,                         call,
 #reconstruct,         #chainFrom,                            call,
 #renderHistory,       #chainFrom,                            call,
@@ -184,9 +193,10 @@ from,                 to,                                    kind, confidence
 #save,                #nlNamed,                              call,
 #save,                #parseHistory,                         call,
 #save,                #reconstruct,                          call,
+#save,                #refuseLinkedSidecar,                  call,
 #save,                #renderHistory,                        call,
 #save,                #stampUTC,                             call,
-#save,                #writeBytes,                           call,
+#save,                #writeSidecar,                         call,
 #verify,              #applyReverse,                         call,
 #verify,              #chainFrom,                            call,
 #verify,              #fullHash,                             call,
@@ -205,7 +215,7 @@ from,                 to,                                    kind, confidence
 #restore,             #renderHistory,                        call,
 #restore,             #resolveRevision,                      call,
 #restore,             #writeBytes,                           call,
-#restore,             #writeBytes,                           call,
+#restore,             #writeSidecar,                         call,
 #isCurrent,           #fullHash,                             call,
 #isCurrent,           #loadBytes,                            call,
 #isCurrent,           #parseHistory,                         call,
@@ -217,241 +227,250 @@ from,                 to,                                    kind, confidence
 #resolveContent,      #resolveRevision,                      call,
 #checkedReconstruct,  #hashMatchesRecorded,                  call,
 #checkedReconstruct,  #reconstruct,                          call,
+#firstChangedContent, #applyReverse,                         call,
 #firstChangedContent, #chainFrom,                            call,
-#firstChangedContent, #checkedReconstruct,                   call,
+#firstChangedContent, #hashMatchesRecorded,                  call,
 #firstChangedContent, #parseHistory,                         call,
 ===
 
 === table {#called-by format=csv}
 from,                                to,                   kind, site
-#parseHistory,                       #loadBytes,           call, geml-parser/src/history.ts:488
-#save,                               #loadBytes,           call, geml-parser/src/history.ts:629
-#verify,                             #loadBytes,           call, geml-parser/src/history.ts:723
-#restore,                            #loadBytes,           call, geml-parser/src/history.ts:739
-#restore,                            #loadBytes,           call, geml-parser/src/history.ts:755
-#isCurrent,                          #loadBytes,           call, geml-parser/src/history.ts:780
+#parseHistory,                       #loadBytes,           call, geml-parser/src/history.ts:505
+#save,                               #loadBytes,           call, geml-parser/src/history.ts:647
+#verify,                             #loadBytes,           call, geml-parser/src/history.ts:741
+#restore,                            #loadBytes,           call, geml-parser/src/history.ts:757
+#restore,                            #loadBytes,           call, geml-parser/src/history.ts:773
+#isCurrent,                          #loadBytes,           call, geml-parser/src/history.ts:798
 #writeBytes,                         #bytesOf,             call, geml-parser/src/history.ts:32
-#fullHash,                           #bytesOf,             call, geml-parser/src/history.ts:36
-#save,                               #bytesOf,             call, geml-parser/src/history.ts:645
-#save,                               #bytesOf,             call, geml-parser/src/history.ts:645
-#save,                               #writeBytes,          call, geml-parser/src/history.ts:673
-#restore,                            #writeBytes,          call, geml-parser/src/history.ts:756
-#restore,                            #writeBytes,          call, geml-parser/src/history.ts:757
-#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:471
-#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:472
-#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:473
-#save,                               #fullHash,            call, geml-parser/src/history.ts:630
-#verify,                             #fullHash,            call, geml-parser/src/history.ts:713
-#verify,                             #fullHash,            call, geml-parser/src/history.ts:724
-#restore,                            #fullHash,            call, geml-parser/src/history.ts:740
-#isCurrent,                          #fullHash,            call, geml-parser/src/history.ts:781
-#makeId,                             #shortOf,             call, geml-parser/src/history.ts:53
-#save,                               #makeId,              call, geml-parser/src/history.ts:632
-#save,                               #stampUTC,            call, geml-parser/src/history.ts:631
-#parseHistory,                       #locate,              call, geml-parser/src/history.ts:490
-#attr,                               #attrs,               call, geml-parser/src/history.ts:139
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:507
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:511
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:515
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:516
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:517
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:518
-#parseHistory,                       #attr,                call, geml-parser/src/history.ts:519
-#renderHistory,                      #quoteAttr,           call, geml-parser/src/history.ts:592
-#renderHistory,                      #quoteAttr,           call, geml-parser/src/history.ts:593
-#renderHistory,                      #fenceFor,            call, geml-parser/src/history.ts:582
-#renderHistory,                      #fenceFor,            call, geml-parser/src/history.ts:602
-#keyedUnits,                         #sha8,                call, geml-parser/src/history.ts:233
-#keyedUnits,                         #tile,                call, geml-parser/src/history.ts:236
-#locateUnit,                         #keyedUnits,          call, geml-parser/src/history.ts:249
-#applyReverse,                       #keyedUnits,          call, geml-parser/src/history.ts:315
-#diffReverse,                        #keyedUnits,          call, geml-parser/src/history.ts:411
-#diffReverse,                        #keyedUnits,          call, geml-parser/src/history.ts:412
-#insertAt,                           #locateUnit,          call, geml-parser/src/history.ts:294
-#applyReverse,                       #locateUnit,          call, geml-parser/src/history.ts:353
-#parseOps,                           #parseAnchor,         call, geml-parser/src/history.ts:279
-#parseOps,                           #parseAnchor,         call, geml-parser/src/history.ts:281
-#opLine,                             #anchorStr,           call, geml-parser/src/history.ts:449
-#opLine,                             #anchorStr,           call, geml-parser/src/history.ts:450
-#parseHistory,                       #parseOps,            call, geml-parser/src/history.ts:520
-#applyReverse,                       #insertAt,            call, geml-parser/src/history.ts:351
-#applyReverse,                       #insertAt,            call, geml-parser/src/history.ts:356
-#reconstruct,                        #applyReverse,        call, geml-parser/src/history.ts:556
-#save,                               #applyReverse,        call, geml-parser/src/history.ts:644
-#verify,                             #applyReverse,        call, geml-parser/src/history.ts:708
-#diffReverse,                        #lcsMatch,            call, geml-parser/src/history.ts:415
-#save,                               #diffReverse,         call, geml-parser/src/history.ts:640
-#renderHistory,                      #opLine,              call, geml-parser/src/history.ts:597
-#save,                               #nlNamed,             call, geml-parser/src/history.ts:660
-#save,                               #nlNamed,             call, geml-parser/src/history.ts:668
-#hashMatchesRecorded,                #nlOf,                call, geml-parser/src/history.ts:470
-#verify,                             #nlOf,                call, geml-parser/src/history.ts:713
-#verify,                             #hashMatchesRecorded, call, geml-parser/src/history.ts:712
-#checkedReconstruct,                 #hashMatchesRecorded, call, geml-parser/src/history.ts:833
-#save,                               #parseHistory,        call, geml-parser/src/history.ts:637
-#verify,                             #parseHistory,        call, geml-parser/src/history.ts:682
-#restore,                            #parseHistory,        call, geml-parser/src/history.ts:734
-#isCurrent,                          #parseHistory,        call, geml-parser/src/history.ts:777
-#listRevisions,                      #parseHistory,        call, geml-parser/src/history.ts:786
-#resolveContent,                     #parseHistory,        call, geml-parser/src/history.ts:821
-#firstChangedContent,                #parseHistory,        call, geml-parser/src/history.ts:848
-#reconstruct,                        #chainFrom,           call, geml-parser/src/history.ts:548
-#renderHistory,                      #chainFrom,           call, geml-parser/src/history.ts:565
-#verify,                             #chainFrom,           call, geml-parser/src/history.ts:686
-#restore,                            #chainFrom,           call, geml-parser/src/history.ts:747
-#listRevisions,                      #chainFrom,           call, geml-parser/src/history.ts:787
-#resolveRevision,                    #chainFrom,           call, geml-parser/src/history.ts:809
-#firstChangedContent,                #chainFrom,           call, geml-parser/src/history.ts:849
-#save,                               #reconstruct,         call, geml-parser/src/history.ts:639
-#verify,                             #reconstruct,         call, geml-parser/src/history.ts:710
-#restore,                            #reconstruct,         call, geml-parser/src/history.ts:736
-#checkedReconstruct,                 #reconstruct,         call, geml-parser/src/history.ts:831
-#save,                               #renderHistory,       call, geml-parser/src/history.ts:673
-#restore,                            #renderHistory,       call, geml-parser/src/history.ts:757
-geml-parser--cli.ts.geml#runHistory, #save,                call, geml-parser/src/cli.ts:1059
+#fullHash,                           #bytesOf,             call, geml-parser/src/history.ts:52
+#save,                               #bytesOf,             call, geml-parser/src/history.ts:663
+#save,                               #bytesOf,             call, geml-parser/src/history.ts:663
+#writeSidecar,                       #writeBytes,          call, geml-parser/src/history.ts:48
+#restore,                            #writeBytes,          call, geml-parser/src/history.ts:774
+#writeSidecar,                       #refuseLinkedSidecar, call, geml-parser/src/history.ts:47
+#parseHistory,                       #refuseLinkedSidecar, call, geml-parser/src/history.ts:504
+#save,                               #refuseLinkedSidecar, call, geml-parser/src/history.ts:646
+#save,                               #writeSidecar,        call, geml-parser/src/history.ts:691
+#restore,                            #writeSidecar,        call, geml-parser/src/history.ts:775
+#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:487
+#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:488
+#hashMatchesRecorded,                #fullHash,            call, geml-parser/src/history.ts:489
+#save,                               #fullHash,            call, geml-parser/src/history.ts:648
+#verify,                             #fullHash,            call, geml-parser/src/history.ts:731
+#verify,                             #fullHash,            call, geml-parser/src/history.ts:742
+#restore,                            #fullHash,            call, geml-parser/src/history.ts:758
+#isCurrent,                          #fullHash,            call, geml-parser/src/history.ts:799
+#makeId,                             #shortOf,             call, geml-parser/src/history.ts:69
+#save,                               #makeId,              call, geml-parser/src/history.ts:650
+#save,                               #stampUTC,            call, geml-parser/src/history.ts:649
+#parseHistory,                       #locate,              call, geml-parser/src/history.ts:507
+#attr,                               #attrs,               call, geml-parser/src/history.ts:155
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:524
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:528
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:532
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:533
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:534
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:535
+#parseHistory,                       #attr,                call, geml-parser/src/history.ts:536
+#renderHistory,                      #quoteAttr,           call, geml-parser/src/history.ts:609
+#renderHistory,                      #quoteAttr,           call, geml-parser/src/history.ts:610
+#renderHistory,                      #fenceFor,            call, geml-parser/src/history.ts:599
+#renderHistory,                      #fenceFor,            call, geml-parser/src/history.ts:619
+#keyedUnits,                         #sha8,                call, geml-parser/src/history.ts:249
+#keyedUnits,                         #tile,                call, geml-parser/src/history.ts:252
+#locateUnit,                         #keyedUnits,          call, geml-parser/src/history.ts:265
+#applyReverse,                       #keyedUnits,          call, geml-parser/src/history.ts:331
+#diffReverse,                        #keyedUnits,          call, geml-parser/src/history.ts:427
+#diffReverse,                        #keyedUnits,          call, geml-parser/src/history.ts:428
+#insertAt,                           #locateUnit,          call, geml-parser/src/history.ts:310
+#applyReverse,                       #locateUnit,          call, geml-parser/src/history.ts:369
+#parseOps,                           #parseAnchor,         call, geml-parser/src/history.ts:295
+#parseOps,                           #parseAnchor,         call, geml-parser/src/history.ts:297
+#opLine,                             #anchorStr,           call, geml-parser/src/history.ts:465
+#opLine,                             #anchorStr,           call, geml-parser/src/history.ts:466
+#parseHistory,                       #parseOps,            call, geml-parser/src/history.ts:537
+#applyReverse,                       #insertAt,            call, geml-parser/src/history.ts:367
+#applyReverse,                       #insertAt,            call, geml-parser/src/history.ts:372
+#reconstruct,                        #applyReverse,        call, geml-parser/src/history.ts:573
+#save,                               #applyReverse,        call, geml-parser/src/history.ts:662
+#verify,                             #applyReverse,        call, geml-parser/src/history.ts:726
+#firstChangedContent,                #applyReverse,        call, geml-parser/src/history.ts:878
+#diffReverse,                        #lcsMatch,            call, geml-parser/src/history.ts:431
+#save,                               #diffReverse,         call, geml-parser/src/history.ts:658
+#renderHistory,                      #opLine,              call, geml-parser/src/history.ts:614
+#save,                               #nlNamed,             call, geml-parser/src/history.ts:678
+#save,                               #nlNamed,             call, geml-parser/src/history.ts:686
+#hashMatchesRecorded,                #nlOf,                call, geml-parser/src/history.ts:486
+#verify,                             #nlOf,                call, geml-parser/src/history.ts:731
+#verify,                             #hashMatchesRecorded, call, geml-parser/src/history.ts:730
+#checkedReconstruct,                 #hashMatchesRecorded, call, geml-parser/src/history.ts:851
+#firstChangedContent,                #hashMatchesRecorded, call, geml-parser/src/history.ts:880
+#save,                               #parseHistory,        call, geml-parser/src/history.ts:655
+#verify,                             #parseHistory,        call, geml-parser/src/history.ts:700
+#restore,                            #parseHistory,        call, geml-parser/src/history.ts:752
+#isCurrent,                          #parseHistory,        call, geml-parser/src/history.ts:795
+#listRevisions,                      #parseHistory,        call, geml-parser/src/history.ts:804
+#resolveContent,                     #parseHistory,        call, geml-parser/src/history.ts:839
+#firstChangedContent,                #parseHistory,        call, geml-parser/src/history.ts:866
+#reconstruct,                        #chainFrom,           call, geml-parser/src/history.ts:565
+#renderHistory,                      #chainFrom,           call, geml-parser/src/history.ts:582
+#verify,                             #chainFrom,           call, geml-parser/src/history.ts:704
+#restore,                            #chainFrom,           call, geml-parser/src/history.ts:765
+#listRevisions,                      #chainFrom,           call, geml-parser/src/history.ts:805
+#resolveRevision,                    #chainFrom,           call, geml-parser/src/history.ts:827
+#firstChangedContent,                #chainFrom,           call, geml-parser/src/history.ts:871
+#save,                               #reconstruct,         call, geml-parser/src/history.ts:657
+#verify,                             #reconstruct,         call, geml-parser/src/history.ts:728
+#restore,                            #reconstruct,         call, geml-parser/src/history.ts:754
+#checkedReconstruct,                 #reconstruct,         call, geml-parser/src/history.ts:849
+#save,                               #renderHistory,       call, geml-parser/src/history.ts:691
+#restore,                            #renderHistory,       call, geml-parser/src/history.ts:775
+geml-parser--cli.ts.geml#runHistory, #save,                call, geml-parser/src/cli.ts:1060
 geml-parser--mcp.ts.geml#snapshot,   #save,                call, geml-parser/src/mcp.ts:148
-geml-parser--cli.ts.geml#runHistory, #verify,              call, geml-parser/src/cli.ts:1126
-geml-parser--cli.ts.geml#runHistory, #restore,             call, geml-parser/src/cli.ts:1123
-geml-parser--cli.ts.geml#runHistory, #isCurrent,           call, geml-parser/src/cli.ts:1055
+geml-parser--cli.ts.geml#runHistory, #verify,              call, geml-parser/src/cli.ts:1127
+geml-parser--cli.ts.geml#runHistory, #restore,             call, geml-parser/src/cli.ts:1124
+geml-parser--cli.ts.geml#runHistory, #isCurrent,           call, geml-parser/src/cli.ts:1056
 geml-parser--mcp.ts.geml#snapshot,   #isCurrent,           call, geml-parser/src/mcp.ts:147
-geml-parser--cli.ts.geml#runHistory, #listRevisions,       call, geml-parser/src/cli.ts:1056
-geml-parser--cli.ts.geml#runHistory, #listRevisions,       call, geml-parser/src/cli.ts:1079
-#restore,                            #resolveRevision,     call, geml-parser/src/history.ts:735
-#resolveContent,                     #resolveRevision,     call, geml-parser/src/history.ts:822
-geml-parser--cli.ts.geml#runHistory, #resolveContent,      call, geml-parser/src/cli.ts:1092
-geml-parser--cli.ts.geml#runRename,  #resolveContent,      call, geml-parser/src/cli.ts:1545
-geml-parser--cli.ts.geml#runRevert,  #resolveContent,      call, geml-parser/src/cli.ts:1587
-#resolveContent,                     #checkedReconstruct,  call, geml-parser/src/history.ts:823
-#firstChangedContent,                #checkedReconstruct,  call, geml-parser/src/history.ts:850
-geml-parser--cli.ts.geml#runRevert,  #firstChangedContent, call, geml-parser/src/cli.ts:1588
+geml-parser--cli.ts.geml#runHistory, #listRevisions,       call, geml-parser/src/cli.ts:1057
+geml-parser--cli.ts.geml#runHistory, #listRevisions,       call, geml-parser/src/cli.ts:1080
+#restore,                            #resolveRevision,     call, geml-parser/src/history.ts:753
+#resolveContent,                     #resolveRevision,     call, geml-parser/src/history.ts:840
+geml-parser--cli.ts.geml#runHistory, #resolveContent,      call, geml-parser/src/cli.ts:1093
+geml-parser--cli.ts.geml#runRename,  #resolveContent,      call, geml-parser/src/cli.ts:1546
+geml-parser--cli.ts.geml#runRevert,  #resolveContent,      call, geml-parser/src/cli.ts:1588
+#resolveContent,                     #checkedReconstruct,  call, geml-parser/src/history.ts:841
+geml-parser--cli.ts.geml#runRevert,  #firstChangedContent, call, geml-parser/src/cli.ts:1589
 ===
 
 === table {#unresolved format=csv hidden}
-from,                to
-#loadBytes,          Buffer.includes
-#loadBytes,          Buffer.toString
-#loadBytes,          String.replace
-#loadBytes,          readFileSync
-#bytesOf,            BufferConstructor.from
-#bytesOf,            String.replace
-#writeBytes,         writeFileSync
-#fullHash,           Hash.digest
-#fullHash,           Hash.update
-#fullHash,           createHash
-#shortOf,            String.replace
-#shortOf,            String.slice
-#stampUTC,           Date.getUTCDate
-#stampUTC,           Date.getUTCFullYear
-#stampUTC,           Date.getUTCHours
-#stampUTC,           Date.getUTCMinutes
-#stampUTC,           Date.getUTCMonth
-#stampUTC,           Date.getUTCSeconds
-#stampUTC,           String.padStart
-#locate,             Array.push
-#locate,             Math.min
-#locate,             RegExp.exec
-#locate,             RegExp.test
-#locate,             String.trimEnd
-#attrs,              Map.set
-#attrs,              RegExp.test
-#attrs,              String.indexOf
-#attr,               Map.get
-#quoteAttr,          String.replace
-#fenceFor,           Math.max
-#fenceFor,           RegExp.exec
-#fenceFor,           String.repeat
-#fenceFor,           String.split
-#sha8,               BufferConstructor.from
-#sha8,               Hash.digest
-#sha8,               Hash.update
-#sha8,               String.slice
-#sha8,               createHash
-#tile,               Array.push
-#tile,               RegExp.exec
-#tile,               RegExp.test
-#tile,               String.trim
-#tile,               String.trimEnd
-#keyedUnits,         Array.join
-#keyedUnits,         Array.map
-#keyedUnits,         Array.slice
-#keyedUnits,         Map.get
-#keyedUnits,         Map.set
-#locateUnit,         Array.find
-#parseAnchor,        RegExp.exec
-#parseOps,           Array.push
-#parseOps,           RegExp.exec
-#parseOps,           String.split
-#parseOps,           String.trim
-#insertAt,           Array.push
-#insertAt,           Array.splice
-#applyReverse,       Array.join
-#applyReverse,       Array.map
-#applyReverse,       Array.push
-#applyReverse,       Array.slice
-#applyReverse,       Array.sort
-#applyReverse,       Array.splice
-#applyReverse,       Map.get
-#applyReverse,       String.split
-#lcsMatch,           Array.fill
-#lcsMatch,           Array.push
-#lcsMatch,           Map.get
-#lcsMatch,           Map.set
-#diffReverse,        Array.fill
-#diffReverse,        Array.join
-#diffReverse,        Array.map
-#diffReverse,        Array.push
-#diffReverse,        Array.slice
-#diffReverse,        String.split
-#parseHistory,       Array.join
-#parseHistory,       Array.push
-#parseHistory,       Array.slice
-#parseHistory,       Map.has
-#parseHistory,       Map.set
-#parseHistory,       String.matchAll
-#parseHistory,       String.split
-#chainFrom,          Array.push
-#chainFrom,          Map.get
-#chainFrom,          Set.add
-#chainFrom,          Set.has
-#reconstruct,        Array.findIndex
-#reconstruct,        Map.get
-#reconstruct,        Map.has
-#renderHistory,      Array.filter
-#renderHistory,      Array.join
-#renderHistory,      Array.map
-#renderHistory,      Array.push
-#renderHistory,      Map.get
-#renderHistory,      Map.has
-#save,               Array.map
-#save,               Buffer.compare
-#save,               Map.delete
-#save,               Map.get
-#save,               Map.keys
-#save,               Map.set
-#save,               Math.max
-#save,               RegExp.exec
-#save,               RegExp.test
-#save,               String.replace
-#save,               existsSync
-#verify,             Array.push
-#verify,             Map.get
-#verify,             Map.has
-#verify,             existsSync
-#restore,            Map.clear
-#restore,            Map.delete
-#restore,            Map.get
-#restore,            Map.set
-#restore,            Set.add
-#restore,            Set.has
-#restore,            String.replace
-#restore,            existsSync
-#isCurrent,          Map.get
-#listRevisions,      Array.map
-#resolveRevision,    Array.filter
-#resolveRevision,    Map.keys
-#resolveRevision,    Math.abs
-#resolveRevision,    RegExp.exec
-#resolveRevision,    String.endsWith
-#resolveRevision,    String.startsWith
-#checkedReconstruct, Map.get
+from,                 to
+#loadBytes,           Buffer.includes
+#loadBytes,           Buffer.toString
+#loadBytes,           String.replace
+#loadBytes,           readFileSync
+#bytesOf,             BufferConstructor.from
+#bytesOf,             String.replace
+#writeBytes,          writeFileSync
+#refuseLinkedSidecar, StatsBase.isSymbolicLink
+#refuseLinkedSidecar, lstatSync
+#fullHash,            Hash.digest
+#fullHash,            Hash.update
+#fullHash,            createHash
+#shortOf,             String.replace
+#shortOf,             String.slice
+#stampUTC,            Date.getUTCDate
+#stampUTC,            Date.getUTCFullYear
+#stampUTC,            Date.getUTCHours
+#stampUTC,            Date.getUTCMinutes
+#stampUTC,            Date.getUTCMonth
+#stampUTC,            Date.getUTCSeconds
+#stampUTC,            String.padStart
+#locate,              Array.push
+#locate,              Math.min
+#locate,              RegExp.exec
+#locate,              RegExp.test
+#locate,              String.trimEnd
+#attrs,               Map.set
+#attrs,               RegExp.test
+#attrs,               String.indexOf
+#attr,                Map.get
+#quoteAttr,           String.replace
+#fenceFor,            Math.max
+#fenceFor,            RegExp.exec
+#fenceFor,            String.repeat
+#fenceFor,            String.split
+#sha8,                BufferConstructor.from
+#sha8,                Hash.digest
+#sha8,                Hash.update
+#sha8,                String.slice
+#sha8,                createHash
+#tile,                Array.push
+#tile,                RegExp.exec
+#tile,                RegExp.test
+#tile,                String.trim
+#tile,                String.trimEnd
+#keyedUnits,          Array.join
+#keyedUnits,          Array.map
+#keyedUnits,          Array.slice
+#keyedUnits,          Map.get
+#keyedUnits,          Map.set
+#locateUnit,          Array.find
+#parseAnchor,         RegExp.exec
+#parseOps,            Array.push
+#parseOps,            RegExp.exec
+#parseOps,            String.split
+#parseOps,            String.trim
+#insertAt,            Array.push
+#insertAt,            Array.splice
+#applyReverse,        Array.join
+#applyReverse,        Array.map
+#applyReverse,        Array.push
+#applyReverse,        Array.slice
+#applyReverse,        Array.sort
+#applyReverse,        Array.splice
+#applyReverse,        Map.get
+#applyReverse,        String.split
+#lcsMatch,            Array.fill
+#lcsMatch,            Array.push
+#lcsMatch,            Map.get
+#lcsMatch,            Map.set
+#diffReverse,         Array.fill
+#diffReverse,         Array.join
+#diffReverse,         Array.map
+#diffReverse,         Array.push
+#diffReverse,         Array.slice
+#diffReverse,         String.split
+#parseHistory,        Array.join
+#parseHistory,        Array.push
+#parseHistory,        Array.slice
+#parseHistory,        Map.has
+#parseHistory,        Map.set
+#parseHistory,        String.matchAll
+#parseHistory,        String.split
+#chainFrom,           Array.push
+#chainFrom,           Map.get
+#chainFrom,           Set.add
+#chainFrom,           Set.has
+#reconstruct,         Array.findIndex
+#reconstruct,         Map.get
+#reconstruct,         Map.has
+#renderHistory,       Array.filter
+#renderHistory,       Array.join
+#renderHistory,       Array.map
+#renderHistory,       Array.push
+#renderHistory,       Map.get
+#renderHistory,       Map.has
+#save,                Array.map
+#save,                Buffer.compare
+#save,                Map.delete
+#save,                Map.get
+#save,                Map.keys
+#save,                Map.set
+#save,                Math.max
+#save,                RegExp.exec
+#save,                RegExp.test
+#save,                String.replace
+#save,                existsSync
+#verify,              Array.push
+#verify,              Map.get
+#verify,              Map.has
+#verify,              existsSync
+#restore,             Map.clear
+#restore,             Map.delete
+#restore,             Map.get
+#restore,             Map.set
+#restore,             Set.add
+#restore,             Set.has
+#restore,             String.replace
+#restore,             existsSync
+#isCurrent,           Map.get
+#listRevisions,       Array.map
+#resolveRevision,     Array.filter
+#resolveRevision,     Map.keys
+#resolveRevision,     Math.abs
+#resolveRevision,     RegExp.exec
+#resolveRevision,     String.endsWith
+#resolveRevision,     String.startsWith
+#checkedReconstruct,  Map.get
+#firstChangedContent, Map.get
 ===

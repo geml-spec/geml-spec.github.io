@@ -8,148 +8,148 @@ resolution-default = cpg
 
 # geml-parser/render.ts
 
-=== code {#DiagramCtx-clsAttr .leaf name="DiagramCtx.clsAttr" src=geml-parser/src/render.ts#L53-53 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/DiagramCtx#clsAttr()."}
+=== code {#DiagramCtx-clsAttr .leaf name="DiagramCtx.clsAttr" src=geml-parser/src/render.ts#L53-53 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/DiagramCtx#clsAttr()."}
 ===
 
-=== code {#DiagramCtx-use .leaf name="DiagramCtx.use" src=geml-parser/src/render.ts#L56-56 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/DiagramCtx#use()."}
+=== code {#DiagramCtx-use .leaf name="DiagramCtx.use" src=geml-parser/src/render.ts#L56-56 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/DiagramCtx#use()."}
 ===
 
-=== code {#esc src=geml-parser/src/render.ts#L126-133 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/esc()."}
+=== code {#esc src=geml-parser/src/render.ts#L126-133 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/esc()."}
 ===
 
-=== code {#escAttr src=geml-parser/src/render.ts#L134-136 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/escAttr()."}
+=== code {#escAttr src=geml-parser/src/render.ts#L134-136 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/escAttr()."}
 ===
 
-=== code {#classAttr src=geml-parser/src/render.ts#L142-147 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/classAttr()."}
+=== code {#classAttr src=geml-parser/src/render.ts#L142-147 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/classAttr()."}
 ===
 
-=== code {#authorClasses src=geml-parser/src/render.ts#L163-163 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/authorClasses."}
+=== code {#authorClasses src=geml-parser/src/render.ts#L163-163 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/authorClasses."}
 ===
 
-=== code {#classAttrToken src=geml-parser/src/render.ts#L191-193 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/classAttrToken()."}
+=== code {#classAttrToken src=geml-parser/src/render.ts#L191-193 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/classAttrToken()."}
 ===
 
-=== code {#relJoin src=geml-parser/src/render.ts#L200-209 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/relJoin()."}
+=== code {#relJoin src=geml-parser/src/render.ts#L200-209 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/relJoin()."}
 ===
 
-=== code {#relDir src=geml-parser/src/render.ts#L211-214 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/relDir()."}
+=== code {#relDir src=geml-parser/src/render.ts#L211-214 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/relDir()."}
 ===
 
-=== code {#indexLabelsInto src=geml-parser/src/render.ts#L223-234 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/indexLabelsInto()."}
+=== code {#indexLabelsInto src=geml-parser/src/render.ts#L223-234 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/indexLabelsInto()."}
 ===
 
-=== code {#RenderCtx-budgetExhausted .leaf name="RenderCtx.budgetExhausted" src=geml-parser/src/render.ts#L268-272 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#budgetExhausted()."}
+=== code {#RenderCtx-budgetExhausted .leaf name="RenderCtx.budgetExhausted" src=geml-parser/src/render.ts#L268-272 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#budgetExhausted()."}
 ===
 
-=== code {#RenderCtx-loadChildren name="RenderCtx.loadChildren" src=geml-parser/src/render.ts#L276-285 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#loadChildren()."}
+=== code {#RenderCtx-loadChildren name="RenderCtx.loadChildren" src=geml-parser/src/render.ts#L276-285 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#loadChildren()."}
 ===
 
-=== code {#RenderCtx-new name="RenderCtx.new" src=geml-parser/src/render.ts#L302-309 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#`<constructor>`()."}
+=== code {#RenderCtx-new name="RenderCtx.new" src=geml-parser/src/render.ts#L302-309 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#`<constructor>`()."}
 ===
 
-=== code {#RenderCtx-titleHeading name="RenderCtx.titleHeading" src=geml-parser/src/render.ts#L314-316 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#titleHeading()."}
+=== code {#RenderCtx-titleHeading name="RenderCtx.titleHeading" src=geml-parser/src/render.ts#L314-316 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#titleHeading()."}
 ===
 
-=== code {#RenderCtx-indexLabels name="RenderCtx.indexLabels" src=geml-parser/src/render.ts#L319-321 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#indexLabels()."}
+=== code {#RenderCtx-indexLabels name="RenderCtx.indexLabels" src=geml-parser/src/render.ts#L319-321 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#indexLabels()."}
 ===
 
-=== code {#RenderCtx-docTitle .leaf name="RenderCtx.docTitle" src=geml-parser/src/render.ts#L323-331 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#docTitle()."}
+=== code {#RenderCtx-docTitle .leaf name="RenderCtx.docTitle" src=geml-parser/src/render.ts#L323-331 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#docTitle()."}
 ===
 
-=== code {#RenderCtx-inlines name="RenderCtx.inlines" src=geml-parser/src/render.ts#L335-337 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#inlines()."}
+=== code {#RenderCtx-inlines name="RenderCtx.inlines" src=geml-parser/src/render.ts#L335-337 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#inlines()."}
 ===
 
-=== code {#RenderCtx-inline name="RenderCtx.inline" src=geml-parser/src/render.ts#L339-383 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#inline()."}
+=== code {#RenderCtx-inline name="RenderCtx.inline" src=geml-parser/src/render.ts#L339-383 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#inline()."}
 ===
 
-=== code {#RenderCtx-transclude name="RenderCtx.transclude" src=geml-parser/src/render.ts#L388-468 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#transclude()."}
+=== code {#RenderCtx-transclude name="RenderCtx.transclude" src=geml-parser/src/render.ts#L388-468 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#transclude()."}
 ===
 
-=== code {#RenderCtx-projectInline name="RenderCtx.projectInline" src=geml-parser/src/render.ts#L475-509 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#projectInline()."}
+=== code {#RenderCtx-projectInline name="RenderCtx.projectInline" src=geml-parser/src/render.ts#L475-509 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#projectInline()."}
 ===
 
-=== code {#RenderCtx-projectFallback name="RenderCtx.projectFallback" src=geml-parser/src/render.ts#L511-518 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#projectFallback()."}
+=== code {#RenderCtx-projectFallback name="RenderCtx.projectFallback" src=geml-parser/src/render.ts#L511-518 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#projectFallback()."}
 ===
 
-=== code {#RenderCtx-get-currentDocRel .leaf name="RenderCtx#`<get>currentDocRel`()." src=geml-parser/src/render.ts#L524-524 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#`<get>currentDocRel`()."}
+=== code {#RenderCtx-get-currentDocRel .leaf name="RenderCtx#`<get>currentDocRel`()." src=geml-parser/src/render.ts#L524-524 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#`<get>currentDocRel`()."}
 ===
 
-=== code {#RenderCtx-get-currentDocChildren .leaf name="RenderCtx#`<get>currentDocChildren`()." src=geml-parser/src/render.ts#L528-528 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#`<get>currentDocChildren`()."}
+=== code {#RenderCtx-get-currentDocChildren .leaf name="RenderCtx#`<get>currentDocChildren`()." src=geml-parser/src/render.ts#L528-528 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#`<get>currentDocChildren`()."}
 ===
 
-=== code {#RenderCtx-currentLabels name="RenderCtx.currentLabels" src=geml-parser/src/render.ts#L533-541 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#currentLabels()."}
+=== code {#RenderCtx-currentLabels name="RenderCtx.currentLabels" src=geml-parser/src/render.ts#L533-541 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#currentLabels()."}
 ===
 
-=== code {#RenderCtx-clsAttr name="RenderCtx.clsAttr" src=geml-parser/src/render.ts#L555-558 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#clsAttr()."}
+=== code {#RenderCtx-clsAttr name="RenderCtx.clsAttr" src=geml-parser/src/render.ts#L555-558 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#clsAttr()."}
 ===
 
-=== code {#RenderCtx-idAttr name="RenderCtx.idAttr" src=geml-parser/src/render.ts#L560-562 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#idAttr()."}
+=== code {#RenderCtx-idAttr name="RenderCtx.idAttr" src=geml-parser/src/render.ts#L560-562 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#idAttr()."}
 ===
 
-=== code {#RenderCtx-remoteLabel name="RenderCtx.remoteLabel" src=geml-parser/src/render.ts#L572-584 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#remoteLabel()."}
+=== code {#RenderCtx-remoteLabel name="RenderCtx.remoteLabel" src=geml-parser/src/render.ts#L572-584 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#remoteLabel()."}
 ===
 
-=== code {#RenderCtx-fragmentHref name="RenderCtx.fragmentHref" src=geml-parser/src/render.ts#L586-589 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#fragmentHref()."}
+=== code {#RenderCtx-fragmentHref name="RenderCtx.fragmentHref" src=geml-parser/src/render.ts#L586-589 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#fragmentHref()."}
 ===
 
-=== code {#RenderCtx-transclusionWrap name="RenderCtx.transclusionWrap" src=geml-parser/src/render.ts#L591-596 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#transclusionWrap()."}
+=== code {#RenderCtx-transclusionWrap name="RenderCtx.transclusionWrap" src=geml-parser/src/render.ts#L591-596 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#transclusionWrap()."}
 ===
 
-=== code {#RenderCtx-transclusionFallback name="RenderCtx.transclusionFallback" src=geml-parser/src/render.ts#L598-611 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#transclusionFallback()."}
+=== code {#RenderCtx-transclusionFallback name="RenderCtx.transclusionFallback" src=geml-parser/src/render.ts#L598-611 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#transclusionFallback()."}
 ===
 
-=== code {#RenderCtx-media name="RenderCtx.media" src=geml-parser/src/render.ts#L613-629 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#media()."}
+=== code {#RenderCtx-media name="RenderCtx.media" src=geml-parser/src/render.ts#L613-634 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#media()."}
 ===
 
-=== code {#RenderCtx-link name="RenderCtx.link" src=geml-parser/src/render.ts#L631-639 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#link()."}
+=== code {#RenderCtx-link name="RenderCtx.link" src=geml-parser/src/render.ts#L636-649 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#link()."}
 ===
 
-=== code {#RenderCtx-block name="RenderCtx.block" src=geml-parser/src/render.ts#L643-655 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#block()."}
+=== code {#RenderCtx-block name="RenderCtx.block" src=geml-parser/src/render.ts#L653-665 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#block()."}
 ===
 
-=== code {#RenderCtx-blockInner name="RenderCtx.blockInner" src=geml-parser/src/render.ts#L657-673 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#blockInner()."}
+=== code {#RenderCtx-blockInner name="RenderCtx.blockInner" src=geml-parser/src/render.ts#L667-683 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#blockInner()."}
 ===
 
-=== code {#RenderCtx-list name="RenderCtx.list" src=geml-parser/src/render.ts#L675-688 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#list()."}
+=== code {#RenderCtx-list name="RenderCtx.list" src=geml-parser/src/render.ts#L685-698 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#list()."}
 ===
 
-=== code {#RenderCtx-typed name="RenderCtx.typed" src=geml-parser/src/render.ts#L690-779 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#typed()."}
+=== code {#RenderCtx-typed name="RenderCtx.typed" src=geml-parser/src/render.ts#L700-792 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#typed()."}
 ===
 
-=== code {#RenderCtx-proseBlock name="RenderCtx.proseBlock" src=geml-parser/src/render.ts#L787-791 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#proseBlock()."}
+=== code {#RenderCtx-proseBlock name="RenderCtx.proseBlock" src=geml-parser/src/render.ts#L800-804 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#proseBlock()."}
 ===
 
-=== code {#RenderCtx-diagram name="RenderCtx.diagram" src=geml-parser/src/render.ts#L793-822 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#diagram()."}
+=== code {#RenderCtx-diagram name="RenderCtx.diagram" src=geml-parser/src/render.ts#L806-835 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#diagram()."}
 ===
 
-=== code {#RenderCtx-table name="RenderCtx.table" src=geml-parser/src/render.ts#L829-883 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/RenderCtx#table()."}
+=== code {#RenderCtx-table name="RenderCtx.table" src=geml-parser/src/render.ts#L842-896 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/RenderCtx#table()."}
 ===
 
-=== code {#niceMax src=geml-parser/src/render.ts#L890-896 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/niceMax()."}
+=== code {#niceMax src=geml-parser/src/render.ts#L903-909 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/niceMax()."}
 ===
 
-=== code {#chartSvg src=geml-parser/src/render.ts#L900-904 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/chartSvg()."}
+=== code {#chartSvg src=geml-parser/src/render.ts#L913-917 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/chartSvg()."}
 ===
 
-=== code {#svgFrame src=geml-parser/src/render.ts#L906-909 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/svgFrame()."}
+=== code {#svgFrame src=geml-parser/src/render.ts#L919-922 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/svgFrame()."}
 ===
 
-=== code {#legend src=geml-parser/src/render.ts#L911-917 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/legend()."}
+=== code {#legend src=geml-parser/src/render.ts#L924-930 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/legend()."}
 ===
 
-=== code {#cartesianSvg src=geml-parser/src/render.ts#L919-984 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/cartesianSvg()."}
+=== code {#cartesianSvg src=geml-parser/src/render.ts#L932-997 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/cartesianSvg()."}
 ===
 
-=== code {#pieSvg src=geml-parser/src/render.ts#L986-1004 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/pieSvg()."}
+=== code {#pieSvg src=geml-parser/src/render.ts#L999-1017 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/pieSvg()."}
 ===
 
-=== code {#scatterSvg src=geml-parser/src/render.ts#L1006-1035 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/scatterSvg()."}
+=== code {#scatterSvg src=geml-parser/src/render.ts#L1019-1048 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/scatterSvg()."}
 ===
 
-=== code {#fmtNum src=geml-parser/src/render.ts#L1037-1040 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/fmtNum()."}
+=== code {#fmtNum src=geml-parser/src/render.ts#L1050-1053 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/fmtNum()."}
 ===
 
-=== code {#trunc src=geml-parser/src/render.ts#L1041-1043 anchor="scip-typescript npm @geml/geml 1.13.1 src/`render.ts`/trunc()."}
+=== code {#trunc src=geml-parser/src/render.ts#L1054-1056 anchor="scip-typescript npm @geml/geml 1.14.0 src/`render.ts`/trunc()."}
 ===
 
 === table {#calls format=csv}
@@ -258,6 +258,7 @@ from,                            to,                                            
 #RenderCtx-media,                #relDir,                                        call,
 #RenderCtx-media,                #relJoin,                                       call,
 #RenderCtx-media,                #RenderCtx-get-currentDocRel,                   call,
+#RenderCtx-media,                geml-parser--inline.ts.geml#isSafeUrl,          call,
 #RenderCtx-link,                 #escAttr,                                       call,
 #RenderCtx-link,                 #escAttr,                                       call,
 #RenderCtx-link,                 #escAttr,                                       call,
@@ -266,6 +267,7 @@ from,                            to,                                            
 #RenderCtx-link,                 #RenderCtx-fragmentHref,                        call,
 #RenderCtx-link,                 #RenderCtx-get-currentDocRel,                   call,
 #RenderCtx-link,                 #RenderCtx-inlines,                             call,
+#RenderCtx-link,                 geml-parser--inline.ts.geml#isSafeUrl,          call,
 #RenderCtx-block,                #RenderCtx-blockInner,                          call,
 #RenderCtx-blockInner,           #RenderCtx-idAttr,                              call,
 #RenderCtx-blockInner,           #RenderCtx-inlines,                             call,
@@ -302,6 +304,8 @@ from,                            to,                                            
 #RenderCtx-typed,                #RenderCtx-proseBlock,                          call,
 #RenderCtx-typed,                #RenderCtx-table,                               call,
 #RenderCtx-typed,                #RenderCtx-transclude,                          call,
+#RenderCtx-typed,                geml-parser--geml.ts.geml#builtinFormat,        call,
+#RenderCtx-typed,                geml-parser--table.ts.geml#delimitedLines,      call,
 #RenderCtx-proseBlock,           #RenderCtx-block,                               call,
 #RenderCtx-proseBlock,           #RenderCtx-clsAttr,                             call,
 #RenderCtx-diagram,              #chartSvg,                                      call,
@@ -366,13 +370,13 @@ geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #DiagramCtx-clsAttr,  
 geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #DiagramCtx-clsAttr,               call, geml-parser/src/codemap-render.ts:40
 geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #DiagramCtx-clsAttr,               call, geml-parser/src/codemap-render.ts:47
 geml-parser--render-html.ts.geml#renderHtml,              #DiagramCtx-clsAttr,               call, geml-parser/src/render-html.ts:114
-#RenderCtx-diagram,                                       #DiagramCtx-clsAttr,               call, geml-parser/src/render.ts:813
+#RenderCtx-diagram,                                       #DiagramCtx-clsAttr,               call, geml-parser/src/render.ts:826
 geml-parser--statechart-render.ts.geml#statechartDiagram, #DiagramCtx-clsAttr,               call, geml-parser/src/statechart-render.ts:54
 geml-parser--statechart-render.ts.geml#statechartDiagram, #DiagramCtx-clsAttr,               call, geml-parser/src/statechart-render.ts:61
 geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #DiagramCtx-use,                   call, geml-parser/src/codemap-render.ts:34
 geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #DiagramCtx-use,                   call, geml-parser/src/codemap-render.ts:42
 geml-parser--render-html.ts.geml#renderHtml,              #DiagramCtx-use,                   call, geml-parser/src/render-html.ts:115
-#RenderCtx-diagram,                                       #DiagramCtx-use,                   call, geml-parser/src/render.ts:815
+#RenderCtx-diagram,                                       #DiagramCtx-use,                   call, geml-parser/src/render.ts:828
 geml-parser--codemap-render.ts.geml#codeGraphDiagram,     #esc,                              call, geml-parser/src/codemap-render.ts:40
 geml-parser--render-html.ts.geml#page,                    #esc,                              call, geml-parser/src/render-html.ts:37
 geml-parser--render-html.ts.geml#page,                    #esc,                              call, geml-parser/src/render-html.ts:78
@@ -390,33 +394,33 @@ geml-parser--render-html.ts.geml#renderHtml,              #esc,                 
 #RenderCtx-projectFallback,                               #esc,                              call, geml-parser/src/render.ts:517
 #RenderCtx-transclusionFallback,                          #esc,                              call, geml-parser/src/render.ts:608
 #RenderCtx-transclusionFallback,                          #esc,                              call, geml-parser/src/render.ts:610
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:701
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:706
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:732
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:733
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:749
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:750
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:764
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:765
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:775
-#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:776
-#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:796
-#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:804
-#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:820
-#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:821
-#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:821
-#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:855
-#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:874
-#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:877
-#svgFrame,                                                #esc,                              call, geml-parser/src/render.ts:907
-#legend,                                                  #esc,                              call, geml-parser/src/render.ts:915
-#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:949
-#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:961
-#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:961
-#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:976
-#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:976
-#pieSvg,                                                  #esc,                              call, geml-parser/src/render.ts:999
-#scatterSvg,                                              #esc,                              call, geml-parser/src/render.ts:1031
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:711
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:716
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:745
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:746
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:762
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:763
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:777
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:778
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:788
+#RenderCtx-typed,                                         #esc,                              call, geml-parser/src/render.ts:789
+#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:809
+#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:817
+#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:833
+#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:834
+#RenderCtx-diagram,                                       #esc,                              call, geml-parser/src/render.ts:834
+#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:868
+#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:887
+#RenderCtx-table,                                         #esc,                              call, geml-parser/src/render.ts:890
+#svgFrame,                                                #esc,                              call, geml-parser/src/render.ts:920
+#legend,                                                  #esc,                              call, geml-parser/src/render.ts:928
+#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:962
+#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:974
+#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:974
+#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:989
+#cartesianSvg,                                            #esc,                              call, geml-parser/src/render.ts:989
+#pieSvg,                                                  #esc,                              call, geml-parser/src/render.ts:1012
+#scatterSvg,                                              #esc,                              call, geml-parser/src/render.ts:1044
 geml-parser--statechart-render.ts.geml#attrRows,          #esc,                              call, geml-parser/src/statechart-render.ts:26
 geml-parser--statechart-render.ts.geml#attrRows,          #esc,                              call, geml-parser/src/statechart-render.ts:26
 geml-parser--statechart-render.ts.geml#edge,              #esc,                              call, geml-parser/src/statechart-render.ts:27
@@ -446,17 +450,17 @@ geml-parser--render-html.ts.geml#page,                    #escAttr,             
 #RenderCtx-transclusionFallback,                          #escAttr,                          call, geml-parser/src/render.ts:608
 #RenderCtx-transclusionFallback,                          #escAttr,                          call, geml-parser/src/render.ts:609
 #RenderCtx-transclusionFallback,                          #escAttr,                          call, geml-parser/src/render.ts:609
-#RenderCtx-media,                                         #escAttr,                          call, geml-parser/src/render.ts:614
-#RenderCtx-media,                                         #escAttr,                          call, geml-parser/src/render.ts:628
-#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:636
-#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:637
-#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:638
-#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:700
-#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:750
-#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:775
-#RenderCtx-diagram,                                       #escAttr,                          call, geml-parser/src/render.ts:820
-#RenderCtx-table,                                         #escAttr,                          call, geml-parser/src/render.ts:830
-#svgFrame,                                                #escAttr,                          call, geml-parser/src/render.ts:908
+#RenderCtx-media,                                         #escAttr,                          call, geml-parser/src/render.ts:619
+#RenderCtx-media,                                         #escAttr,                          call, geml-parser/src/render.ts:633
+#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:646
+#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:647
+#RenderCtx-link,                                          #escAttr,                          call, geml-parser/src/render.ts:648
+#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:710
+#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:763
+#RenderCtx-typed,                                         #escAttr,                          call, geml-parser/src/render.ts:788
+#RenderCtx-diagram,                                       #escAttr,                          call, geml-parser/src/render.ts:833
+#RenderCtx-table,                                         #escAttr,                          call, geml-parser/src/render.ts:843
+#svgFrame,                                                #escAttr,                          call, geml-parser/src/render.ts:921
 geml-parser--statechart-render.ts.geml#statechartDiagram, #escAttr,                          call, geml-parser/src/statechart-render.ts:62
 #RenderCtx-clsAttr,                                       #classAttr,                        call, geml-parser/src/render.ts:557
 #RenderCtx-clsAttr,                                       #authorClasses,                    call, geml-parser/src/render.ts:556
@@ -468,16 +472,16 @@ geml-parser--statechart-render.ts.geml#statechartDiagram, #escAttr,             
 #RenderCtx-projectFallback,                               #relJoin,                          call, geml-parser/src/render.ts:514
 #RenderCtx-remoteLabel,                                   #relJoin,                          call, geml-parser/src/render.ts:575
 #RenderCtx-transclusionFallback,                          #relJoin,                          call, geml-parser/src/render.ts:602
-#RenderCtx-media,                                         #relJoin,                          call, geml-parser/src/render.ts:614
-#RenderCtx-link,                                          #relJoin,                          call, geml-parser/src/render.ts:634
+#RenderCtx-media,                                         #relJoin,                          call, geml-parser/src/render.ts:618
+#RenderCtx-link,                                          #relJoin,                          call, geml-parser/src/render.ts:639
 #RenderCtx-inline,                                        #relDir,                           call, geml-parser/src/render.ts:357
 #RenderCtx-transclude,                                    #relDir,                           call, geml-parser/src/render.ts:403
 #RenderCtx-projectInline,                                 #relDir,                           call, geml-parser/src/render.ts:479
 #RenderCtx-projectFallback,                               #relDir,                           call, geml-parser/src/render.ts:514
 #RenderCtx-remoteLabel,                                   #relDir,                           call, geml-parser/src/render.ts:575
 #RenderCtx-transclusionFallback,                          #relDir,                           call, geml-parser/src/render.ts:602
-#RenderCtx-media,                                         #relDir,                           call, geml-parser/src/render.ts:614
-#RenderCtx-link,                                          #relDir,                           call, geml-parser/src/render.ts:634
+#RenderCtx-media,                                         #relDir,                           call, geml-parser/src/render.ts:618
+#RenderCtx-link,                                          #relDir,                           call, geml-parser/src/render.ts:639
 #RenderCtx-indexLabels,                                   #indexLabelsInto,                  call, geml-parser/src/render.ts:320
 #RenderCtx-currentLabels,                                 #indexLabelsInto,                  call, geml-parser/src/render.ts:538
 #RenderCtx-remoteLabel,                                   #indexLabelsInto,                  call, geml-parser/src/render.ts:580
@@ -493,14 +497,14 @@ geml-parser--render-html.ts.geml#renderHtml,              #RenderCtx-docTitle,  
 #RenderCtx-inline,                                        #RenderCtx-inlines,                call, geml-parser/src/render.ts:343
 #RenderCtx-inline,                                        #RenderCtx-inlines,                call, geml-parser/src/render.ts:344
 #RenderCtx-projectInline,                                 #RenderCtx-inlines,                call, geml-parser/src/render.ts:502
-#RenderCtx-link,                                          #RenderCtx-inlines,                call, geml-parser/src/render.ts:638
-#RenderCtx-blockInner,                                    #RenderCtx-inlines,                call, geml-parser/src/render.ts:664
-#RenderCtx-blockInner,                                    #RenderCtx-inlines,                call, geml-parser/src/render.ts:667
-#RenderCtx-list,                                          #RenderCtx-inlines,                call, geml-parser/src/render.ts:680
-#RenderCtx-table,                                         #RenderCtx-inlines,                call, geml-parser/src/render.ts:862
-#RenderCtx-table,                                         #RenderCtx-inlines,                call, geml-parser/src/render.ts:870
+#RenderCtx-link,                                          #RenderCtx-inlines,                call, geml-parser/src/render.ts:648
+#RenderCtx-blockInner,                                    #RenderCtx-inlines,                call, geml-parser/src/render.ts:674
+#RenderCtx-blockInner,                                    #RenderCtx-inlines,                call, geml-parser/src/render.ts:677
+#RenderCtx-list,                                          #RenderCtx-inlines,                call, geml-parser/src/render.ts:690
+#RenderCtx-table,                                         #RenderCtx-inlines,                call, geml-parser/src/render.ts:875
+#RenderCtx-table,                                         #RenderCtx-inlines,                call, geml-parser/src/render.ts:883
 #RenderCtx-inlines,                                       #RenderCtx-inline,                 call, geml-parser/src/render.ts:336
-#RenderCtx-typed,                                         #RenderCtx-transclude,             call, geml-parser/src/render.ts:703
+#RenderCtx-typed,                                         #RenderCtx-transclude,             call, geml-parser/src/render.ts:713
 #RenderCtx-inline,                                        #RenderCtx-projectInline,          call, geml-parser/src/render.ts:376
 #RenderCtx-projectInline,                                 #RenderCtx-projectFallback,        call, geml-parser/src/render.ts:481
 #RenderCtx-projectInline,                                 #RenderCtx-projectFallback,        call, geml-parser/src/render.ts:482
@@ -517,36 +521,36 @@ geml-parser--render-html.ts.geml#renderHtml,              #RenderCtx-docTitle,  
 #RenderCtx-remoteLabel,                                   #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:575
 #RenderCtx-fragmentHref,                                  #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:587
 #RenderCtx-transclusionFallback,                          #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:602
-#RenderCtx-media,                                         #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:614
-#RenderCtx-link,                                          #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:634
+#RenderCtx-media,                                         #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:618
+#RenderCtx-link,                                          #RenderCtx-get-currentDocRel,      call, geml-parser/src/render.ts:639
 #RenderCtx-transclude,                                    #RenderCtx-get-currentDocChildren, call, geml-parser/src/render.ts:423
 #RenderCtx-projectInline,                                 #RenderCtx-get-currentDocChildren, call, geml-parser/src/render.ts:487
 #RenderCtx-inline,                                        #RenderCtx-currentLabels,          call, geml-parser/src/render.ts:370
 #RenderCtx-transclusionWrap,                              #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:595
 #RenderCtx-transclusionFallback,                          #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:609
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:701
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:706
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:709
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:733
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:751
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:755
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:765
-#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:775
-#RenderCtx-proseBlock,                                    #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:790
-#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:800
-#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:804
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:711
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:716
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:719
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:746
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:764
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:768
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:778
+#RenderCtx-typed,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:788
+#RenderCtx-proseBlock,                                    #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:803
 #RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:813
-#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:813
-#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:820
-#RenderCtx-table,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:878
-#RenderCtx-table,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:881
-#RenderCtx-blockInner,                                    #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:662
-#RenderCtx-typed,                                         #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:694
-#RenderCtx-diagram,                                       #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:794
+#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:817
+#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:826
+#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:826
+#RenderCtx-diagram,                                       #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:833
+#RenderCtx-table,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:891
+#RenderCtx-table,                                         #RenderCtx-clsAttr,                call, geml-parser/src/render.ts:894
+#RenderCtx-blockInner,                                    #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:672
+#RenderCtx-typed,                                         #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:704
+#RenderCtx-diagram,                                       #RenderCtx-idAttr,                 call, geml-parser/src/render.ts:807
 #RenderCtx-inline,                                        #RenderCtx-remoteLabel,            call, geml-parser/src/render.ts:369
 #RenderCtx-inline,                                        #RenderCtx-fragmentHref,           call, geml-parser/src/render.ts:357
 #RenderCtx-inline,                                        #RenderCtx-fragmentHref,           call, geml-parser/src/render.ts:381
-#RenderCtx-link,                                          #RenderCtx-fragmentHref,           call, geml-parser/src/render.ts:635
+#RenderCtx-link,                                          #RenderCtx-fragmentHref,           call, geml-parser/src/render.ts:640
 #RenderCtx-transclude,                                    #RenderCtx-transclusionWrap,       call, geml-parser/src/render.ts:463
 #RenderCtx-transclude,                                    #RenderCtx-transclusionFallback,   call, geml-parser/src/render.ts:390
 #RenderCtx-transclude,                                    #RenderCtx-transclusionFallback,   call, geml-parser/src/render.ts:410
@@ -559,37 +563,37 @@ geml-parser--render-html.ts.geml#renderHtml,              #RenderCtx-docTitle,  
 #RenderCtx-inline,                                        #RenderCtx-link,                   call, geml-parser/src/render.ts:349
 geml-parser--render-html.ts.geml#renderHtml,              #RenderCtx-block,                  call, geml-parser/src/render-html.ts:94
 #RenderCtx-transclusionWrap,                              #RenderCtx-block,                  call, geml-parser/src/render.ts:593
-#RenderCtx-list,                                          #RenderCtx-block,                  call, geml-parser/src/render.ts:683
-#RenderCtx-typed,                                         #RenderCtx-block,                  call, geml-parser/src/render.ts:708
-#RenderCtx-proseBlock,                                    #RenderCtx-block,                  call, geml-parser/src/render.ts:788
-#RenderCtx-block,                                         #RenderCtx-blockInner,             call, geml-parser/src/render.ts:651
-#RenderCtx-blockInner,                                    #RenderCtx-list,                   call, geml-parser/src/render.ts:670
-#RenderCtx-blockInner,                                    #RenderCtx-typed,                  call, geml-parser/src/render.ts:671
-#RenderCtx-typed,                                         #RenderCtx-proseBlock,             call, geml-parser/src/render.ts:712
-#RenderCtx-typed,                                         #RenderCtx-proseBlock,             call, geml-parser/src/render.ts:772
-#RenderCtx-typed,                                         #RenderCtx-diagram,                call, geml-parser/src/render.ts:768
-#RenderCtx-typed,                                         #RenderCtx-table,                  call, geml-parser/src/render.ts:759
-#cartesianSvg,                                            #niceMax,                          call, geml-parser/src/render.ts:929
-#cartesianSvg,                                            #niceMax,                          call, geml-parser/src/render.ts:930
-#scatterSvg,                                              #niceMax,                          call, geml-parser/src/render.ts:1015
-#scatterSvg,                                              #niceMax,                          call, geml-parser/src/render.ts:1016
-#RenderCtx-diagram,                                       #chartSvg,                         call, geml-parser/src/render.ts:799
-#cartesianSvg,                                            #svgFrame,                         call, geml-parser/src/render.ts:983
-#pieSvg,                                                  #svgFrame,                         call, geml-parser/src/render.ts:1003
-#scatterSvg,                                              #svgFrame,                         call, geml-parser/src/render.ts:1034
-#cartesianSvg,                                            #legend,                           call, geml-parser/src/render.ts:982
-#pieSvg,                                                  #legend,                           call, geml-parser/src/render.ts:1002
-#chartSvg,                                                #cartesianSvg,                     call, geml-parser/src/render.ts:903
-#chartSvg,                                                #pieSvg,                           call, geml-parser/src/render.ts:901
-#chartSvg,                                                #scatterSvg,                       call, geml-parser/src/render.ts:902
-#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:944
-#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:961
-#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:976
-#pieSvg,                                                  #fmtNum,                           call, geml-parser/src/render.ts:999
-#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1027
-#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1031
-#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1031
-#cartesianSvg,                                            #trunc,                            call, geml-parser/src/render.ts:949
+#RenderCtx-list,                                          #RenderCtx-block,                  call, geml-parser/src/render.ts:693
+#RenderCtx-typed,                                         #RenderCtx-block,                  call, geml-parser/src/render.ts:718
+#RenderCtx-proseBlock,                                    #RenderCtx-block,                  call, geml-parser/src/render.ts:801
+#RenderCtx-block,                                         #RenderCtx-blockInner,             call, geml-parser/src/render.ts:661
+#RenderCtx-blockInner,                                    #RenderCtx-list,                   call, geml-parser/src/render.ts:680
+#RenderCtx-blockInner,                                    #RenderCtx-typed,                  call, geml-parser/src/render.ts:681
+#RenderCtx-typed,                                         #RenderCtx-proseBlock,             call, geml-parser/src/render.ts:722
+#RenderCtx-typed,                                         #RenderCtx-proseBlock,             call, geml-parser/src/render.ts:785
+#RenderCtx-typed,                                         #RenderCtx-diagram,                call, geml-parser/src/render.ts:781
+#RenderCtx-typed,                                         #RenderCtx-table,                  call, geml-parser/src/render.ts:772
+#cartesianSvg,                                            #niceMax,                          call, geml-parser/src/render.ts:942
+#cartesianSvg,                                            #niceMax,                          call, geml-parser/src/render.ts:943
+#scatterSvg,                                              #niceMax,                          call, geml-parser/src/render.ts:1028
+#scatterSvg,                                              #niceMax,                          call, geml-parser/src/render.ts:1029
+#RenderCtx-diagram,                                       #chartSvg,                         call, geml-parser/src/render.ts:812
+#cartesianSvg,                                            #svgFrame,                         call, geml-parser/src/render.ts:996
+#pieSvg,                                                  #svgFrame,                         call, geml-parser/src/render.ts:1016
+#scatterSvg,                                              #svgFrame,                         call, geml-parser/src/render.ts:1047
+#cartesianSvg,                                            #legend,                           call, geml-parser/src/render.ts:995
+#pieSvg,                                                  #legend,                           call, geml-parser/src/render.ts:1015
+#chartSvg,                                                #cartesianSvg,                     call, geml-parser/src/render.ts:916
+#chartSvg,                                                #pieSvg,                           call, geml-parser/src/render.ts:914
+#chartSvg,                                                #scatterSvg,                       call, geml-parser/src/render.ts:915
+#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:957
+#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:974
+#cartesianSvg,                                            #fmtNum,                           call, geml-parser/src/render.ts:989
+#pieSvg,                                                  #fmtNum,                           call, geml-parser/src/render.ts:1012
+#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1040
+#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1044
+#scatterSvg,                                              #fmtNum,                           call, geml-parser/src/render.ts:1044
+#cartesianSvg,                                            #trunc,                            call, geml-parser/src/render.ts:962
 ===
 
 === table {#unresolved format=csv hidden}
@@ -660,7 +664,7 @@ from,                            to
 #RenderCtx-typed,                Array.slice
 #RenderCtx-typed,                ArrayConstructor.isArray
 #RenderCtx-typed,                JSON.stringify
-#RenderCtx-typed,                RegExp.test
+#RenderCtx-typed,                String.replace
 #RenderCtx-typed,                String.split
 #RenderCtx-typed,                String.trim
 #RenderCtx-proseBlock,           Array.filter
