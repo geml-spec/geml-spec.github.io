@@ -309587,7 +309587,10 @@ ${isHandDrawn ? "" : `
     return m3 ? m3[1] : d3;
   }
   var isEscapable = (c3) => c3 >= 33 && c3 <= 47 || c3 >= 58 && c3 <= 64 || c3 >= 91 && c3 <= 96 || c3 >= 123 && c3 <= 126;
+  var NO_PAIRS = new Int32Array(0);
   function pairsOf(s2) {
+    if (!s2.includes("["))
+      return { br: NO_PAIRS, lb: NO_PAIRS, pa: NO_PAIRS, wk: NO_PAIRS, nb: NO_PAIRS, off: 0 };
     const n2 = s2.length;
     const br = new Int32Array(n2).fill(-1);
     const lb = new Int32Array(n2).fill(-1);
@@ -310132,6 +310135,7 @@ ${isHandDrawn ? "" : `
     const { head, first: first4 } = tokenizeRuns(parts);
     return head ? finalize(processEmphasis(head, first4, level, tooDeep2)) : [];
   }
+  var MARKUP = /[\\`$[*~\u0000]/;
   function parseInline(s2, line2, sink, depth = 0, pairs2, lineEnd = false) {
     const tooDeep2 = () => {
       const diags = sink.diags;
@@ -310142,6 +310146,8 @@ ${isHandDrawn ? "" : `
       tooDeep2();
       return emphasize([s2], 0, tooDeep2);
     }
+    if (pairs2 === void 0 && !MARKUP.test(s2))
+      return s2 === "" ? [] : [{ type: "text", value: s2 }];
     let p3 = pairs2;
     if (p3 === void 0) {
       p3 = pairsOf(s2);
