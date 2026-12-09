@@ -8,46 +8,46 @@ resolution-default = cpg
 
 # chrome-geml-viewer/inline-src.js
 
-=== code {#factsId src=integrations/chrome-geml-viewer/src/inline-src.js#L21-24 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/factsId()."}
+=== code {#factsId src=integrations/chrome-geml-viewer/src/inline-src.js#L21-24 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/factsId()."}
 ===
 
-=== code {#namesABlock .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L34-34 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/namesABlock."}
+=== code {#namesABlock .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L34-34 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/namesABlock."}
 ===
 
-=== code {#dataRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L43-50 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataRoute()."}
+=== code {#dataRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L43-50 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/dataRoute()."}
 ===
 
-=== code {#fileRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L54-57 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fileRoute()."}
+=== code {#fileRoute src=integrations/chrome-geml-viewer/src/inline-src.js#L54-57 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/fileRoute()."}
 ===
 
-=== code {#sliceRoute .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L62-69 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/sliceRoute()."}
+=== code {#sliceRoute .leaf src=integrations/chrome-geml-viewer/src/inline-src.js#L62-69 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/sliceRoute()."}
 ===
 
-=== code {#findSrc src=integrations/chrome-geml-viewer/src/inline-src.js#L78-87 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findSrc()."}
+=== code {#findSrc src=integrations/chrome-geml-viewer/src/inline-src.js#L78-87 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/findSrc()."}
 ===
 
-=== code {#findFormat src=integrations/chrome-geml-viewer/src/inline-src.js#L90-97 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/findFormat()."}
+=== code {#findFormat src=integrations/chrome-geml-viewer/src/inline-src.js#L90-97 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/findFormat()."}
 ===
 
-=== code {#hasSrcTable src=integrations/chrome-geml-viewer/src/inline-src.js#L99-108 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/hasSrcTable()."}
+=== code {#hasSrcTable src=integrations/chrome-geml-viewer/src/inline-src.js#L99-108 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/hasSrcTable()."}
 ===
 
-=== code {#looksTabular src=integrations/chrome-geml-viewer/src/inline-src.js#L114-122 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/looksTabular()."}
+=== code {#looksTabular src=integrations/chrome-geml-viewer/src/inline-src.js#L114-122 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/looksTabular()."}
 ===
 
-=== code {#dataFormatOf src=integrations/chrome-geml-viewer/src/inline-src.js#L126-130 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/dataFormatOf()."}
+=== code {#dataFormatOf src=integrations/chrome-geml-viewer/src/inline-src.js#L126-130 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/dataFormatOf()."}
 ===
 
-=== code {#parsesAsData src=integrations/chrome-geml-viewer/src/inline-src.js#L134-149 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/parsesAsData()."}
+=== code {#parsesAsData src=integrations/chrome-geml-viewer/src/inline-src.js#L134-149 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/parsesAsData()."}
 ===
 
-=== code {#fenceFor src=integrations/chrome-geml-viewer/src/inline-src.js#L158-165 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/fenceFor()."}
+=== code {#fenceFor src=integrations/chrome-geml-viewer/src/inline-src.js#L158-165 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/fenceFor()."}
 ===
 
-=== code {#holdsLabeledClose src=integrations/chrome-geml-viewer/src/inline-src.js#L175-177 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/holdsLabeledClose()."}
+=== code {#holdsLabeledClose src=integrations/chrome-geml-viewer/src/inline-src.js#L175-177 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/holdsLabeledClose()."}
 ===
 
-=== code {#inlineSrcTables src=integrations/chrome-geml-viewer/src/inline-src.js#L182-263 anchor="scip-typescript npm geml-viewer 1.4.1 src/`inline-src.js`/inlineSrcTables()."}
+=== code {#inlineSrcTables src=integrations/chrome-geml-viewer/src/inline-src.js#L182-263 anchor="scip-typescript npm geml-viewer 1.4.2 src/`inline-src.js`/inlineSrcTables()."}
 ===
 
 === table {#calls format=csv}

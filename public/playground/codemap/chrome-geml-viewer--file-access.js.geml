@@ -7,10 +7,10 @@ resolution-default = cpg
 
 # chrome-geml-viewer/file-access.js
 
-=== code {#fill src=integrations/chrome-geml-viewer/src/file-access.js#L32-40 anchor="scip-typescript npm geml-viewer 1.4.1 src/`file-access.js`/fill()."}
+=== code {#fill src=integrations/chrome-geml-viewer/src/file-access.js#L32-40 anchor="scip-typescript npm geml-viewer 1.4.2 src/`file-access.js`/fill()."}
 ===
 
-=== code {#show src=integrations/chrome-geml-viewer/src/file-access.js#L49-52 anchor="scip-typescript npm geml-viewer 1.4.1 src/`file-access.js`/show()."}
+=== code {#show src=integrations/chrome-geml-viewer/src/file-access.js#L49-52 anchor="scip-typescript npm geml-viewer 1.4.2 src/`file-access.js`/show()."}
 ===
 
 === table {#unresolved format=csv hidden}

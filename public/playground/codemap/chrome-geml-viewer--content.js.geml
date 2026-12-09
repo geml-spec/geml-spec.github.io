@@ -9,40 +9,40 @@ resolution-default = cpg
 
 # chrome-geml-viewer/content.js
 
-=== code {#main .app-entry entry-via="main" src=integrations/chrome-geml-viewer/src/content.js#L26-241 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/main()."}
+=== code {#main .app-entry entry-via="main" src=integrations/chrome-geml-viewer/src/content.js#L26-241 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/main()."}
 ===
 
-=== code {#decodedOr src=integrations/chrome-geml-viewer/src/content.js#L246-248 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/decodedOr()."}
+=== code {#decodedOr src=integrations/chrome-geml-viewer/src/content.js#L246-248 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/decodedOr()."}
 ===
 
-=== code {#readText src=integrations/chrome-geml-viewer/src/content.js#L259-273 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/readText()."}
+=== code {#readText src=integrations/chrome-geml-viewer/src/content.js#L259-273 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/readText()."}
 ===
 
-=== code {#isSameOriginSrc src=integrations/chrome-geml-viewer/src/content.js#L275-284 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/isSameOriginSrc()."}
+=== code {#isSameOriginSrc src=integrations/chrome-geml-viewer/src/content.js#L275-284 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/isSameOriginSrc()."}
 ===
 
-=== code {#loadMermaid src=integrations/chrome-geml-viewer/src/content.js#L291-301 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/loadMermaid()."}
+=== code {#loadMermaid src=integrations/chrome-geml-viewer/src/content.js#L291-301 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/loadMermaid()."}
 ===
 
-=== code {#renderViaSandbox src=integrations/chrome-geml-viewer/src/content.js#L310-323 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/renderViaSandbox()."}
+=== code {#renderViaSandbox src=integrations/chrome-geml-viewer/src/content.js#L310-323 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/renderViaSandbox()."}
 ===
 
-=== code {#readSource src=integrations/chrome-geml-viewer/src/content.js#L326-340 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/readSource()."}
+=== code {#readSource src=integrations/chrome-geml-viewer/src/content.js#L326-340 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/readSource()."}
 ===
 
-=== code {#injectStyle src=integrations/chrome-geml-viewer/src/content.js#L345-354 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/injectStyle()."}
+=== code {#injectStyle src=integrations/chrome-geml-viewer/src/content.js#L345-354 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/injectStyle()."}
 ===
 
-=== code {#rewriteKatexFonts .leaf src=integrations/chrome-geml-viewer/src/content.js#L358-361 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/rewriteKatexFonts()."}
+=== code {#rewriteKatexFonts .leaf src=integrations/chrome-geml-viewer/src/content.js#L358-361 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/rewriteKatexFonts()."}
 ===
 
-=== code {#setTitleFromMeta src=integrations/chrome-geml-viewer/src/content.js#L363-366 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/setTitleFromMeta()."}
+=== code {#setTitleFromMeta src=integrations/chrome-geml-viewer/src/content.js#L363-366 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/setTitleFromMeta()."}
 ===
 
-=== code {#paintError src=integrations/chrome-geml-viewer/src/content.js#L368-380 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/paintError()."}
+=== code {#paintError src=integrations/chrome-geml-viewer/src/content.js#L368-380 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/paintError()."}
 ===
 
-=== code {#addExportButton src=integrations/chrome-geml-viewer/src/content.js#L392-410 anchor="scip-typescript npm geml-viewer 1.4.1 src/`content.js`/addExportButton()."}
+=== code {#addExportButton src=integrations/chrome-geml-viewer/src/content.js#L392-410 anchor="scip-typescript npm geml-viewer 1.4.2 src/`content.js`/addExportButton()."}
 ===
 
 === table {#calls format=csv}
