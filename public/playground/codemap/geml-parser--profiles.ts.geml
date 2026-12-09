@@ -79,17 +79,17 @@ geml-parser--media-verbs.ts.geml#importPlan,           #ProfileIO-hashText,     
 #unrecognizedVocabularies,                             #profileDef,               call, geml-parser/src/profiles.ts:463
 #declaredVocabularies,                                 #profileDef,               call, geml-parser/src/profiles.ts:473
 #vocabularyFor,                                        #profileDef,               call, geml-parser/src/profiles.ts:484
-geml-parser--geml.ts.geml#parse,                       #misnamespacedMetaKey,     call, geml-parser/src/geml.ts:3903
-geml-parser--geml.ts.geml#reportBorrowedVocabularies,  #unrecognizedVocabularies, call, geml-parser/src/geml.ts:2566
-geml-parser--geml.ts.geml#parse,                       #unrecognizedVocabularies, call, geml-parser/src/geml.ts:3884
+geml-parser--geml.ts.geml#parse,                       #misnamespacedMetaKey,     call, geml-parser/src/geml.ts:3910
+geml-parser--geml.ts.geml#reportBorrowedVocabularies,  #unrecognizedVocabularies, call, geml-parser/src/geml.ts:2572
+geml-parser--geml.ts.geml#parse,                       #unrecognizedVocabularies, call, geml-parser/src/geml.ts:3891
 geml-parser--cli.ts.geml#todoSeedProblem,              #declaredVocabularies,     call, geml-parser/src/cli.ts:571
 geml-parser--cli.ts.geml#runCheck,                     #declaredVocabularies,     call, geml-parser/src/cli.ts:942
-geml-parser--geml.ts.geml#parse,                       #declaredVocabularies,     call, geml-parser/src/geml.ts:3901
-geml-parser--geml.ts.geml#vocabularyOf,                #vocabularyFor,            call, geml-parser/src/geml.ts:3136
-geml-parser--geml.ts.geml#parse,                       #vocabularyFor,            call, geml-parser/src/geml.ts:3892
-geml-parser--geml.ts.geml#blockSpans,                  #vocabularyFor,            call, geml-parser/src/geml.ts:4210
-geml-parser--geml.ts.geml#unitSpans,                   #vocabularyFor,            call, geml-parser/src/geml.ts:4233
-geml-parser--geml.ts.geml#addressedUnits,              #vocabularyFor,            call, geml-parser/src/geml.ts:4482
+geml-parser--geml.ts.geml#parse,                       #declaredVocabularies,     call, geml-parser/src/geml.ts:3908
+geml-parser--geml.ts.geml#vocabularyOf,                #vocabularyFor,            call, geml-parser/src/geml.ts:3147
+geml-parser--geml.ts.geml#parse,                       #vocabularyFor,            call, geml-parser/src/geml.ts:3899
+geml-parser--geml.ts.geml#blockSpans,                  #vocabularyFor,            call, geml-parser/src/geml.ts:4217
+geml-parser--geml.ts.geml#unitSpans,                   #vocabularyFor,            call, geml-parser/src/geml.ts:4240
+geml-parser--geml.ts.geml#addressedUnits,              #vocabularyFor,            call, geml-parser/src/geml.ts:4489
 ===
 
 === table {#unresolved format=csv hidden}

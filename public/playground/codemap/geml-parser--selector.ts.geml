@@ -70,8 +70,8 @@ from,             to,                                    kind, confidence
 === table {#called-by format=csv}
 from,                                        to,               kind, site
 #addressUnits,                               #sha8,            call, geml-parser/src/selector.ts:276
-geml-parser--geml.ts.geml#validateCoordRef,  #parseCoordPath,  call, geml-parser/src/geml.ts:3281
-geml-parser--geml.ts.geml#embedCoordinate,   #parseCoordPath,  call, geml-parser/src/geml.ts:4285
+geml-parser--geml.ts.geml#validateCoordRef,  #parseCoordPath,  call, geml-parser/src/geml.ts:3292
+geml-parser--geml.ts.geml#embedCoordinate,   #parseCoordPath,  call, geml-parser/src/geml.ts:4292
 #parseSelector,                              #parseCoordPath,  call, geml-parser/src/selector.ts:187
 geml-parser--cli.ts.geml#runGet,             #parseSelector,   call, geml-parser/src/cli.ts:1397
 geml-parser--verbs.ts.geml#selectUnits,      #parseSelector,   call, geml-parser/src/verbs.ts:509
@@ -85,7 +85,7 @@ geml-parser--verbs.ts.geml#del,              #parseSelector,   call, geml-parser
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:161
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:193
 #parseSelector,                              #keyForm,         call, geml-parser/src/selector.ts:202
-geml-parser--geml.ts.geml#addressedUnits,    #addressUnits,    call, geml-parser/src/geml.ts:4503
+geml-parser--geml.ts.geml#addressedUnits,    #addressUnits,    call, geml-parser/src/geml.ts:4510
 #tallyOf,                                    #nameKey,         call, geml-parser/src/selector.ts:298
 #tallyOf,                                    #nameKey,         call, geml-parser/src/selector.ts:298
 #shortestAddress,                            #nameKey,         call, geml-parser/src/selector.ts:318

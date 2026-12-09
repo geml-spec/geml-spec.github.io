@@ -2,7 +2,7 @@
 profile = "geml-codemap/v1"
 module = geml-parser/chart.ts
 src = geml-parser/src/chart.ts
-entry = #buildChart
+entry = #chartAttributes #buildChart
 resolution-default = cpg
 ===
 
@@ -11,43 +11,56 @@ resolution-default = cpg
 === code {#str .leaf src=geml-parser/src/chart.ts#L51-53 anchor="scip-typescript npm @geml/geml 1.14.0 src/`chart.ts`/str()."}
 ===
 
-=== code {#buildChart src=geml-parser/src/chart.ts#L55-140 anchor="scip-typescript npm @geml/geml 1.14.0 src/`chart.ts`/buildChart()."}
+=== code {#chartAttributes src=geml-parser/src/chart.ts#L75-111 anchor="scip-typescript npm @geml/geml 1.14.0 src/`chart.ts`/chartAttributes()."}
+===
+
+=== code {#buildChart src=geml-parser/src/chart.ts#L113-171 anchor="scip-typescript npm @geml/geml 1.14.0 src/`chart.ts`/buildChart()."}
 ===
 
 === table {#calls format=csv}
-from,        to,   kind, confidence
-#buildChart, #str, call,
-#buildChart, #str, call,
-#buildChart, #str, call,
-#buildChart, #str, call,
-#buildChart, #str, call,
-#buildChart, #str, call,
-#buildChart, #str, call,
+from,             to,               kind, confidence
+#chartAttributes, #str,             call,
+#chartAttributes, #str,             call,
+#chartAttributes, #str,             call,
+#chartAttributes, #str,             call,
+#chartAttributes, #str,             call,
+#chartAttributes, #str,             call,
+#buildChart,      #chartAttributes, call,
+#buildChart,      #str,             call,
+#buildChart,      #str,             call,
 ===
 
 === table {#called-by format=csv}
-from,                                    to,          kind, site
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:61
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:71
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:74
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:75
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:89
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:90
-#buildChart,                             #str,        call, geml-parser/src/chart.ts:133
-geml-parser--geml.ts.geml#resolveCharts, #buildChart, call, geml-parser/src/geml.ts:3867
+from,                                     to,               kind, site
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:80
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:86
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:89
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:90
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:98
+#chartAttributes,                         #str,             call, geml-parser/src/chart.ts:99
+#buildChart,                              #str,             call, geml-parser/src/chart.ts:128
+#buildChart,                              #str,             call, geml-parser/src/chart.ts:164
+#buildChart,                              #chartAttributes, call, geml-parser/src/chart.ts:114
+geml-parser--geml.ts.geml#recordsToTable, #chartAttributes, call, geml-parser/src/geml.ts:3747
+geml-parser--geml.ts.geml#resolveCharts,  #chartAttributes, call, geml-parser/src/geml.ts:3766
+geml-parser--geml.ts.geml#resolveCharts,  #buildChart,      call, geml-parser/src/geml.ts:3873
 ===
 
 === table {#unresolved format=csv hidden}
-from,        to
-#buildChart, Array.filter
-#buildChart, Array.forEach
-#buildChart, Array.includes
-#buildChart, Array.indexOf
-#buildChart, Array.map
-#buildChart, Array.push
-#buildChart, Array.some
-#buildChart, Set.has
-#buildChart, String.replace
-#buildChart, String.split
-#buildChart, String.trim
+from,             to
+#chartAttributes, Array.filter
+#chartAttributes, Array.includes
+#chartAttributes, Array.map
+#chartAttributes, Array.push
+#chartAttributes, Array.some
+#chartAttributes, Set.has
+#chartAttributes, String.split
+#chartAttributes, String.trim
+#buildChart,      Array.findIndex
+#buildChart,      Array.forEach
+#buildChart,      Array.indexOf
+#buildChart,      Array.map
+#buildChart,      Array.push
+#buildChart,      Array.some
+#buildChart,      String.replace
 ===

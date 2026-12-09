@@ -139,7 +139,7 @@ from,                                                   to,               kind, 
 #buildStatechart,                                       #isReference,     call, geml-parser/src/statechart.ts:235
 geml-parser--statechart-check.ts.geml#statechartsOf,    #buildStatechart, call, geml-parser/src/statechart-check.ts:77
 geml-parser--statechart-check.ts.geml#statechartsOf,    #buildStatechart, call, geml-parser/src/statechart-check.ts:80
-geml-parser--to-md.ts.geml#typedToMd,                   #buildStatechart, call, geml-parser/src/to-md.ts:329
+geml-parser--to-md.ts.geml#typedToMd,                   #buildStatechart, call, geml-parser/src/to-md.ts:339
 #schemaProblems,                                        #isScalar,        call, geml-parser/src/statechart.ts:360
 #schemaProblems,                                        #isScalar,        call, geml-parser/src/statechart.ts:364
 #schemaProblems,                                        #fits,            call, geml-parser/src/statechart.ts:361
@@ -157,7 +157,7 @@ geml-parser--statechart-svg.ts.geml#flowOf,             #edgeLabel,       call, 
 #mermaidOf,                                             #edgeLabel,       call, geml-parser/src/statechart.ts:492
 geml-parser--statechart-render.ts.geml#transitionsList, #guardText,       call, geml-parser/src/statechart-render.ts:41
 geml-parser--statechart-svg.ts.geml#statechartSvg,      #guardText,       call, geml-parser/src/statechart-svg.ts:452
-geml-parser--to-md.ts.geml#typedToMd,                   #mermaidOf,       call, geml-parser/src/to-md.ts:330
+geml-parser--to-md.ts.geml#typedToMd,                   #mermaidOf,       call, geml-parser/src/to-md.ts:340
 ===
 
 === table {#unresolved format=csv hidden}

@@ -1,7 +1,7 @@
 === meta
 profile = "geml-codemap/v1"
 repo = geml
-commit = d4f8f58
+commit = 8250adf
 container = file
 entry = chrome-geml-viewer--content.js.geml#main
 resolution-default = cpg
@@ -59,12 +59,12 @@ geml-parser/yaml.ts,                     geml-parser--yaml.ts.geml,             
 chrome-geml-viewer/components.js,        chrome-geml-viewer--components.js.geml,        5,       1,       0
 chrome-geml-viewer/translate-browser.js, chrome-geml-viewer--translate-browser.js.geml, 5,       1,       0
 geml-parser/statechart-check.ts,         geml-parser--statechart-check.ts.geml,         5,       1,       0
+geml-parser/chart.ts,                    geml-parser--chart.ts.geml,                    3,       2,       0
 geml-parser/readers-node.ts,             geml-parser--readers-node.ts.geml,             3,       0,       0
 chrome-geml-viewer/file-access.js,       chrome-geml-viewer--file-access.js.geml,       2,       0,       0
 chrome-geml-viewer/page.js,              chrome-geml-viewer--page.js.geml,              2,       2,       0
 chrome-geml-viewer/snapshot.js,          chrome-geml-viewer--snapshot.js.geml,          2,       1,       0
 chrome-geml-viewer/translate-map.js,     chrome-geml-viewer--translate-map.js.geml,     2,       0,       0
-geml-parser/chart.ts,                    geml-parser--chart.ts.geml,                    2,       1,       0
 geml-parser/doc-title.ts,                geml-parser--doc-title.ts.geml,                2,       2,       0
 geml-parser/render-html.ts,              geml-parser--render-html.ts.geml,              2,       1,       0
 chrome-geml-viewer/bg.js,                chrome-geml-viewer--bg.js.geml,                1,       0,       0
@@ -122,6 +122,7 @@ geml-parser/verbs.ts,                 geml-parser/to-md.ts,                    4
 chrome-geml-viewer/components.js,     chrome-geml-viewer/layout.js,            3
 chrome-geml-viewer/content.js,        chrome-geml-viewer/upgrade.js,           3
 geml-parser/cli.ts,                   geml-parser/style-resolve.ts,            3
+geml-parser/geml.ts,                  geml-parser/chart.ts,                    3
 geml-parser/geml.ts,                  geml-parser/selector.ts,                 3
 geml-parser/host-fs.ts,               geml-parser/profiles.ts,                 3
 geml-parser/host-fs.ts,               geml-parser/verbs.ts,                    3
@@ -173,7 +174,6 @@ geml-parser/coord.ts,                 geml-parser/edn.ts,                      1
 geml-parser/coord.ts,                 geml-parser/serialize.ts,                1
 geml-parser/form-check.ts,            geml-parser/geml.ts,                     1
 geml-parser/form-check.ts,            geml-parser/profiles.ts,                 1
-geml-parser/geml.ts,                  geml-parser/chart.ts,                    1
 geml-parser/geml.ts,                  geml-parser/edn.ts,                      1
 geml-parser/geml.ts,                  geml-parser/yaml.ts,                     1
 geml-parser/graph-style.ts,           geml-parser/geml.ts,                     1
@@ -189,6 +189,7 @@ geml-parser/style-resolve.ts,         geml-parser/geml.ts,                     1
 geml-parser/style-selector.ts,        geml-parser/style-diagnostics.ts,        1
 geml-parser/table.ts,                 geml-parser/attrs.ts,                    1
 geml-parser/table.ts,                 geml-parser/inline.ts,                   1
+geml-parser/to-md.ts,                 geml-parser/inline.ts,                   1
 geml-parser/to-md.ts,                 geml-parser/table.ts,                    1
 geml-parser/verbs.ts,                 geml-parser/codemap-render.ts,           1
 geml-parser/verbs.ts,                 geml-parser/render-html.ts,              1

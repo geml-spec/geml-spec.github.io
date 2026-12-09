@@ -17,9 +17,9 @@ resolution-default = cpg
 === table {#called-by format=csv}
 from,                                      to,            kind, site
 geml-parser--render.ts.geml#RenderCtx-new, #docTitle,     call, geml-parser/src/render.ts:306
-geml-parser--to-md.ts.geml#gemlToMd,       #docTitle,     call, geml-parser/src/to-md.ts:439
+geml-parser--to-md.ts.geml#gemlToMd,       #docTitle,     call, geml-parser/src/to-md.ts:449
 geml-parser--render.ts.geml#RenderCtx-new, #headingShift, call, geml-parser/src/render.ts:307
-geml-parser--to-md.ts.geml#gemlToMd,       #headingShift, call, geml-parser/src/to-md.ts:440
+geml-parser--to-md.ts.geml#gemlToMd,       #headingShift, call, geml-parser/src/to-md.ts:450
 ===
 
 === table {#unresolved format=csv hidden}

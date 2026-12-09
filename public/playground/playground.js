@@ -311510,70 +311510,89 @@ ${isHandDrawn ? "" : `
   function str(v3) {
     return v3 === void 0 ? void 0 : typeof v3 === "string" ? v3 : String(v3);
   }
-  function buildChart(attrs, table) {
+  var ATTRIBUTE_CODES = /* @__PURE__ */ new Set([
+    "chart-missing-type",
+    "chart-unknown-type",
+    "chart-unknown-rows-scope",
+    "chart-missing-channel",
+    "chart-empty-channel",
+    "chart-unused-channel"
+  ]);
+  function chartAttributes(attrs) {
     const diagnostics = [];
     const err = (code, m3) => diagnostics.push({ severity: "error", code, message: m3 });
     const warn3 = (code, m3) => diagnostics.push({ severity: "warning", code, message: m3 });
-    const fail = () => ({ model: null, diagnostics });
     const typeRaw = str(attrs["type"]);
-    if (!typeRaw) {
+    let type3;
+    if (!typeRaw)
       err("chart-missing-type", "chart: missing `type`");
-      return fail();
-    }
-    if (!TYPES.has(typeRaw)) {
+    else if (!TYPES.has(typeRaw))
       err("chart-unknown-type", `chart: unknown type \`${typeRaw}\` (supported: bar, line, area, pie, scatter; use format=vega-lite for others)`);
-      return fail();
-    }
-    const type3 = typeRaw;
-    const rowsAttr = str(attrs["rows"]) ?? "data";
-    if (!["data", "all", "summary"].includes(rowsAttr)) {
-      err("chart-unknown-rows-scope", `chart: unknown rows scope \`${rowsAttr}\` (data|all|summary)`);
-      return fail();
-    }
+    else
+      type3 = typeRaw;
+    const rows = str(attrs["rows"]) ?? "data";
+    if (!["data", "all", "summary"].includes(rows))
+      err("chart-unknown-rows-scope", `chart: unknown rows scope \`${rows}\` (data|all|summary)`);
     const x6 = str(attrs["x"]);
     const yRaw = str(attrs["y"]);
     if (!x6)
       err("chart-missing-channel", "chart: missing required channel `x`");
     if (!yRaw)
       err("chart-missing-channel", "chart: missing required channel `y`");
-    if (!x6 || !yRaw)
-      return fail();
-    let y6 = yRaw.split(",").map((s2) => s2.trim()).filter((s2) => s2 !== "");
-    if (y6.length === 0) {
+    const y6 = yRaw === void 0 ? [] : yRaw.split(",").map((c3) => c3.trim()).filter((c3) => c3 !== "");
+    if (yRaw !== void 0 && y6.length === 0)
       err("chart-empty-channel", "chart: `y` lists no columns");
-      return fail();
+    const series = type3 !== void 0 && USES[type3].has("series") ? str(attrs["series"]) : void 0;
+    const size5 = type3 !== void 0 && USES[type3].has("size") ? str(attrs["size"]) : void 0;
+    if (type3 !== void 0) {
+      if (attrs["size"] !== void 0 && size5 === void 0)
+        warn3("chart-unused-channel", `chart: \`size\` is ignored for type \`${type3}\``);
+      if (attrs["series"] !== void 0 && series === void 0)
+        warn3("chart-unused-channel", `chart: \`series\` is ignored for type \`${type3}\``);
+      if (type3 === "pie" && y6.length > 1)
+        warn3("chart-unused-channel", "chart: pie draws a single `y`; the further columns are ignored");
     }
-    if (attrs["size"] !== void 0 && !USES[type3].has("size"))
-      warn3("chart-unused-channel", `chart: \`size\` is ignored for type \`${type3}\``);
-    if (attrs["series"] !== void 0 && !USES[type3].has("series"))
-      warn3("chart-unused-channel", `chart: \`series\` is ignored for type \`${type3}\``);
-    if (type3 === "pie" && y6.length > 1) {
-      warn3("chart-unused-channel", "chart: pie uses a single `y`; extra columns ignored");
-      y6 = [y6[0]];
-    }
-    const series = USES[type3].has("series") ? str(attrs["series"]) : void 0;
-    const size5 = USES[type3].has("size") ? str(attrs["size"]) : void 0;
+    const drawn = [...x6 ? [x6] : [], ...y6, ...series ? [series] : [], ...size5 ? [size5] : []];
+    const values2 = [...y6, ...size5 ? [size5] : []];
+    const ok = type3 !== void 0 && x6 !== void 0 && y6.length > 0 && !diagnostics.some((d3) => d3.severity === "error");
+    const spec = ok ? { type: type3, x: x6, y: type3 === "pie" ? [y6[0]] : y6, rows, ...series ? { series } : {}, ...size5 ? { size: size5 } : {} } : null;
+    return { diagnostics, drawn, values: values2, spec };
+  }
+  function buildChart(attrs, table) {
+    const own = chartAttributes(attrs);
+    const diagnostics = [...own.diagnostics];
+    const err = (code, m3) => diagnostics.push({ severity: "error", code, message: m3 });
+    const warn3 = (code, m3) => diagnostics.push({ severity: "warning", code, message: m3 });
+    const fail = () => ({ model: null, diagnostics });
     const idx = (name) => table.columns.indexOf(name);
-    for (const name of [x6, ...y6, ...series ? [series] : [], ...size5 ? [size5] : []]) {
+    for (const name of own.drawn) {
       if (idx(name) < 0)
         err("chart-unknown-column", `chart: column \`${name}\` not found in table`);
     }
-    if (diagnostics.some((d3) => d3.severity === "error"))
-      return fail();
-    let picked;
+    const rowsAttr = str(attrs["rows"]) ?? "data";
+    let picked = table.rows;
     if (rowsAttr === "summary") {
-      if (!table.summary) {
+      if (!table.summary)
         err("chart-missing-summary-row", "chart: rows=summary but the table has no summary row");
-        return fail();
-      }
-      picked = [table.summary];
+      else
+        picked = [table.summary];
     } else if (rowsAttr === "all") {
       if (!table.summary)
         warn3("chart-summary-row-unavailable", "chart: rows=all but the table has no summary row; using data rows");
-      picked = table.summary ? [...table.rows, table.summary] : table.rows;
-    } else {
-      picked = table.rows;
+      else
+        picked = [...table.rows, table.summary];
     }
+    for (const c3 of new Set(own.values)) {
+      const i4 = idx(c3);
+      if (i4 < 0)
+        continue;
+      const at3 = picked.findIndex((row) => (row[i4]?.text ?? "") !== "" && typeof row[i4]?.value !== "number");
+      if (at3 >= 0)
+        err("chart-non-numeric-value", `chart: non-numeric value in row ${at3 + 1} of \`${c3}\``);
+    }
+    if (own.spec === null || diagnostics.some((d3) => d3.severity === "error"))
+      return fail();
+    const { type: type3, x: x6, y: y6, series, size: size5 } = own.spec;
     const numCols = [...y6, ...size5 ? [size5] : []];
     const xi = idx(x6);
     const si = series ? idx(series) : -1;
@@ -311585,10 +311604,6 @@ ${isHandDrawn ? "" : `
       numbers[c3] = [];
     for (const row of picked) {
       const cells = numIs.map((i4) => row[i4]);
-      if (cells.some((cell) => (cell?.text ?? "") !== "" && typeof cell?.value !== "number")) {
-        err("chart-non-numeric-value", "chart: non-numeric value in a y column");
-        return fail();
-      }
       if (cells.some((cell) => (cell?.text ?? "") === ""))
         continue;
       categories.push(row[xi]?.text ?? "");
@@ -317182,6 +317197,10 @@ ${isHandDrawn ? "" : `
     if (scheme === "http" || scheme === "https") {
       return null;
     }
+    if (scheme !== null) {
+      ctx.diags.push({ severity: "error", code: "unresolvable-table-source", message: `geml-chart: data source \`${target}\` names a disallowed URL scheme`, line: line2 });
+      return null;
+    }
     if (!opts.resolveDoc) {
       ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `geml-chart: data source \`${target}\` not checked (no document resolver)`, line: line2 });
       return null;
@@ -317527,6 +317546,7 @@ ${isHandDrawn ? "" : `
       }
       if (!opts.resolveDoc) {
         ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `table source \`${target}\` not checked (no document resolver)`, line: line2 });
+        deferBlock(block2, ctx);
         continue;
       }
       if (overBudget(ctx, line2, `table source \`${target}\``))
@@ -317691,7 +317711,7 @@ ${isHandDrawn ? "" : `
         }
         if (!opts.resolveDoc) {
           ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `view source \`${target}\` not checked (no document resolver)`, line: line2 });
-          return null;
+          return "defer";
         }
         const stack = opts._viewStack ?? [opts.self ?? ""];
         const canonical = relJoinPath(relDirPath(opts.self ?? ""), path4);
@@ -317735,7 +317755,7 @@ ${isHandDrawn ? "" : `
       }
       if (!opts.resolveDoc) {
         ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `view source \`${target}\` not checked (no document resolver)`, line: line2 });
-        return null;
+        return "defer";
       }
       if (overBudget(ctx, line2, `view source \`${target}\``))
         return null;
@@ -318169,6 +318189,10 @@ ${isHandDrawn ? "" : `
       if (route === null)
         continue;
       const { path: path4, from: from2, to } = route;
+      if ((block2.raw ?? []).some((l4) => l4.trim() !== "")) {
+        ctx.diags.push({ severity: "error", code: "code-src-and-body", message: `code: carries both \`src=\` and an inline body; exactly one is permitted`, line: line2 });
+        continue;
+      }
       if (!opts.resolveDoc) {
         ctx.diags.push({ severity: "warning", code: "unchecked-cross-document-reference", message: `code source \`${target}\` not checked (no document resolver)`, line: line2 });
         continue;
@@ -318181,17 +318205,7 @@ ${isHandDrawn ? "" : `
       const slice5 = sliceSourceRange(text4, { from: from2, to }, target, "code", line2, ctx);
       if (slice5 === null)
         continue;
-      const hasBody = (block2.raw ?? []).some((l4) => l4.trim() !== "");
-      if (hasBody) {
-        ctx.diags.push({
-          severity: "error",
-          code: "code-src-and-body",
-          message: `code: carries both \`src=\` and an inline body; exactly one is permitted`,
-          line: line2
-        });
-      } else {
-        block2.raw = slice5;
-      }
+      block2.raw = slice5;
     }
   }
   function resolveDataSources(ctx, opts) {
@@ -318261,18 +318275,7 @@ ${isHandDrawn ? "" : `
       return null;
     }
     const records = value2;
-    const typeAttr = String(attrs["type"] ?? "");
-    const uses = USES[typeAttr] ?? /* @__PURE__ */ new Set(["x", "y"]);
-    const channels2 = [];
-    for (const c3 of ["x", "y", "size", "series"]) {
-      if (!uses.has(c3))
-        continue;
-      const v3 = attrs[c3];
-      if (typeof v3 === "string")
-        for (const name of v3.split(",").map((s2) => s2.trim()).filter(Boolean))
-          channels2.push(name);
-    }
-    for (const col of channels2) {
+    for (const col of chartAttributes(attrs).drawn) {
       for (let i4 = 0; i4 < records.length; i4++) {
         const v3 = Object.hasOwn(records[i4], col) ? records[i4][col] : void 0;
         if (v3 === void 0 || v3 !== null && typeof v3 === "object") {
@@ -318284,6 +318287,8 @@ ${isHandDrawn ? "" : `
   }
   function resolveCharts(ctx, opts) {
     for (const { block: block2, line: line2 } of ctx.charts ?? []) {
+      for (const d3 of chartAttributes(block2.attrs).diagnostics)
+        ctx.diags.push({ ...d3, line: line2 });
       const ref = typeof block2.attrs["data"] === "string" ? block2.attrs["data"].trim() : "";
       if (ref === "" || ref === "#") {
         ctx.diags.push({ severity: "error", code: "chart-missing-data", message: "geml-chart: missing `data=#id`", line: line2 });
@@ -318385,7 +318390,8 @@ ${isHandDrawn ? "" : `
       if (model)
         block2.chart = model;
       for (const d3 of diagnostics)
-        ctx.diags.push({ ...d3, line: line2 });
+        if (!ATTRIBUTE_CODES.has(d3.code))
+          ctx.diags.push({ ...d3, line: line2 });
     }
   }
   function parse(source, opts = {}) {

@@ -59,19 +59,19 @@ resolution-default = cpg
 === code {#attr .leaf src=geml-parser/src/to-md.ts#L250-253 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/attr()."}
 ===
 
-=== code {#typedToMd src=geml-parser/src/to-md.ts#L256-360 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/typedToMd()."}
+=== code {#typedToMd src=geml-parser/src/to-md.ts#L256-370 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/typedToMd()."}
 ===
 
-=== code {#block src=geml-parser/src/to-md.ts#L362-376 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/block()."}
+=== code {#block src=geml-parser/src/to-md.ts#L372-386 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/block()."}
 ===
 
-=== code {#yamlValue src=geml-parser/src/to-md.ts#L382-385 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/yamlValue()."}
+=== code {#yamlValue src=geml-parser/src/to-md.ts#L392-395 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/yamlValue()."}
 ===
 
-=== code {#frontmatter src=geml-parser/src/to-md.ts#L387-393 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/frontmatter()."}
+=== code {#frontmatter src=geml-parser/src/to-md.ts#L397-403 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/frontmatter()."}
 ===
 
-=== code {#gemlToMd src=geml-parser/src/to-md.ts#L433-462 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/gemlToMd()."}
+=== code {#gemlToMd src=geml-parser/src/to-md.ts#L443-472 anchor="scip-typescript npm @geml/geml 1.14.0 src/`to-md.ts`/gemlToMd()."}
 ===
 
 === table {#calls format=csv}
@@ -117,6 +117,7 @@ from,         to,                                              kind, confidence
 #typedToMd,   #attr,                                           call,
 #typedToMd,   #attr,                                           call,
 #typedToMd,   #attr,                                           call,
+#typedToMd,   #attr,                                           call,
 #typedToMd,   #block,                                          call,
 #typedToMd,   #block,                                          call,
 #typedToMd,   #codeSpan,                                       call,
@@ -133,6 +134,8 @@ from,         to,                                              kind, confidence
 #typedToMd,   #mathLine,                                       call,
 #typedToMd,   #mdDest,                                         call,
 #typedToMd,   #tableToMd,                                      call,
+#typedToMd,   #tableToMd,                                      call,
+#typedToMd,   geml-parser--inline.ts.geml#schemeOf,            call,
 #typedToMd,   geml-parser--statechart.ts.geml#buildStatechart, call,
 #typedToMd,   geml-parser--statechart.ts.geml#mermaidOf,       call,
 #typedToMd,   geml-parser--table.ts.geml#delimitedLines,       call,
@@ -158,10 +161,10 @@ from,                                  to,           kind, site
 #inline,                               #escText,     call, geml-parser/src/to-md.ts:110
 #tableToMd,                            #escText,     call, geml-parser/src/to-md.ts:200
 #tableToMd,                            #escText,     call, geml-parser/src/to-md.ts:201
-#typedToMd,                            #escText,     call, geml-parser/src/to-md.ts:355
-#gemlToMd,                             #escText,     call, geml-parser/src/to-md.ts:458
+#typedToMd,                            #escText,     call, geml-parser/src/to-md.ts:365
+#gemlToMd,                             #escText,     call, geml-parser/src/to-md.ts:468
 #inline,                               #codeSpan,    call, geml-parser/src/to-md.ts:84
-#typedToMd,                            #codeSpan,    call, geml-parser/src/to-md.ts:312
+#typedToMd,                            #codeSpan,    call, geml-parser/src/to-md.ts:322
 #mathLine,                             #mathText,    call, geml-parser/src/to-md.ts:61
 #inline,                               #mathText,    call, geml-parser/src/to-md.ts:85
 #typedToMd,                            #mathLine,    call, geml-parser/src/to-md.ts:304
@@ -171,7 +174,7 @@ from,                                  to,           kind, site
 #inline,                               #mdDest,      call, geml-parser/src/to-md.ts:87
 #inline,                               #mdDest,      call, geml-parser/src/to-md.ts:95
 #inline,                               #mdDest,      call, geml-parser/src/to-md.ts:110
-#typedToMd,                            #mdDest,      call, geml-parser/src/to-md.ts:355
+#typedToMd,                            #mdDest,      call, geml-parser/src/to-md.ts:365
 #inline,                               #linkDest,    call, geml-parser/src/to-md.ts:88
 #seq,                                  #inline,      call, geml-parser/src/to-md.ts:119
 #inline,                               #seq,         call, geml-parser/src/to-md.ts:81
@@ -180,8 +183,8 @@ from,                                  to,           kind, site
 #inline,                               #seq,         call, geml-parser/src/to-md.ts:88
 #cellText,                             #seq,         call, geml-parser/src/to-md.ts:173
 #listToMd,                             #seq,         call, geml-parser/src/to-md.ts:225
-#block,                                #seq,         call, geml-parser/src/to-md.ts:369
-#block,                                #seq,         call, geml-parser/src/to-md.ts:371
+#block,                                #seq,         call, geml-parser/src/to-md.ts:379
+#block,                                #seq,         call, geml-parser/src/to-md.ts:381
 #seq,                                  #fencedSpan,  call, geml-parser/src/to-md.ts:119
 #seq,                                  #codeFence,   call, geml-parser/src/to-md.ts:119
 #cellText,                             #escPipe,     call, geml-parser/src/to-md.ts:173
@@ -190,31 +193,33 @@ from,                                  to,           kind, site
 #tableToMd,                            #cellText,    call, geml-parser/src/to-md.ts:208
 #tableToMd,                            #sep,         call, geml-parser/src/to-md.ts:202
 #typedToMd,                            #tableToMd,   call, geml-parser/src/to-md.ts:310
-#block,                                #listToMd,    call, geml-parser/src/to-md.ts:373
+#typedToMd,                            #tableToMd,   call, geml-parser/src/to-md.ts:319
+#block,                                #listToMd,    call, geml-parser/src/to-md.ts:383
 #typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:280
 #typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:300
 #typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:302
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:319
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:327
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:330
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:332
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:334
-#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:359
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:329
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:337
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:340
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:342
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:344
+#typedToMd,                            #fence,       call, geml-parser/src/to-md.ts:369
 #typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:280
 #typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:291
 #typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:299
-#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:312
-#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:314
+#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:316
 #typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:318
-#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:325
-#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:327
-#block,                                #typedToMd,   call, geml-parser/src/to-md.ts:374
+#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:324
+#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:328
+#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:335
+#typedToMd,                            #attr,        call, geml-parser/src/to-md.ts:337
+#block,                                #typedToMd,   call, geml-parser/src/to-md.ts:384
 #listToMd,                             #block,       call, geml-parser/src/to-md.ts:230
 #typedToMd,                            #block,       call, geml-parser/src/to-md.ts:268
 #typedToMd,                            #block,       call, geml-parser/src/to-md.ts:271
-#gemlToMd,                             #block,       call, geml-parser/src/to-md.ts:451
-#frontmatter,                          #yamlValue,   call, geml-parser/src/to-md.ts:392
-#gemlToMd,                             #frontmatter, call, geml-parser/src/to-md.ts:457
+#gemlToMd,                             #block,       call, geml-parser/src/to-md.ts:461
+#frontmatter,                          #yamlValue,   call, geml-parser/src/to-md.ts:402
+#gemlToMd,                             #frontmatter, call, geml-parser/src/to-md.ts:467
 geml-parser--verbs.ts.geml#transform,  #gemlToMd,    call, geml-parser/src/verbs.ts:1035
 geml-parser--verbs.ts.geml#transform,  #gemlToMd,    call, geml-parser/src/verbs.ts:1056
 geml-parser--verbs.ts.geml#transform,  #gemlToMd,    call, geml-parser/src/verbs.ts:1080

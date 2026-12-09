@@ -1083,6 +1083,13 @@
       "id": "chainSitesIn"
     }
   ],
+  "chartAttributes": [
+    {
+      "anchor": "scip-typescript npm @geml/geml 1.14.0 src/`chart.ts`/chartAttributes().",
+      "doc": "geml-parser--chart.ts.geml",
+      "id": "chartAttributes"
+    }
+  ],
   "chartSourceTable": [
     {
       "anchor": "scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/chartSourceTable().",
