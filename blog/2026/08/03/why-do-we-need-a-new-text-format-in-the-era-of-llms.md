@@ -12,7 +12,7 @@ excerpt: "Everyone asks this question: we already have Markdown, AsciiDoc, JSON,
 head:
   - - script
     - type: application/ld+json
-    - "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Why Do We Need a New Text Format in the Era of LLMs?\",\"datePublished\":\"2026-08-03\",\"inLanguage\":\"en\",\"author\":{\"@type\":\"Organization\",\"name\":\"GEML\",\"url\":\"https://geml-spec.github.io/\"},\"url\":\"https://geml-spec.github.io/blog/2026/08/03/why-do-we-need-a-new-text-format-in-the-era-of-llms\"}"
+    - "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Why Do We Need a New Text Format in the Era of LLMs?\",\"datePublished\":\"2026-08-03\",\"inLanguage\":\"en\",\"author\":{\"@type\":\"Organization\",\"name\":\"GEML\",\"url\":\"https://geml-spec.org/\"},\"url\":\"https://geml-spec.org/blog/2026/08/03/why-do-we-need-a-new-text-format-in-the-era-of-llms\"}"
 ---
 
 

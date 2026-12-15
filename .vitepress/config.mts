@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
 import { isZh } from './lang'
 
-const SITE = 'https://geml-spec.github.io'
+const SITE = 'https://geml-spec.org'
 // The card a shared link shows; outside public/logo/, which geml's update.mjs rewrites.
 const OG_IMAGE = `${SITE}/og/geml-card.png`
 

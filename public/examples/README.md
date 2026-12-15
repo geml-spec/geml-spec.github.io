@@ -1,6 +1,6 @@
 # GEML examples
 
-The demos the [demos page](https://geml-spec.github.io/demos) shows, each on a page of
+The demos the [demos page](https://geml-spec.org/demos) shows, each on a page of
 its own: the result, then the GEML that made it. They are watched, not edited — the
 editable tour is the [playground](../playground/).
 
@@ -24,7 +24,7 @@ replica of a GitHub blob page — top bar, repository nav, file tree, breadcrumb
 commit row, Preview/Code/Blame, four dropdown menus — showing its own
 `article.geml`, a short note on pour-over coffee, as the file being viewed.
 
-**See it** on the [demos page](https://geml-spec.github.io/demos/style), drawn by
+**See it** on the [demos page](https://geml-spec.org/demos/style), drawn by
 `render.html`. **Or open `style-demo/page.geml` itself** with
 [`geml-viewer`](https://github.com/geml-spec/geml/tree/main/integrations/chrome-geml-viewer)
 installed: the opening note tells you what you are looking at, then fades.

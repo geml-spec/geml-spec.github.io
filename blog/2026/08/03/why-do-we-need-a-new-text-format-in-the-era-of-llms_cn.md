@@ -12,7 +12,7 @@ excerpt: "我们已经有了 Markdown、AsciiDoc，也有 JSON、XML，为什么
 head:
   - - script
     - type: application/ld+json
-    - "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"为什么大模型时代需要一种全新的文本格式？\",\"datePublished\":\"2026-08-03\",\"inLanguage\":\"zh-Hans\",\"author\":{\"@type\":\"Organization\",\"name\":\"GEML\",\"url\":\"https://geml-spec.github.io/\"},\"url\":\"https://geml-spec.github.io/blog/2026/08/03/why-do-we-need-a-new-text-format-in-the-era-of-llms_cn\"}"
+    - "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"为什么大模型时代需要一种全新的文本格式？\",\"datePublished\":\"2026-08-03\",\"inLanguage\":\"zh-Hans\",\"author\":{\"@type\":\"Organization\",\"name\":\"GEML\",\"url\":\"https://geml-spec.org/\"},\"url\":\"https://geml-spec.org/blog/2026/08/03/why-do-we-need-a-new-text-format-in-the-era-of-llms_cn\"}"
 ---
 
 # 为什么大模型时代需要一种全新的文本格式？

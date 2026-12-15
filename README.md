@@ -1,6 +1,6 @@
 # geml-spec.github.io
 
-The GEML website: <https://geml-spec.github.io/>. Built with [VitePress](https://vitepress.dev).
+The GEML website: <https://geml-spec.org/>. Built with [VitePress](https://vitepress.dev).
 
 Everything the site serves is committed here, and this repository builds nothing
 from another one. The site **authors** the home page, Get Started, the cheat

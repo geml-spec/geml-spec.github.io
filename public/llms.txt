@@ -90,5 +90,5 @@ The links below are raw Markdown.
 - [Manifesto](https://raw.githubusercontent.com/geml-spec/geml-spec.github.io/main/manifesto.md): Doc-as-a-Base, the design principles and their limits.
 - [Why a new text format](https://raw.githubusercontent.com/geml-spec/geml-spec.github.io/main/blog/2026/08/03/why-do-we-need-a-new-text-format-in-the-era-of-llms.md): the case for GEML in one essay.
 - [Rust implementation](https://github.com/geml-spec/geml/tree/main/geml-parser-rs): an independent parser (Rust + WebAssembly), written from the specification and its conformance suite.
-- [Playground](https://geml-spec.github.io/playground/): interactive editor with live rendering; needs a browser with JavaScript.
+- [Playground](https://geml-spec.org/playground/): interactive editor with live rendering; needs a browser with JavaScript.
 - [Source](https://github.com/geml-spec/geml): specification, parser, integrations, issues.

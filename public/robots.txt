@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://geml-spec.github.io/sitemap.xml
+Sitemap: https://geml-spec.org/sitemap.xml

@@ -8,7 +8,7 @@ spec = "1.0"
 
 Every line below is part of a tree an agent can address. Prose is a *flow*
 paragraph, so it carries inline markup — **strong**, ~~struck~~, `inline code`,
-math $a^2 + b^2$, a [link](https://geml-spec.github.io/geml/) — and it can point
+math $a^2 + b^2$, a [link](https://geml-spec.org/geml/) — and it can point
 at any block by id: see [[#b-facts]] and the note at [[#b-checked]].[^b-why]
 
 Values from `meta` interpolate: this is chapter {{chapter}}, against GEML

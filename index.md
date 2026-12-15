@@ -6,7 +6,7 @@ titleTemplate: A lightweight markup language with uniform, addressable blocks an
 head:
   - - script
     - type: application/ld+json
-    - '{"@context":"https://schema.org","@type":"WebSite","name":"GEML","alternateName":"General Expressive Markup Language","url":"https://geml-spec.github.io/"}'
+    - '{"@context":"https://schema.org","@type":"WebSite","name":"GEML","alternateName":"General Expressive Markup Language","url":"https://geml-spec.org/"}'
 
 hero:
   name: GEML
