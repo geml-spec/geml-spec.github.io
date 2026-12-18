@@ -7,13 +7,13 @@ resolution-default = cpg
 
 # geml-parser/readers-node.ts
 
-=== code {#loadReaders src=geml-parser/src/readers-node.ts#L16-32 anchor="scip-typescript npm @geml/geml 1.14.0 src/`readers-node.ts`/loadReaders()."}
+=== code {#loadReaders src=geml-parser/src/readers-node.ts#L16-32 anchor="scip-typescript npm @geml/geml 1.14.1 src/`readers-node.ts`/loadReaders()."}
 ===
 
-=== code {#readerFlagFromGlob src=geml-parser/src/readers-node.ts#L42-44 anchor="scip-typescript npm @geml/geml 1.14.0 src/`readers-node.ts`/readerFlagFromGlob()."}
+=== code {#readerFlagFromGlob src=geml-parser/src/readers-node.ts#L42-44 anchor="scip-typescript npm @geml/geml 1.14.1 src/`readers-node.ts`/readerFlagFromGlob()."}
 ===
 
-=== code {#liftReaderFlags src=geml-parser/src/readers-node.ts#L51-68 anchor="scip-typescript npm @geml/geml 1.14.0 src/`readers-node.ts`/liftReaderFlags()."}
+=== code {#liftReaderFlags src=geml-parser/src/readers-node.ts#L51-68 anchor="scip-typescript npm @geml/geml 1.14.1 src/`readers-node.ts`/liftReaderFlags()."}
 ===
 
 === table {#calls format=csv}

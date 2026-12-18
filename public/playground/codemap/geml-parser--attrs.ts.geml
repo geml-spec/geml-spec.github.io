@@ -8,28 +8,28 @@ resolution-default = cpg
 
 # geml-parser/attrs.ts
 
-=== code {#oddNames src=geml-parser/src/attrs.ts#L33-42 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/oddNames()."}
+=== code {#oddNames src=geml-parser/src/attrs.ts#L33-42 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/oddNames()."}
 ===
 
-=== code {#duplicateNames src=geml-parser/src/attrs.ts#L63-73 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/duplicateNames()."}
+=== code {#duplicateNames src=geml-parser/src/attrs.ts#L63-73 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/duplicateNames()."}
 ===
 
-=== code {#unescapeQuoted .leaf src=geml-parser/src/attrs.ts#L80-88 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/unescapeQuoted()."}
+=== code {#unescapeQuoted .leaf src=geml-parser/src/attrs.ts#L80-88 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/unescapeQuoted()."}
 ===
 
-=== code {#coerce src=geml-parser/src/attrs.ts#L90-103 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/coerce()."}
+=== code {#coerce src=geml-parser/src/attrs.ts#L90-103 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/coerce()."}
 ===
 
-=== code {#tokenize src=geml-parser/src/attrs.ts#L112-132 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/tokenize()."}
+=== code {#tokenize src=geml-parser/src/attrs.ts#L112-132 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/tokenize()."}
 ===
 
-=== code {#parseAttrs src=geml-parser/src/attrs.ts#L135-160 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/parseAttrs()."}
+=== code {#parseAttrs src=geml-parser/src/attrs.ts#L135-160 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/parseAttrs()."}
 ===
 
-=== code {#nfd src=geml-parser/src/attrs.ts#L173-175 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/nfd()."}
+=== code {#nfd src=geml-parser/src/attrs.ts#L173-175 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/nfd()."}
 ===
 
-=== code {#nfdSorted src=geml-parser/src/attrs.ts#L183-202 anchor="scip-typescript npm @geml/geml 1.14.0 src/`attrs.ts`/nfdSorted()."}
+=== code {#nfdSorted src=geml-parser/src/attrs.ts#L183-202 anchor="scip-typescript npm @geml/geml 1.14.1 src/`attrs.ts`/nfdSorted()."}
 ===
 
 === table {#calls format=csv}

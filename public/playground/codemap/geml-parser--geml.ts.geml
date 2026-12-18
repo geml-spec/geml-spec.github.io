@@ -8,469 +8,469 @@ resolution-default = cpg
 
 # geml-parser/geml.ts
 
-=== code {#reLit src=geml-parser/src/geml.ts#L63-65 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reLit()."}
+=== code {#reLit src=geml-parser/src/geml.ts#L63-65 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/reLit()."}
 ===
 
-=== code {#labeledClose src=geml-parser/src/geml.ts#L72-74 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/labeledClose()."}
+=== code {#labeledClose src=geml-parser/src/geml.ts#L72-74 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/labeledClose()."}
 ===
 
-=== code {#FormatReader-read .leaf name="FormatReader.read" src=geml-parser/src/geml.ts#L107-107 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/FormatReader#read()."}
+=== code {#FormatReader-read .leaf name="FormatReader.read" src=geml-parser/src/geml.ts#L107-107 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/FormatReader#read()."}
 ===
 
-=== code {#readerProblems src=geml-parser/src/geml.ts#L115-137 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readerProblems()."}
+=== code {#readerProblems src=geml-parser/src/geml.ts#L115-137 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readerProblems()."}
 ===
 
-=== code {#readerForPath src=geml-parser/src/geml.ts#L140-143 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readerForPath()."}
+=== code {#readerForPath src=geml-parser/src/geml.ts#L140-143 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readerForPath()."}
 ===
 
-=== code {#builtinFormat src=geml-parser/src/geml.ts#L146-149 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/builtinFormat()."}
+=== code {#builtinFormat src=geml-parser/src/geml.ts#L146-149 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/builtinFormat()."}
 ===
 
-=== code {#sourceFormat src=geml-parser/src/geml.ts#L157-166 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sourceFormat()."}
+=== code {#sourceFormat src=geml-parser/src/geml.ts#L157-166 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/sourceFormat()."}
 ===
 
-=== code {#readDataSource src=geml-parser/src/geml.ts#L169-171 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDataSource()."}
+=== code {#readDataSource src=geml-parser/src/geml.ts#L169-171 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readDataSource()."}
 ===
 
-=== code {#stepsText src=geml-parser/src/geml.ts#L174-176 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/stepsText()."}
+=== code {#stepsText src=geml-parser/src/geml.ts#L174-176 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/stepsText()."}
 ===
 
-=== code {#parseDataBody src=geml-parser/src/geml.ts#L195-312 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseDataBody()."}
+=== code {#parseDataBody src=geml-parser/src/geml.ts#L195-312 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/parseDataBody()."}
 ===
 
-=== code {#jsonErrorLine src=geml-parser/src/geml.ts#L324-326 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/jsonErrorLine()."}
+=== code {#jsonErrorLine src=geml-parser/src/geml.ts#L324-326 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/jsonErrorLine()."}
 ===
 
-=== code {#jsonErrorOffset src=geml-parser/src/geml.ts#L328-410 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/jsonErrorOffset()."}
+=== code {#jsonErrorOffset src=geml-parser/src/geml.ts#L328-410 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/jsonErrorOffset()."}
 ===
 
-=== code {#reportDuplicateNames src=geml-parser/src/geml.ts#L681-692 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportDuplicateNames()."}
+=== code {#reportDuplicateNames src=geml-parser/src/geml.ts#L681-692 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/reportDuplicateNames()."}
 ===
 
-=== code {#reportOddNames src=geml-parser/src/geml.ts#L694-704 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportOddNames()."}
+=== code {#reportOddNames src=geml-parser/src/geml.ts#L694-704 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/reportOddNames()."}
 ===
 
-=== code {#matchHeading src=geml-parser/src/geml.ts#L708-715 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/matchHeading()."}
+=== code {#matchHeading src=geml-parser/src/geml.ts#L708-715 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/matchHeading()."}
 ===
 
-=== code {#headingObjectStart src=geml-parser/src/geml.ts#L725-743 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headingObjectStart()."}
+=== code {#headingObjectStart src=geml-parser/src/geml.ts#L725-743 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/headingObjectStart()."}
 ===
 
-=== code {#verbatimMask src=geml-parser/src/geml.ts#L748-768 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/verbatimMask()."}
+=== code {#verbatimMask src=geml-parser/src/geml.ts#L748-768 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/verbatimMask()."}
 ===
 
-=== code {#looksLikeAttrObject src=geml-parser/src/geml.ts#L776-779 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/looksLikeAttrObject()."}
+=== code {#looksLikeAttrObject src=geml-parser/src/geml.ts#L776-779 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/looksLikeAttrObject()."}
 ===
 
-=== code {#lastAttrObjectLike src=geml-parser/src/geml.ts#L793-827 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/lastAttrObjectLike()."}
+=== code {#lastAttrObjectLike src=geml-parser/src/geml.ts#L793-827 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/lastAttrObjectLike()."}
 ===
 
-=== code {#clip src=geml-parser/src/geml.ts#L830-832 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/clip()."}
+=== code {#clip src=geml-parser/src/geml.ts#L830-832 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/clip()."}
 ===
 
-=== code {#isCloseFence src=geml-parser/src/geml.ts#L876-885 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isCloseFence()."}
+=== code {#isCloseFence src=geml-parser/src/geml.ts#L876-885 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/isCloseFence()."}
 ===
 
-=== code {#isMarkdownPath src=geml-parser/src/geml.ts#L918-920 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isMarkdownPath()."}
+=== code {#isMarkdownPath src=geml-parser/src/geml.ts#L918-920 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/isMarkdownPath()."}
 ===
 
-=== code {#headingId src=geml-parser/src/geml.ts#L937-953 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headingId()."}
+=== code {#headingId src=geml-parser/src/geml.ts#L937-953 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/headingId()."}
 ===
 
-=== code {#registerGithubAnchor src=geml-parser/src/geml.ts#L967-985 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/registerGithubAnchor()."}
+=== code {#registerGithubAnchor src=geml-parser/src/geml.ts#L967-985 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/registerGithubAnchor()."}
 ===
 
-=== code {#withoutClosingHashes src=geml-parser/src/geml.ts#L991-996 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutClosingHashes()."}
+=== code {#withoutClosingHashes src=geml-parser/src/geml.ts#L991-996 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/withoutClosingHashes()."}
 ===
 
-=== code {#withoutMarkup src=geml-parser/src/geml.ts#L1009-1023 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutMarkup()."}
+=== code {#withoutMarkup src=geml-parser/src/geml.ts#L1009-1023 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/withoutMarkup()."}
 ===
 
-=== code {#renderedText src=geml-parser/src/geml.ts#L1025-1037 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/renderedText()."}
+=== code {#renderedText src=geml-parser/src/geml.ts#L1025-1037 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/renderedText()."}
 ===
 
-=== code {#withoutCodeSpans src=geml-parser/src/geml.ts#L1043-1065 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/withoutCodeSpans()."}
+=== code {#withoutCodeSpans src=geml-parser/src/geml.ts#L1043-1065 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/withoutCodeSpans()."}
 ===
 
-=== code {#slug src=geml-parser/src/geml.ts#L1070-1077 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/slug()."}
+=== code {#slug src=geml-parser/src/geml.ts#L1070-1077 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/slug()."}
 ===
 
-=== code {#nameKey src=geml-parser/src/geml.ts#L1086-1088 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/nameKey()."}
+=== code {#nameKey src=geml-parser/src/geml.ts#L1086-1088 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/nameKey()."}
 ===
 
-=== code {#interpolate src=geml-parser/src/geml.ts#L1101-1155 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/interpolate()."}
+=== code {#interpolate src=geml-parser/src/geml.ts#L1101-1155 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/interpolate()."}
 ===
 
-=== code {#idOf .leaf src=geml-parser/src/geml.ts#L1159-1161 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/idOf()."}
+=== code {#idOf .leaf src=geml-parser/src/geml.ts#L1159-1161 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/idOf()."}
 ===
 
-=== code {#registerId src=geml-parser/src/geml.ts#L1163-1171 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/registerId()."}
+=== code {#registerId src=geml-parser/src/geml.ts#L1163-1171 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/registerId()."}
 ===
 
-=== code {#matchMarker src=geml-parser/src/geml.ts#L1180-1192 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/matchMarker()."}
+=== code {#matchMarker src=geml-parser/src/geml.ts#L1180-1192 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/matchMarker()."}
 ===
 
-=== code {#indentColumns .leaf src=geml-parser/src/geml.ts#L1196-1204 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/indentColumns()."}
+=== code {#indentColumns .leaf src=geml-parser/src/geml.ts#L1196-1204 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/indentColumns()."}
 ===
 
-=== code {#makeListItem src=geml-parser/src/geml.ts#L1206-1223 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/makeListItem()."}
+=== code {#makeListItem src=geml-parser/src/geml.ts#L1206-1223 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/makeListItem()."}
 ===
 
-=== code {#parseList src=geml-parser/src/geml.ts#L1229-1287 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseList()."}
+=== code {#parseList src=geml-parser/src/geml.ts#L1229-1287 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/parseList()."}
 ===
 
-=== code {#documentLines src=geml-parser/src/geml.ts#L1306-1310 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/documentLines()."}
+=== code {#documentLines src=geml-parser/src/geml.ts#L1306-1310 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/documentLines()."}
 ===
 
-=== code {#scanFenceBody src=geml-parser/src/geml.ts#L1312-1339 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanFenceBody()."}
+=== code {#scanFenceBody src=geml-parser/src/geml.ts#L1312-1339 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/scanFenceBody()."}
 ===
 
-=== code {#reportUnknownAttrs src=geml-parser/src/geml.ts#L1348-1356 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportUnknownAttrs()."}
+=== code {#reportUnknownAttrs src=geml-parser/src/geml.ts#L1348-1356 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/reportUnknownAttrs()."}
 ===
 
-=== code {#bodyModeFor src=geml-parser/src/geml.ts#L1366-1405 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/bodyModeFor()."}
+=== code {#bodyModeFor src=geml-parser/src/geml.ts#L1366-1405 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/bodyModeFor()."}
 ===
 
-=== code {#recordEmbedSrc src=geml-parser/src/geml.ts#L1412-1458 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/recordEmbedSrc()."}
+=== code {#recordEmbedSrc src=geml-parser/src/geml.ts#L1412-1458 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/recordEmbedSrc()."}
 ===
 
-=== code {#readDataBody src=geml-parser/src/geml.ts#L1474-1535 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDataBody()."}
+=== code {#readDataBody src=geml-parser/src/geml.ts#L1474-1535 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readDataBody()."}
 ===
 
-=== code {#readCodeBody src=geml-parser/src/geml.ts#L1544-1556 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readCodeBody()."}
+=== code {#readCodeBody src=geml-parser/src/geml.ts#L1544-1556 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readCodeBody()."}
 ===
 
-=== code {#readFormOptionsBody src=geml-parser/src/geml.ts#L1563-1572 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readFormOptionsBody()."}
+=== code {#readFormOptionsBody src=geml-parser/src/geml.ts#L1563-1572 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readFormOptionsBody()."}
 ===
 
-=== code {#readTableBody src=geml-parser/src/geml.ts#L1578-1598 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readTableBody()."}
+=== code {#readTableBody src=geml-parser/src/geml.ts#L1578-1598 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readTableBody()."}
 ===
 
-=== code {#readViewBody src=geml-parser/src/geml.ts#L1605-1624 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readViewBody()."}
+=== code {#readViewBody src=geml-parser/src/geml.ts#L1605-1624 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readViewBody()."}
 ===
 
-=== code {#readDiagramBody src=geml-parser/src/geml.ts#L1631-1665 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readDiagramBody()."}
+=== code {#readDiagramBody src=geml-parser/src/geml.ts#L1631-1665 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readDiagramBody()."}
 ===
 
-=== code {#readTypedRawBody src=geml-parser/src/geml.ts#L1674-1680 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readTypedRawBody()."}
+=== code {#readTypedRawBody src=geml-parser/src/geml.ts#L1674-1680 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readTypedRawBody()."}
 ===
 
-=== code {#checkFormChild src=geml-parser/src/geml.ts#L1708-1720 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkFormChild()."}
+=== code {#checkFormChild src=geml-parser/src/geml.ts#L1708-1720 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/checkFormChild()."}
 ===
 
-=== code {#checkFieldName src=geml-parser/src/geml.ts#L1726-1739 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkFieldName()."}
+=== code {#checkFieldName src=geml-parser/src/geml.ts#L1726-1739 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/checkFieldName()."}
 ===
 
-=== code {#readFencedBlock src=geml-parser/src/geml.ts#L1741-1805 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/readFencedBlock()."}
+=== code {#readFencedBlock src=geml-parser/src/geml.ts#L1741-1805 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/readFencedBlock()."}
 ===
 
-=== code {#tickOpen src=geml-parser/src/geml.ts#L1820-1826 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tickOpen()."}
+=== code {#tickOpen src=geml-parser/src/geml.ts#L1820-1826 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/tickOpen()."}
 ===
 
-=== code {#tickClose src=geml-parser/src/geml.ts#L1828-1836 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tickClose()."}
+=== code {#tickClose src=geml-parser/src/geml.ts#L1828-1836 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/tickClose()."}
 ===
 
-=== code {#backtickShield src=geml-parser/src/geml.ts#L1838-1880 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/backtickShield()."}
+=== code {#backtickShield src=geml-parser/src/geml.ts#L1838-1880 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/backtickShield()."}
 ===
 
-=== code {#markdownCodeRuns src=geml-parser/src/geml.ts#L1907-1954 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/markdownCodeRuns()."}
+=== code {#markdownCodeRuns src=geml-parser/src/geml.ts#L1907-1954 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/markdownCodeRuns()."}
 ===
 
-=== code {#opensBlock src=geml-parser/src/geml.ts#L1958-1962 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/opensBlock()."}
+=== code {#opensBlock src=geml-parser/src/geml.ts#L1958-1962 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/opensBlock()."}
 ===
 
-=== code {#footnoteEnd src=geml-parser/src/geml.ts#L1967-1976 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/footnoteEnd()."}
+=== code {#footnoteEnd src=geml-parser/src/geml.ts#L1967-1976 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/footnoteEnd()."}
 ===
 
-=== code {#shieldFor src=geml-parser/src/geml.ts#L1980-1985 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/shieldFor()."}
+=== code {#shieldFor src=geml-parser/src/geml.ts#L1980-1985 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/shieldFor()."}
 ===
 
-=== code {#markdownBlockRuns src=geml-parser/src/geml.ts#L2020-2049 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/markdownBlockRuns()."}
+=== code {#markdownBlockRuns src=geml-parser/src/geml.ts#L2020-2049 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/markdownBlockRuns()."}
 ===
 
-=== code {#structureFor src=geml-parser/src/geml.ts#L2051-2089 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/structureFor()."}
+=== code {#structureFor src=geml-parser/src/geml.ts#L2051-2089 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/structureFor()."}
 ===
 
-=== code {#knownTo src=geml-parser/src/geml.ts#L2092-2092 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/knownTo."}
+=== code {#knownTo src=geml-parser/src/geml.ts#L2092-2092 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/knownTo."}
 ===
 
-=== code {#scanProse src=geml-parser/src/geml.ts#L2107-2125 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanProse()."}
+=== code {#scanProse src=geml-parser/src/geml.ts#L2107-2125 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/scanProse()."}
 ===
 
-=== code {#scanBlocks src=geml-parser/src/geml.ts#L2127-2315 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanBlocks()."}
+=== code {#scanBlocks src=geml-parser/src/geml.ts#L2127-2315 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/scanBlocks()."}
 ===
 
-=== code {#inexactMessage .leaf src=geml-parser/src/geml.ts#L2319-2321 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/inexactMessage()."}
+=== code {#inexactMessage .leaf src=geml-parser/src/geml.ts#L2319-2321 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/inexactMessage()."}
 ===
 
-=== code {#parseData src=geml-parser/src/geml.ts#L2323-2332 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseData()."}
+=== code {#parseData src=geml-parser/src/geml.ts#L2323-2332 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/parseData()."}
 ===
 
-=== code {#chartSourceTable src=geml-parser/src/geml.ts#L2350-2392 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/chartSourceTable()."}
+=== code {#chartSourceTable src=geml-parser/src/geml.ts#L2350-2392 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/chartSourceTable()."}
 ===
 
-=== code {#trimWhiteSpaceEnd src=geml-parser/src/geml.ts#L2405-2409 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/trimWhiteSpaceEnd()."}
+=== code {#trimWhiteSpaceEnd src=geml-parser/src/geml.ts#L2405-2409 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/trimWhiteSpaceEnd()."}
 ===
 
-=== code {#partOf src=geml-parser/src/geml.ts#L2414-2417 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/partOf()."}
+=== code {#partOf src=geml-parser/src/geml.ts#L2414-2417 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/partOf()."}
 ===
 
-=== code {#soleParagraph src=geml-parser/src/geml.ts#L2421-2426 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/soleParagraph()."}
+=== code {#soleParagraph src=geml-parser/src/geml.ts#L2421-2426 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/soleParagraph()."}
 ===
 
-=== code {#chainSitesIn src=geml-parser/src/geml.ts#L2446-2469 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/chainSitesIn()."}
+=== code {#chainSitesIn src=geml-parser/src/geml.ts#L2446-2469 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/chainSitesIn()."}
 ===
 
-=== code {#detectTransclusionCycles src=geml-parser/src/geml.ts#L2471-2536 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/detectTransclusionCycles()."}
+=== code {#detectTransclusionCycles src=geml-parser/src/geml.ts#L2471-2536 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/detectTransclusionCycles()."}
 ===
 
-=== code {#reportBorrowedVocabularies src=geml-parser/src/geml.ts#L2562-2580 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/reportBorrowedVocabularies()."}
+=== code {#reportBorrowedVocabularies src=geml-parser/src/geml.ts#L2562-2580 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/reportBorrowedVocabularies()."}
 ===
 
-=== code {#proseRunKeys src=geml-parser/src/geml.ts#L2591-2598 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRunKeys()."}
+=== code {#proseRunKeys src=geml-parser/src/geml.ts#L2591-2598 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/proseRunKeys()."}
 ===
 
-=== code {#projectableInlines src=geml-parser/src/geml.ts#L2600-2611 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/projectableInlines()."}
+=== code {#projectableInlines src=geml-parser/src/geml.ts#L2600-2611 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/projectableInlines()."}
 ===
 
-=== code {#DocReads-parsed .leaf name="DocReads.parsed" src=geml-parser/src/geml.ts#L2619-2619 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/DocReads#parsed()."}
+=== code {#DocReads-parsed .leaf name="DocReads.parsed" src=geml-parser/src/geml.ts#L2619-2619 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/DocReads#parsed()."}
 ===
 
-=== code {#DocReads-text .leaf name="DocReads.text" src=geml-parser/src/geml.ts#L2619-2619 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/DocReads#text()."}
+=== code {#DocReads-text .leaf name="DocReads.text" src=geml-parser/src/geml.ts#L2619-2619 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/DocReads#text()."}
 ===
 
-=== code {#docReads src=geml-parser/src/geml.ts#L2620-2635 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/docReads()."}
+=== code {#docReads src=geml-parser/src/geml.ts#L2620-2635 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/docReads()."}
 ===
 
-=== code {#validateProjections src=geml-parser/src/geml.ts#L2637-2659 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateProjections()."}
+=== code {#validateProjections src=geml-parser/src/geml.ts#L2637-2659 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/validateProjections()."}
 ===
 
-=== code {#relJoinPath src=geml-parser/src/geml.ts#L2662-2677 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relJoinPath()."}
+=== code {#relJoinPath src=geml-parser/src/geml.ts#L2662-2677 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/relJoinPath()."}
 ===
 
-=== code {#relDirPath src=geml-parser/src/geml.ts#L2679-2682 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relDirPath()."}
+=== code {#relDirPath src=geml-parser/src/geml.ts#L2679-2682 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/relDirPath()."}
 ===
 
-=== code {#gatherEmbeds src=geml-parser/src/geml.ts#L2685-2689 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/gatherEmbeds()."}
+=== code {#gatherEmbeds src=geml-parser/src/geml.ts#L2685-2689 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/gatherEmbeds()."}
 ===
 
-=== code {#tableFromDocument src=geml-parser/src/geml.ts#L2696-2713 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/tableFromDocument()."}
+=== code {#tableFromDocument src=geml-parser/src/geml.ts#L2696-2713 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/tableFromDocument()."}
 ===
 
-=== code {#checkReservedMetaId src=geml-parser/src/geml.ts#L2721-2750 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/checkReservedMetaId()."}
+=== code {#checkReservedMetaId src=geml-parser/src/geml.ts#L2721-2750 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/checkReservedMetaId()."}
 ===
 
-=== code {#borrow src=geml-parser/src/geml.ts#L2756-2762 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/borrow()."}
+=== code {#borrow src=geml-parser/src/geml.ts#L2756-2762 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/borrow()."}
 ===
 
-=== code {#overBudget src=geml-parser/src/geml.ts#L2764-2766 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/overBudget()."}
+=== code {#overBudget src=geml-parser/src/geml.ts#L2764-2766 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/overBudget()."}
 ===
 
-=== code {#resolveTableSources src=geml-parser/src/geml.ts#L2768-2816 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveTableSources()."}
+=== code {#resolveTableSources src=geml-parser/src/geml.ts#L2768-2816 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/resolveTableSources()."}
 ===
 
-=== code {#copyRelation src=geml-parser/src/geml.ts#L2821-2831 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/copyRelation()."}
+=== code {#copyRelation src=geml-parser/src/geml.ts#L2821-2831 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/copyRelation()."}
 ===
 
-=== code {#deferBlock src=geml-parser/src/geml.ts#L2836-2843 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/deferBlock()."}
+=== code {#deferBlock src=geml-parser/src/geml.ts#L2836-2843 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/deferBlock()."}
 ===
 
-=== code {#defers src=geml-parser/src/geml.ts#L2849-2857 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/defers()."}
+=== code {#defers src=geml-parser/src/geml.ts#L2849-2857 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/defers()."}
 ===
 
-=== code {#relationBlock src=geml-parser/src/geml.ts#L2859-2870 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relationBlock()."}
+=== code {#relationBlock src=geml-parser/src/geml.ts#L2859-2870 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/relationBlock()."}
 ===
 
-=== code {#remoteRelation src=geml-parser/src/geml.ts#L2873-2927 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/remoteRelation()."}
+=== code {#remoteRelation src=geml-parser/src/geml.ts#L2873-2927 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/remoteRelation()."}
 ===
 
-=== code {#relationOfRecords src=geml-parser/src/geml.ts#L2929-2936 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/relationOfRecords()."}
+=== code {#relationOfRecords src=geml-parser/src/geml.ts#L2929-2936 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/relationOfRecords()."}
 ===
 
-=== code {#dataRelation src=geml-parser/src/geml.ts#L2943-2956 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/dataRelation()."}
+=== code {#dataRelation src=geml-parser/src/geml.ts#L2943-2956 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/dataRelation()."}
 ===
 
-=== code {#resolveViewSources src=geml-parser/src/geml.ts#L2958-3108 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveViewSources()."}
+=== code {#resolveViewSources src=geml-parser/src/geml.ts#L2958-3108 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/resolveViewSources()."}
 ===
 
-=== code {#blockCaption .leaf src=geml-parser/src/geml.ts#L3110-3113 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockCaption()."}
+=== code {#blockCaption .leaf src=geml-parser/src/geml.ts#L3110-3113 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/blockCaption()."}
 ===
 
-=== code {#gatherIds src=geml-parser/src/geml.ts#L3119-3128 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/gatherIds()."}
+=== code {#gatherIds src=geml-parser/src/geml.ts#L3119-3128 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/gatherIds()."}
 ===
 
-=== code {#vocabularyOf src=geml-parser/src/geml.ts#L3146-3148 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/vocabularyOf()."}
+=== code {#vocabularyOf src=geml-parser/src/geml.ts#L3146-3148 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/vocabularyOf()."}
 ===
 
-=== code {#metaOf src=geml-parser/src/geml.ts#L3156-3158 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/metaOf()."}
+=== code {#metaOf src=geml-parser/src/geml.ts#L3156-3158 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/metaOf()."}
 ===
 
-=== code {#collectMeta src=geml-parser/src/geml.ts#L3160-3203 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectMeta()."}
+=== code {#collectMeta src=geml-parser/src/geml.ts#L3160-3203 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/collectMeta()."}
 ===
 
-=== code {#blockFromDocument src=geml-parser/src/geml.ts#L3212-3242 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockFromDocument()."}
+=== code {#blockFromDocument src=geml-parser/src/geml.ts#L3212-3242 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/blockFromDocument()."}
 ===
 
-=== code {#scanForCoordinates src=geml-parser/src/geml.ts#L3258-3265 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/scanForCoordinates()."}
+=== code {#scanForCoordinates src=geml-parser/src/geml.ts#L3258-3265 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/scanForCoordinates()."}
 ===
 
-=== code {#borrowedFiles src=geml-parser/src/geml.ts#L3271-3278 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/borrowedFiles()."}
+=== code {#borrowedFiles src=geml-parser/src/geml.ts#L3271-3278 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/borrowedFiles()."}
 ===
 
-=== code {#validateCoordRef src=geml-parser/src/geml.ts#L3286-3368 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateCoordRef()."}
+=== code {#validateCoordRef src=geml-parser/src/geml.ts#L3286-3368 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/validateCoordRef()."}
 ===
 
-=== code {#blockMarkersOf src=geml-parser/src/geml.ts#L3372-3380 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockMarkersOf()."}
+=== code {#blockMarkersOf src=geml-parser/src/geml.ts#L3372-3380 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/blockMarkersOf()."}
 ===
 
-=== code {#htmlAnchorsOf src=geml-parser/src/geml.ts#L3397-3420 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/htmlAnchorsOf()."}
+=== code {#htmlAnchorsOf src=geml-parser/src/geml.ts#L3397-3420 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/htmlAnchorsOf()."}
 ===
 
-=== code {#outsideCodeSpans src=geml-parser/src/geml.ts#L3425-3439 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/outsideCodeSpans()."}
+=== code {#outsideCodeSpans src=geml-parser/src/geml.ts#L3425-3439 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/outsideCodeSpans()."}
 ===
 
-=== code {#htmlAttributes src=geml-parser/src/geml.ts#L3446-3453 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/htmlAttributes()."}
+=== code {#htmlAttributes src=geml-parser/src/geml.ts#L3446-3453 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/htmlAttributes()."}
 ===
 
-=== code {#validateWikilink src=geml-parser/src/geml.ts#L3462-3478 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateWikilink()."}
+=== code {#validateWikilink src=geml-parser/src/geml.ts#L3462-3478 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/validateWikilink()."}
 ===
 
-=== code {#validateRefs src=geml-parser/src/geml.ts#L3480-3564 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/validateRefs()."}
+=== code {#validateRefs src=geml-parser/src/geml.ts#L3480-3564 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/validateRefs()."}
 ===
 
-=== code {#parseSourceRoute src=geml-parser/src/geml.ts#L3579-3596 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parseSourceRoute()."}
+=== code {#parseSourceRoute src=geml-parser/src/geml.ts#L3579-3596 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/parseSourceRoute()."}
 ===
 
-=== code {#sliceSourceRange src=geml-parser/src/geml.ts#L3600-3609 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sliceSourceRange()."}
+=== code {#sliceSourceRange src=geml-parser/src/geml.ts#L3600-3609 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/sliceSourceRange()."}
 ===
 
-=== code {#resolveCodeSources src=geml-parser/src/geml.ts#L3611-3650 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveCodeSources()."}
+=== code {#resolveCodeSources src=geml-parser/src/geml.ts#L3611-3650 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/resolveCodeSources()."}
 ===
 
-=== code {#resolveDataSources src=geml-parser/src/geml.ts#L3659-3723 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveDataSources()."}
+=== code {#resolveDataSources src=geml-parser/src/geml.ts#L3659-3723 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/resolveDataSources()."}
 ===
 
-=== code {#recordsToTable src=geml-parser/src/geml.ts#L3732-3757 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/recordsToTable()."}
+=== code {#recordsToTable src=geml-parser/src/geml.ts#L3732-3757 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/recordsToTable()."}
 ===
 
-=== code {#resolveCharts src=geml-parser/src/geml.ts#L3761-3878 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/resolveCharts()."}
+=== code {#resolveCharts src=geml-parser/src/geml.ts#L3761-3878 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/resolveCharts()."}
 ===
 
-=== code {#parse src=geml-parser/src/geml.ts#L3880-3952 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/parse()."}
+=== code {#parse src=geml-parser/src/geml.ts#L3880-3952 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/parse()."}
 ===
 
-=== code {#idOfHeading src=geml-parser/src/geml.ts#L3979-3981 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/idOfHeading()."}
+=== code {#idOfHeading src=geml-parser/src/geml.ts#L3979-3981 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/idOfHeading()."}
 ===
 
-=== code {#foldFence src=geml-parser/src/geml.ts#L4000-4033 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/foldFence()."}
+=== code {#foldFence src=geml-parser/src/geml.ts#L4000-4033 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/foldFence()."}
 ===
 
-=== code {#continuations src=geml-parser/src/geml.ts#L4040-4057 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/continuations()."}
+=== code {#continuations src=geml-parser/src/geml.ts#L4040-4057 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/continuations()."}
 ===
 
-=== code {#fenceClose src=geml-parser/src/geml.ts#L4061-4069 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/fenceClose()."}
+=== code {#fenceClose src=geml-parser/src/geml.ts#L4061-4069 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/fenceClose()."}
 ===
 
-=== code {#sectionEnd src=geml-parser/src/geml.ts#L4077-4096 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sectionEnd()."}
+=== code {#sectionEnd src=geml-parser/src/geml.ts#L4077-4096 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/sectionEnd()."}
 ===
 
-=== code {#keysOf src=geml-parser/src/geml.ts#L4106-4112 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/keysOf()."}
+=== code {#keysOf src=geml-parser/src/geml.ts#L4106-4112 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/keysOf()."}
 ===
 
-=== code {#collectSpans src=geml-parser/src/geml.ts#L4114-4186 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectSpans()."}
+=== code {#collectSpans src=geml-parser/src/geml.ts#L4114-4186 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/collectSpans()."}
 ===
 
-=== code {#stripEol src=geml-parser/src/geml.ts#L4190-4192 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/stripEol()."}
+=== code {#stripEol src=geml-parser/src/geml.ts#L4190-4192 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/stripEol()."}
 ===
 
-=== code {#trimSpaceTabEnd src=geml-parser/src/geml.ts#L4201-4209 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/trimSpaceTabEnd()."}
+=== code {#trimSpaceTabEnd src=geml-parser/src/geml.ts#L4201-4209 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/trimSpaceTabEnd()."}
 ===
 
-=== code {#blockSpans src=geml-parser/src/geml.ts#L4211-4220 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/blockSpans()."}
+=== code {#blockSpans src=geml-parser/src/geml.ts#L4211-4220 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/blockSpans()."}
 ===
 
-=== code {#unitSpans src=geml-parser/src/geml.ts#L4237-4244 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/unitSpans()."}
+=== code {#unitSpans src=geml-parser/src/geml.ts#L4237-4244 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/unitSpans()."}
 ===
 
-=== code {#selectEmbed src=geml-parser/src/geml.ts#L4257-4262 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/selectEmbed()."}
+=== code {#selectEmbed src=geml-parser/src/geml.ts#L4257-4262 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/selectEmbed()."}
 ===
 
-=== code {#narrowEmbed src=geml-parser/src/geml.ts#L4274-4285 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowEmbed()."}
+=== code {#narrowEmbed src=geml-parser/src/geml.ts#L4274-4285 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/narrowEmbed()."}
 ===
 
-=== code {#embedCoordinate src=geml-parser/src/geml.ts#L4291-4304 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/embedCoordinate()."}
+=== code {#embedCoordinate src=geml-parser/src/geml.ts#L4291-4304 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/embedCoordinate()."}
 ===
 
-=== code {#findEmbedTarget src=geml-parser/src/geml.ts#L4306-4319 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findEmbedTarget()."}
+=== code {#findEmbedTarget src=geml-parser/src/geml.ts#L4306-4319 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/findEmbedTarget()."}
 ===
 
-=== code {#findDeclaredTarget src=geml-parser/src/geml.ts#L4321-4335 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findDeclaredTarget()."}
+=== code {#findDeclaredTarget src=geml-parser/src/geml.ts#L4321-4335 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/findDeclaredTarget()."}
 ===
 
-=== code {#proseRunTargets src=geml-parser/src/geml.ts#L4346-4353 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRunTargets()."}
+=== code {#proseRunTargets src=geml-parser/src/geml.ts#L4346-4353 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/proseRunTargets()."}
 ===
 
-=== code {#collectRunTargets src=geml-parser/src/geml.ts#L4355-4395 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/collectRunTargets()."}
+=== code {#collectRunTargets src=geml-parser/src/geml.ts#L4355-4395 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/collectRunTargets()."}
 ===
 
-=== code {#proseRuns src=geml-parser/src/geml.ts#L4414-4466 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/proseRuns()."}
+=== code {#proseRuns src=geml-parser/src/geml.ts#L4414-4466 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/proseRuns()."}
 ===
 
-=== code {#runAddress .leaf src=geml-parser/src/geml.ts#L4470-4484 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/runAddress()."}
+=== code {#runAddress .leaf src=geml-parser/src/geml.ts#L4470-4484 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/runAddress()."}
 ===
 
-=== code {#addressedUnits src=geml-parser/src/geml.ts#L4486-4511 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/addressedUnits()."}
+=== code {#addressedUnits src=geml-parser/src/geml.ts#L4486-4511 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/addressedUnits()."}
 ===
 
-=== code {#splitLines src=geml-parser/src/geml.ts#L4518-4520 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/splitLines()."}
+=== code {#splitLines src=geml-parser/src/geml.ts#L4518-4520 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/splitLines()."}
 ===
 
-=== code {#newlineOf src=geml-parser/src/geml.ts#L4528-4530 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/newlineOf()."}
+=== code {#newlineOf src=geml-parser/src/geml.ts#L4528-4530 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/newlineOf()."}
 ===
 
-=== code {#toLf src=geml-parser/src/geml.ts#L4531-4533 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/toLf()."}
+=== code {#toLf src=geml-parser/src/geml.ts#L4531-4533 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/toLf()."}
 ===
 
-=== code {#toNewline src=geml-parser/src/geml.ts#L4534-4537 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/toNewline()."}
+=== code {#toNewline src=geml-parser/src/geml.ts#L4534-4537 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/toNewline()."}
 ===
 
-=== code {#narrowToHead src=geml-parser/src/geml.ts#L4545-4547 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToHead()."}
+=== code {#narrowToHead src=geml-parser/src/geml.ts#L4545-4547 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/narrowToHead()."}
 ===
 
-=== code {#foldedHead src=geml-parser/src/geml.ts#L4561-4571 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/foldedHead()."}
+=== code {#foldedHead src=geml-parser/src/geml.ts#L4561-4571 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/foldedHead()."}
 ===
 
-=== code {#headLines src=geml-parser/src/geml.ts#L4578-4585 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/headLines()."}
+=== code {#headLines src=geml-parser/src/geml.ts#L4578-4585 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/headLines()."}
 ===
 
-=== code {#closeFenceLine src=geml-parser/src/geml.ts#L4592-4599 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/closeFenceLine()."}
+=== code {#closeFenceLine src=geml-parser/src/geml.ts#L4592-4599 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/closeFenceLine()."}
 ===
 
-=== code {#narrowToBody src=geml-parser/src/geml.ts#L4604-4606 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToBody()."}
+=== code {#narrowToBody src=geml-parser/src/geml.ts#L4604-4606 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/narrowToBody()."}
 ===
 
-=== code {#narrowToIntro src=geml-parser/src/geml.ts#L4617-4626 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/narrowToIntro()."}
+=== code {#narrowToIntro src=geml-parser/src/geml.ts#L4617-4626 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/narrowToIntro()."}
 ===
 
-=== code {#sliceUnit src=geml-parser/src/geml.ts#L4632-4639 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sliceUnit()."}
+=== code {#sliceUnit src=geml-parser/src/geml.ts#L4632-4639 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/sliceUnit()."}
 ===
 
-=== code {#siteIndex src=geml-parser/src/geml.ts#L4655-4675 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/siteIndex()."}
+=== code {#siteIndex src=geml-parser/src/geml.ts#L4655-4675 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/siteIndex()."}
 ===
 
-=== code {#findBlockSite src=geml-parser/src/geml.ts#L4677-4696 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/findBlockSite()."}
+=== code {#findBlockSite src=geml-parser/src/geml.ts#L4677-4696 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/findBlockSite()."}
 ===
 
-=== code {#sectionEndIndex .leaf src=geml-parser/src/geml.ts#L4704-4711 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/sectionEndIndex()."}
+=== code {#sectionEndIndex .leaf src=geml-parser/src/geml.ts#L4704-4711 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/sectionEndIndex()."}
 ===
 
-=== code {#historyPathFor src=geml-parser/src/geml.ts#L4718-4720 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/historyPathFor()."}
+=== code {#historyPathFor src=geml-parser/src/geml.ts#L4718-4720 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/historyPathFor()."}
 ===
 
-=== code {#isCliInvocation src=geml-parser/src/geml.ts#L4751-4771 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/isCliInvocation()."}
+=== code {#isCliInvocation src=geml-parser/src/geml.ts#L4751-4771 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/isCliInvocation()."}
 ===
 
-=== code {#realOf src=geml-parser/src/geml.ts#L4775-4781 anchor="scip-typescript npm @geml/geml 1.14.0 src/`geml.ts`/realOf()."}
+=== code {#realOf src=geml-parser/src/geml.ts#L4775-4781 anchor="scip-typescript npm @geml/geml 1.14.1 src/`geml.ts`/realOf()."}
 ===
 
 === table {#calls format=csv}
