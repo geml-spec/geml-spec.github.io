@@ -8,238 +8,238 @@ resolution-default = cpg
 
 # geml-parser/verbs.ts
 
-=== code {#VerbError-new .leaf name="VerbError.new" src=geml-parser/src/verbs.ts#L70-72 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/VerbError#`<constructor>`()."}
+=== code {#VerbError-new .leaf name="VerbError.new" src=geml-parser/src/verbs.ts#L70-72 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/VerbError#`<constructor>`()."}
 ===
 
-=== code {#ViewError-new .leaf name="ViewError.new" src=geml-parser/src/verbs.ts#L80-80 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/ViewError#`<constructor>`()."}
+=== code {#ViewError-new .leaf name="ViewError.new" src=geml-parser/src/verbs.ts#L80-80 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/ViewError#`<constructor>`()."}
 ===
 
-=== code {#FileAccess-readConfined .leaf name="FileAccess.readConfined" src=geml-parser/src/verbs.ts#L120-120 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/FileAccess#readConfined()."}
+=== code {#FileAccess-readConfined .leaf name="FileAccess.readConfined" src=geml-parser/src/verbs.ts#L120-120 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/FileAccess#readConfined()."}
 ===
 
-=== code {#FileAccess-shownPath .leaf name="FileAccess.shownPath" src=geml-parser/src/verbs.ts#L122-122 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/FileAccess#shownPath()."}
+=== code {#FileAccess-shownPath .leaf name="FileAccess.shownPath" src=geml-parser/src/verbs.ts#L122-122 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/FileAccess#shownPath()."}
 ===
 
-=== code {#VerbContext-docOpts .leaf name="VerbContext.docOpts" src=geml-parser/src/verbs.ts#L127-127 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/VerbContext#docOpts()."}
+=== code {#VerbContext-docOpts .leaf name="VerbContext.docOpts" src=geml-parser/src/verbs.ts#L127-127 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/VerbContext#docOpts()."}
 ===
 
-=== code {#VerbContext-note .leaf name="VerbContext.note" src=geml-parser/src/verbs.ts#L129-129 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/VerbContext#note()."}
+=== code {#VerbContext-note .leaf name="VerbContext.note" src=geml-parser/src/verbs.ts#L129-129 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/VerbContext#note()."}
 ===
 
-=== code {#HistoryReader-resolve .leaf name="HistoryReader.resolve" src=geml-parser/src/verbs.ts#L144-144 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/HistoryReader#resolve()."}
+=== code {#HistoryReader-resolve .leaf name="HistoryReader.resolve" src=geml-parser/src/verbs.ts#L144-144 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/HistoryReader#resolve()."}
 ===
 
-=== code {#HistoryReader-firstChanged .leaf name="HistoryReader.firstChanged" src=geml-parser/src/verbs.ts#L145-145 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/HistoryReader#firstChanged()."}
+=== code {#HistoryReader-firstChanged .leaf name="HistoryReader.firstChanged" src=geml-parser/src/verbs.ts#L145-145 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/HistoryReader#firstChanged()."}
 ===
 
-=== code {#fail src=geml-parser/src/verbs.ts#L148-148 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/fail()."}
+=== code {#fail src=geml-parser/src/verbs.ts#L148-148 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/fail()."}
 ===
 
-=== code {#refuseBroken src=geml-parser/src/verbs.ts#L149-149 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/refuseBroken()."}
+=== code {#refuseBroken src=geml-parser/src/verbs.ts#L149-149 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/refuseBroken()."}
 ===
 
-=== code {#baseName src=geml-parser/src/verbs.ts#L154-157 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/baseName()."}
+=== code {#baseName src=geml-parser/src/verbs.ts#L154-157 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/baseName()."}
 ===
 
-=== code {#walkOf src=geml-parser/src/verbs.ts#L162-162 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/walkOf."}
+=== code {#walkOf src=geml-parser/src/verbs.ts#L162-162 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/walkOf."}
 ===
 
-=== code {#selfOf src=geml-parser/src/verbs.ts#L163-163 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/selfOf."}
+=== code {#selfOf src=geml-parser/src/verbs.ts#L163-163 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/selfOf."}
 ===
 
-=== code {#whereOf .leaf src=geml-parser/src/verbs.ts#L164-164 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/whereOf."}
+=== code {#whereOf .leaf src=geml-parser/src/verbs.ts#L164-164 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/whereOf."}
 ===
 
-=== code {#filesOf src=geml-parser/src/verbs.ts#L183-189 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/filesOf()."}
+=== code {#filesOf src=geml-parser/src/verbs.ts#L183-189 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/filesOf()."}
 ===
 
-=== code {#oneHop src=geml-parser/src/verbs.ts#L193-226 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/oneHop()."}
+=== code {#oneHop src=geml-parser/src/verbs.ts#L193-226 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/oneHop()."}
 ===
 
-=== code {#viewResolve src=geml-parser/src/verbs.ts#L228-261 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/viewResolve()."}
+=== code {#viewResolve src=geml-parser/src/verbs.ts#L228-261 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/viewResolve()."}
 ===
 
-=== code {#embedSrcOf src=geml-parser/src/verbs.ts#L265-270 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/embedSrcOf()."}
+=== code {#embedSrcOf src=geml-parser/src/verbs.ts#L265-270 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/embedSrcOf()."}
 ===
 
-=== code {#resolveSelector src=geml-parser/src/verbs.ts#L297-342 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/resolveSelector()."}
+=== code {#resolveSelector src=geml-parser/src/verbs.ts#L297-342 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/resolveSelector()."}
 ===
 
-=== code {#columns src=geml-parser/src/verbs.ts#L351-367 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/columns()."}
+=== code {#columns src=geml-parser/src/verbs.ts#L351-367 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/columns()."}
 ===
 
-=== code {#pad src=geml-parser/src/verbs.ts#L368-370 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/pad()."}
+=== code {#pad src=geml-parser/src/verbs.ts#L368-370 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/pad()."}
 ===
 
-=== code {#scopesOf src=geml-parser/src/verbs.ts#L382-384 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/scopesOf()."}
+=== code {#scopesOf src=geml-parser/src/verbs.ts#L382-384 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/scopesOf()."}
 ===
 
-=== code {#insideAny src=geml-parser/src/verbs.ts#L388-390 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/insideAny()."}
+=== code {#insideAny src=geml-parser/src/verbs.ts#L388-390 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/insideAny()."}
 ===
 
-=== code {#list src=geml-parser/src/verbs.ts#L392-477 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/list()."}
+=== code {#list src=geml-parser/src/verbs.ts#L392-477 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/list()."}
 ===
 
-=== code {#blocksOfType src=geml-parser/src/verbs.ts#L483-495 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/blocksOfType()."}
+=== code {#blocksOfType src=geml-parser/src/verbs.ts#L483-495 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/blocksOfType()."}
 ===
 
-=== code {#typeIndex src=geml-parser/src/verbs.ts#L498-500 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/typeIndex()."}
+=== code {#typeIndex src=geml-parser/src/verbs.ts#L498-500 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/typeIndex()."}
 ===
 
-=== code {#selectUnits src=geml-parser/src/verbs.ts#L508-613 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/selectUnits()."}
+=== code {#selectUnits src=geml-parser/src/verbs.ts#L508-613 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/selectUnits()."}
 ===
 
-=== code {#reservedMeta src=geml-parser/src/verbs.ts#L620-627 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/reservedMeta()."}
+=== code {#reservedMeta src=geml-parser/src/verbs.ts#L620-627 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/reservedMeta()."}
 ===
 
-=== code {#unitNode src=geml-parser/src/verbs.ts#L632-645 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/unitNode()."}
+=== code {#unitNode src=geml-parser/src/verbs.ts#L632-645 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/unitNode()."}
 ===
 
-=== code {#reportMatches src=geml-parser/src/verbs.ts#L649-652 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/reportMatches()."}
+=== code {#reportMatches src=geml-parser/src/verbs.ts#L649-652 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/reportMatches()."}
 ===
 
-=== code {#get src=geml-parser/src/verbs.ts#L676-787 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/get()."}
+=== code {#get src=geml-parser/src/verbs.ts#L676-787 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/get()."}
 ===
 
-=== code {#findInSource src=geml-parser/src/verbs.ts#L800-852 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/findInSource()."}
+=== code {#findInSource src=geml-parser/src/verbs.ts#L800-852 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/findInSource()."}
 ===
 
-=== code {#formatFindRows src=geml-parser/src/verbs.ts#L855-865 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/formatFindRows()."}
+=== code {#formatFindRows src=geml-parser/src/verbs.ts#L855-865 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/formatFindRows()."}
 ===
 
-=== code {#check src=geml-parser/src/verbs.ts#L872-874 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/check()."}
+=== code {#check src=geml-parser/src/verbs.ts#L872-874 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/check()."}
 ===
 
-=== code {#loadModelJson src=geml-parser/src/verbs.ts#L905-919 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/loadModelJson()."}
+=== code {#loadModelJson src=geml-parser/src/verbs.ts#L905-919 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/loadModelJson()."}
 ===
 
-=== code {#transform src=geml-parser/src/verbs.ts#L926-1087 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/transform()."}
+=== code {#transform src=geml-parser/src/verbs.ts#L926-1087 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/transform()."}
 ===
 
-=== code {#replace src=geml-parser/src/verbs.ts#L1098-1191 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/replace()."}
+=== code {#replace src=geml-parser/src/verbs.ts#L1098-1191 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/replace()."}
 ===
 
-=== code {#extractBlock src=geml-parser/src/verbs.ts#L1212-1229 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/extractBlock()."}
+=== code {#extractBlock src=geml-parser/src/verbs.ts#L1212-1229 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/extractBlock()."}
 ===
 
-=== code {#contentText .leaf src=geml-parser/src/verbs.ts#L1232-1234 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/contentText()."}
+=== code {#contentText .leaf src=geml-parser/src/verbs.ts#L1232-1234 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/contentText()."}
 ===
 
-=== code {#resolveSetTarget src=geml-parser/src/verbs.ts#L1244-1264 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/resolveSetTarget()."}
+=== code {#resolveSetTarget src=geml-parser/src/verbs.ts#L1244-1264 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/resolveSetTarget()."}
 ===
 
-=== code {#idInPlace src=geml-parser/src/verbs.ts#L1272-1279 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/idInPlace()."}
+=== code {#idInPlace src=geml-parser/src/verbs.ts#L1272-1279 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/idInPlace()."}
 ===
 
-=== code {#gemlSyntaxIn src=geml-parser/src/verbs.ts#L1287-1300 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/gemlSyntaxIn()."}
+=== code {#gemlSyntaxIn src=geml-parser/src/verbs.ts#L1287-1300 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/gemlSyntaxIn()."}
 ===
 
-=== code {#headingAttrObject src=geml-parser/src/verbs.ts#L1304-1309 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/headingAttrObject()."}
+=== code {#headingAttrObject src=geml-parser/src/verbs.ts#L1304-1309 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/headingAttrObject()."}
 ===
 
-=== code {#asMarkdown src=geml-parser/src/verbs.ts#L1318-1329 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/asMarkdown()."}
+=== code {#asMarkdown src=geml-parser/src/verbs.ts#L1318-1329 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/asMarkdown()."}
 ===
 
-=== code {#declaresId src=geml-parser/src/verbs.ts#L1332-1335 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/declaresId()."}
+=== code {#declaresId src=geml-parser/src/verbs.ts#L1332-1335 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/declaresId()."}
 ===
 
-=== code {#relinkMarkdown src=geml-parser/src/verbs.ts#L1343-1382 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/relinkMarkdown()."}
+=== code {#relinkMarkdown src=geml-parser/src/verbs.ts#L1343-1382 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/relinkMarkdown()."}
 ===
 
-=== code {#reportNewAddress src=geml-parser/src/verbs.ts#L1384-1388 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/reportNewAddress()."}
+=== code {#reportNewAddress src=geml-parser/src/verbs.ts#L1384-1388 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/reportNewAddress()."}
 ===
 
-=== code {#set src=geml-parser/src/verbs.ts#L1408-1502 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/set()."}
+=== code {#set src=geml-parser/src/verbs.ts#L1408-1502 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/set()."}
 ===
 
-=== code {#setIntro src=geml-parser/src/verbs.ts#L1511-1535 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/setIntro()."}
+=== code {#setIntro src=geml-parser/src/verbs.ts#L1511-1535 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/setIntro()."}
 ===
 
-=== code {#setBody src=geml-parser/src/verbs.ts#L1541-1585 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/setBody()."}
+=== code {#setBody src=geml-parser/src/verbs.ts#L1541-1585 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/setBody()."}
 ===
 
-=== code {#setMeta src=geml-parser/src/verbs.ts#L1595-1641 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/setMeta()."}
+=== code {#setMeta src=geml-parser/src/verbs.ts#L1595-1641 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/setMeta()."}
 ===
 
-=== code {#setCoord src=geml-parser/src/verbs.ts#L1647-1668 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/setCoord()."}
+=== code {#setCoord src=geml-parser/src/verbs.ts#L1647-1668 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/setCoord()."}
 ===
 
-=== code {#sourceOf src=geml-parser/src/verbs.ts#L1673-1677 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/sourceOf()."}
+=== code {#sourceOf src=geml-parser/src/verbs.ts#L1673-1677 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/sourceOf()."}
 ===
 
-=== code {#setCoordSource src=geml-parser/src/verbs.ts#L1684-1740 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/setCoordSource()."}
+=== code {#setCoordSource src=geml-parser/src/verbs.ts#L1684-1740 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/setCoordSource()."}
 ===
 
-=== code {#rewriteBody src=geml-parser/src/verbs.ts#L1746-1774 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/rewriteBody()."}
+=== code {#rewriteBody src=geml-parser/src/verbs.ts#L1746-1774 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/rewriteBody()."}
 ===
 
-=== code {#editCoord src=geml-parser/src/verbs.ts#L1779-1807 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/editCoord()."}
+=== code {#editCoord src=geml-parser/src/verbs.ts#L1779-1807 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/editCoord()."}
 ===
 
-=== code {#anchorSpan src=geml-parser/src/verbs.ts#L1832-1849 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/anchorSpan()."}
+=== code {#anchorSpan src=geml-parser/src/verbs.ts#L1832-1849 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/anchorSpan()."}
 ===
 
-=== code {#addressLabel src=geml-parser/src/verbs.ts#L1852-1853 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/addressLabel."}
+=== code {#addressLabel src=geml-parser/src/verbs.ts#L1852-1853 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/addressLabel."}
 ===
 
-=== code {#add src=geml-parser/src/verbs.ts#L1855-1889 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/add()."}
+=== code {#add src=geml-parser/src/verbs.ts#L1855-1889 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/add()."}
 ===
 
-=== code {#insertFragment src=geml-parser/src/verbs.ts#L1896-1925 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/insertFragment()."}
+=== code {#insertFragment src=geml-parser/src/verbs.ts#L1896-1925 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/insertFragment()."}
 ===
 
-=== code {#del src=geml-parser/src/verbs.ts#L1945-1996 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/del()."}
+=== code {#del src=geml-parser/src/verbs.ts#L1945-1996 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/del()."}
 ===
 
-=== code {#rename src=geml-parser/src/verbs.ts#L2018-2058 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/rename()."}
+=== code {#rename src=geml-parser/src/verbs.ts#L2018-2058 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/rename()."}
 ===
 
-=== code {#rewriteId src=geml-parser/src/verbs.ts#L2068-2087 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/rewriteId()."}
+=== code {#rewriteId src=geml-parser/src/verbs.ts#L2068-2087 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/rewriteId()."}
 ===
 
-=== code {#bodyRange src=geml-parser/src/verbs.ts#L2096-2109 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/bodyRange()."}
+=== code {#bodyRange src=geml-parser/src/verbs.ts#L2096-2109 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/bodyRange()."}
 ===
 
-=== code {#contentShape src=geml-parser/src/verbs.ts#L2115-2126 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/contentShape()."}
+=== code {#contentShape src=geml-parser/src/verbs.ts#L2115-2126 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/contentShape()."}
 ===
 
-=== code {#spliceBlock src=geml-parser/src/verbs.ts#L2134-2138 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/spliceBlock()."}
+=== code {#spliceBlock src=geml-parser/src/verbs.ts#L2134-2138 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/spliceBlock()."}
 ===
 
-=== code {#countBlockUnits src=geml-parser/src/verbs.ts#L2143-2147 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/countBlockUnits()."}
+=== code {#countBlockUnits src=geml-parser/src/verbs.ts#L2143-2147 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/countBlockUnits()."}
 ===
 
-=== code {#forgives src=geml-parser/src/verbs.ts#L2175-2175 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/forgives."}
+=== code {#forgives src=geml-parser/src/verbs.ts#L2175-2175 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/forgives."}
 ===
 
-=== code {#errorKey .leaf src=geml-parser/src/verbs.ts#L2184-2184 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/errorKey."}
+=== code {#errorKey .leaf src=geml-parser/src/verbs.ts#L2184-2184 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/errorKey."}
 ===
 
-=== code {#predated src=geml-parser/src/verbs.ts#L2185-2188 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/predated()."}
+=== code {#predated src=geml-parser/src/verbs.ts#L2185-2188 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/predated()."}
 ===
 
-=== code {#onDisk src=geml-parser/src/verbs.ts#L2196-2207 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/onDisk()."}
+=== code {#onDisk src=geml-parser/src/verbs.ts#L2196-2207 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/onDisk()."}
 ===
 
-=== code {#refuseWrite src=geml-parser/src/verbs.ts#L2211-2214 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/refuseWrite()."}
+=== code {#refuseWrite src=geml-parser/src/verbs.ts#L2211-2214 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/refuseWrite()."}
 ===
 
-=== code {#refusalProse src=geml-parser/src/verbs.ts#L2218-2228 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/refusalProse()."}
+=== code {#refusalProse src=geml-parser/src/verbs.ts#L2218-2228 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/refusalProse()."}
 ===
 
-=== code {#errorsAdded src=geml-parser/src/verbs.ts#L2230-2240 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/errorsAdded()."}
+=== code {#errorsAdded src=geml-parser/src/verbs.ts#L2230-2240 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/errorsAdded()."}
 ===
 
-=== code {#introduced src=geml-parser/src/verbs.ts#L2245-2262 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/introduced()."}
+=== code {#introduced src=geml-parser/src/verbs.ts#L2245-2262 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/introduced()."}
 ===
 
-=== code {#spliceSpan src=geml-parser/src/verbs.ts#L2268-2364 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/spliceSpan()."}
+=== code {#spliceSpan src=geml-parser/src/verbs.ts#L2268-2364 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/spliceSpan()."}
 ===
 
-=== code {#revert src=geml-parser/src/verbs.ts#L2397-2522 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/revert()."}
+=== code {#revert src=geml-parser/src/verbs.ts#L2397-2522 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/revert()."}
 ===
 
-=== code {#resurrectPosition src=geml-parser/src/verbs.ts#L2530-2554 anchor="scip-typescript npm @geml/geml 1.14.1 src/`verbs.ts`/resurrectPosition()."}
+=== code {#resurrectPosition src=geml-parser/src/verbs.ts#L2530-2554 anchor="scip-typescript npm @geml/geml 1.14.2 src/`verbs.ts`/resurrectPosition()."}
 ===
 
 === table {#calls format=csv}
